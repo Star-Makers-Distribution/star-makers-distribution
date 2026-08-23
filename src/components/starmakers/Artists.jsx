@@ -1,6 +1,6 @@
 import { Image } from '@/components/ui/image';
 import { ArrowUpRight } from 'lucide-react';
-export default function Artists() {return <section id="artists" className="bg-[#FFD400] px-5 py-24 text-black md:px-10 md:py-32"><div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[.8fr_1.2fr]"><div className="flex flex-col justify-between"><div><span className="font-mono text-xs uppercase tracking-[.3em]">Some of our artists</span><h2 className="mt-6 text-6xl font-black uppercase leading-[.86] tracking-[-.06em] md:text-8xl">Powering<br />legends.</h2><p className="mt-7 max-w-md text-lg leading-relaxed text-black/65">Powering the music careers of global stars.
+export default function Artists() {return <section id="artists" className="bg-[#FFD400] px-5 py-24 text-black md:px-10 md:py-32"><div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[.8fr_1.2fr]"><div className="flex flex-col justify-between"><div><span className="font-mono text-xs uppercase tracking-[.3em]">Some of our artists</span><h2 className="mt-6 text-6xl font-black uppercase leading-[.86] tracking-[-.06em] md:text-8xl">Powering<br />legends.</h2><p className="mt-7 max-w-md text-lg leading-relaxed text-black/65 capitalize">Powering the music careers of global stars.
 
 Providing world-class music distribution and marketing for artists including Oritse Femi, Smur Lee, Rord Kelly, BIGKHALID, Big Fearless, Benzy_wgt, Richplug, JENZ, Jaywon, and  7,000+ artists worldwide
 
