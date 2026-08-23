@@ -54,7 +54,7 @@ const features = [
     tag: 'MARKETING',
     desc: 'Smart presave and release links that route fans to the right store in their region and capture pre-release momentum.',
     bullets: ['Presave campaigns', 'One smart link per release', 'Auto region routing', 'Click & conversion analytics'],
-    img: null,
+    img: 'https://media.base44.com/images/public/6a8b7896579934157a739c62/481c7099c_generated_image.png',
     Icon: Link2
   },
   {
@@ -63,7 +63,7 @@ const features = [
     tag: 'RIGHTS ENGINE',
     desc: 'Automate payouts to collaborators. Keep 80% of your royalties while retaining 100% of your rights.',
     bullets: ['Collaborator splits', 'Automatic share calculation', 'Transparent quarterly reports', '100% rights retention'],
-    img: null,
+    img: 'https://media.base44.com/images/public/6a8b7896579934157a739c62/766ce3f79_generated_image.png',
     Icon: Split
   },
   {
@@ -72,7 +72,7 @@ const features = [
     tag: 'SUPPORT',
     desc: 'Phone, WhatsApp, live chat and a dedicated account manager—an average one-hour response when you need help.',
     bullets: ['Live chat & WhatsApp', 'Dedicated account manager', '1-hour average response', 'Release success guidance'],
-    img: null,
+    img: 'https://media.base44.com/images/public/6a8b7896579934157a739c62/308f99ac3_generated_image.png',
     Icon: LifeBuoy
   }
 ];
