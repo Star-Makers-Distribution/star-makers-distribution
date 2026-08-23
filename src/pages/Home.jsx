@@ -1,0 +1,14 @@
+import Navbar from '@/components/starmakers/Navbar';
+import Hero from '@/components/starmakers/Hero';
+import PlatformOrbit from '@/components/starmakers/PlatformOrbit';
+import Services from '@/components/starmakers/Services';
+import GrowthDashboard from '@/components/starmakers/GrowthDashboard';
+import Artists from '@/components/starmakers/Artists';
+import FinalCTA from '@/components/starmakers/FinalCTA';
+import StarCursor from '@/components/starmakers/StarCursor';
+
+export default function Home() {
+  return <main className="min-h-screen overflow-hidden bg-[#0A0A0A] text-white selection:bg-[#FFD400] selection:text-black">
+    <StarCursor /><Navbar /><Hero /><PlatformOrbit /><Services /><GrowthDashboard /><Artists /><FinalCTA />
+  </main>;
+}
