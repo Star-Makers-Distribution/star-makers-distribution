@@ -1,7 +1,8 @@
 import { useState } from 'react';
 import { Image } from '@/components/ui/image';
-import { Shield, BarChart3, Sparkles, FileCheck2, Link2, UserCircle, Split, LifeBuoy } from 'lucide-react';
+import { Shield, Sparkles, FileCheck2, Link2, UserCircle, Split, LifeBuoy, Library } from 'lucide-react';
 
+const SHOT = 'https://media.base44.com/images/public/6a8b7896579934157a739c62';
 const features = [
   {
     id: 'release',
@@ -9,16 +10,16 @@ const features = [
     tag: 'CATALOG',
     desc: 'A simple, advanced release system with pre-orders, insta-gratification and back-catalog onboarding—without losing a single stream.',
     bullets: ['Pre-order & insta-gratification', 'Audio and video delivery', 'Back-catalog ingestion', 'Approval in 24–48 hours'],
-    img: 'https://media.base44.com/images/public/6a8b7896579934157a739c62/2b1249395_Screenshot2026-08-23at41800PM.png',
+    img: `${SHOT}/07adcb862_FullSizeRender.jpeg`,
     Icon: Sparkles
   },
   {
     id: 'rights',
     title: 'RightsEngine',
     tag: 'RIGHTS ENGINE',
-    desc: 'Manage your earnings, wallet and withdrawals in one place with transparent financial reporting and worldwide payouts.',
-    bullets: ['Gross, net & pending revenue', 'Bank transfer worldwide', 'Withdrawable balance', 'PayPal · Payoneer · Crypto'],
-    img: 'https://media.base44.com/images/public/6a8b7896579934157a739c62/5320dc5bb_Screenshot2026-08-23at41926PM.png',
+    desc: 'Track royalties, performance and trends across all platforms with transparent financial reporting and worldwide payouts.',
+    bullets: ['Total, net & pending royalties', 'Royalty-over-time charts', 'By release, platform & territory', 'Wallet balance & withdrawals'],
+    img: `${SHOT}/ae8c544b1_ABDC4D57-284F-4B40-B3DB-5F9018EF9798.jpeg`,
     Icon: Shield
   },
   {
@@ -27,7 +28,7 @@ const features = [
     tag: 'RIGHTS MANAGER',
     desc: 'Automated copyright, AI-music and fingerprint scans run on every release—catching matches before they cost you.',
     bullets: ['Fingerprint scanning', 'AI-music detection', 'Copyright claim tracking', 'Clear / Match / Failed status'],
-    img: 'https://media.base44.com/images/public/6a8b7896579934157a739c62/04bd8b07b_Screenshot2026-08-23at41936PM.png',
+    img: `${SHOT}/b4f7f82a5_Screenshot2026-08-23at41936PM.png`,
     Icon: FileCheck2
   },
   {
@@ -36,17 +37,17 @@ const features = [
     tag: 'CATALOG',
     desc: 'A dedicated home for every artist—metrics, releases, royalties, collaborators and analytics in one clean profile.',
     bullets: ['Total streams & lifetime revenue', 'Per-artist release list', 'Royalty & collaborator tabs', 'Country & member-since context'],
-    img: 'https://media.base44.com/images/public/6a8b7896579934157a739c62/24a8125fb_Screenshot2026-08-23at41836PM.png',
+    img: `${SHOT}/c9c859955_Screenshot2026-08-23at45832PM.png`,
     Icon: UserCircle
   },
   {
-    id: 'data',
-    title: 'Data Engine',
-    tag: 'STREAMS & ANALYTICS',
-    desc: 'Real-time streams and analytics filtered by artist, label, territory and DSP for deep insight into your audience.',
-    bullets: ['Top artists & labels', 'Territory heat-maps', 'DSP-level breakdown', 'Listener growth trends'],
-    img: 'https://media.base44.com/images/public/6a8b7896579934157a739c62/e403671c8_Screenshot2026-08-17at125405PM.png',
-    Icon: BarChart3
+    id: 'catalog',
+    title: 'Catalog Management System',
+    tag: 'CATALOG',
+    desc: 'Manage both old and new catalogs on the go. Grid or list views, status tracking and one-click edits keep everything organized.',
+    bullets: ['Grid & list views', 'Draft, submitted, live & failed states', 'Search by title, artist, label or UPC', 'Ingest back catalogs without losing streams'],
+    img: `${SHOT}/fb6e6bd68_Screenshot2026-08-23at45753PM.png`,
+    Icon: Library
   },
   {
     id: 'starlinks',
@@ -54,16 +55,16 @@ const features = [
     tag: 'MARKETING',
     desc: 'Smart presave and release links that route fans to the right store in their region and capture pre-release momentum.',
     bullets: ['Presave campaigns', 'One smart link per release', 'Auto region routing', 'Click & conversion analytics'],
-    img: 'https://media.base44.com/images/public/6a8b7896579934157a739c62/481c7099c_generated_image.png',
+    img: `${SHOT}/481c7099c_generated_image.png`,
     Icon: Link2
   },
   {
     id: 'splits',
     title: 'Royalty Splits',
     tag: 'RIGHTS ENGINE',
-    desc: 'Automate payouts to collaborators. Keep 80% of your royalties while retaining 100% of your rights.',
-    bullets: ['Collaborator splits', 'Automatic share calculation', 'Transparent quarterly reports', '100% rights retention'],
-    img: 'https://media.base44.com/images/public/6a8b7896579934157a739c62/766ce3f79_generated_image.png',
+    desc: 'Automate payouts to collaborators with percentage splits. Keep 80% of your royalties while retaining 100% of your rights.',
+    bullets: ['Add unlimited collaborators', 'Master rights split configuration', 'Auto 100% share validation', 'Save drafts per release'],
+    img: `${SHOT}/ab898b347_Screenshot2026-08-23at45646PM.png`,
     Icon: Split
   },
   {
@@ -71,8 +72,8 @@ const features = [
     title: 'Support Ticketing',
     tag: 'SUPPORT',
     desc: 'Phone, WhatsApp, live chat and a dedicated account manager—an average one-hour response when you need help.',
-    bullets: ['Live chat & WhatsApp', 'Dedicated account manager', '1-hour average response', 'Release success guidance'],
-    img: 'https://media.base44.com/images/public/6a8b7896579934157a739c62/308f99ac3_generated_image.png',
+    bullets: ['Ticket tracking & status pills', 'Knowledge base & announcements', '24/7 support, ~1h 45m response', 'Live chat & WhatsApp'],
+    img: `${SHOT}/75e63c1b4_D3FB681C-5113-4729-B517-3423A0329ECE.jpeg`,
     Icon: LifeBuoy
   }
 ];
