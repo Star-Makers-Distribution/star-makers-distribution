@@ -3,6 +3,7 @@ import Hero from '@/components/starmakers/Hero';
 import PlatformOrbit from '@/components/starmakers/PlatformOrbit';
 import ArtistMarquee from '@/components/starmakers/ArtistMarquee';
 import LabelsMarquee from '@/components/starmakers/LabelsMarquee';
+import SpotifyEmbeds from '@/components/starmakers/SpotifyEmbeds';
 import Services from '@/components/starmakers/Services';
 import MarketingServices from '@/components/starmakers/MarketingServices';
 import FeatureExplorer from '@/components/starmakers/FeatureExplorer';
@@ -16,6 +17,6 @@ import StarCursor from '@/components/starmakers/StarCursor';
 
 export default function Home() {
   return <main className="min-h-screen overflow-hidden bg-[#0A0A0A] text-white selection:bg-[#FFD400] selection:text-black">
-    <StarCursor /><Navbar /><Hero /><PlatformOrbit /><ArtistMarquee /><LabelsMarquee /><Services /><MarketingServices /><FeatureExplorer /><GrowthDashboard /><PricingSection /><DashboardPreview /><StarMakersPublishing /><AboutSection /><FinalCTA />
+    <StarCursor /><Navbar /><Hero /><PlatformOrbit /><ArtistMarquee /><LabelsMarquee /><SpotifyEmbeds /><Services /><MarketingServices /><FeatureExplorer /><GrowthDashboard /><PricingSection /><DashboardPreview /><StarMakersPublishing /><AboutSection /><FinalCTA />
   </main>;
 }
