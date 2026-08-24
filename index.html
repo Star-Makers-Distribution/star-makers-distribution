@@ -7,22 +7,33 @@
     <link rel="manifest" href="/manifest.json" />
     <title>Base44 APP</title>
 
-    <!-- Auto-translate to the visitor's language on first visit -->
+    <!-- Auto-translate to the visitor's language on first visit.
+         Sets the googtrans cookie before the widget script runs. -->
     <script>
       (function () {
         try {
           if (!/googtrans=/.test(document.cookie)) {
             var lang = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
             var base = lang.split('-')[0];
-            if (base && base !== 'en') {
+            var map = { zh: 'zh-CN' };
+            var code = map[base] || base;
+            if (code && code !== 'en') {
               var domain = '.' + location.hostname.split('.').slice(-2).join('.');
-              document.cookie = 'googtrans=/en/' + base + '; path=/';
-              document.cookie = 'googtrans=/en/' + base + '; path=/; domain=' + domain;
+              document.cookie = 'googtrans=/en/' + code + '; path=/';
+              document.cookie = 'googtrans=/en/' + code + '; path=/; domain=' + domain;
             }
           }
         } catch (e) {}
       })();
     </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+
+    <!-- Google Translate widget (UI hidden via CSS; translation still applies
+         from the googtrans cookie set above). -->
+    <div id="google_translate_element" class="gt-hidden"></div>
     <script type="text/javascript">
       function googleTranslateElementInit() {
         new google.translate.TranslateElement({
@@ -32,11 +43,6 @@
         }, 'google_translate_element');
       }
     </script>
-    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" async></script>
-  </head>
-  <body>
-    <div id="google_translate_element" style="display:none"></div>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
   </body>
 </html>

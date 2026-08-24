@@ -94,6 +94,17 @@
   a, button, input { cursor: none; }
 }
 
+/* Google Translate: hide the banner / toolbar while keeping translation active */
+.goog-te-banner-frame.skiptranslate,
+.goog-te-menu-frame.skiptranslate,
+.goog-logo-link,
+.goog-te-balloon-frame { display: none !important; }
+.goog-tooltip, .goog-tooltip:hover { display: none !important; }
+body { top: 0 !important; position: static !important; }
+.gt-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); opacity: 0; }
+.goog-te-gadget { font-size: 0; }
+.goog-te-gadget .goog-te-combo { margin: 0; }
+
 @keyframes float-y { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
 .animate-float { animation: float-y 6s ease-in-out infinite; }
 @keyframes marquee { to { transform: translateX(-50%); } }

@@ -50,11 +50,12 @@ export default function LanguageTranslator({ className = '' }) {
 
   const choose = (code) => {
     setOpen(false);
-    if (code === 'en') {
-      document.cookie = 'googtrans=; Max-Age=0; path=/';
-    } else {
+    const domain = '.' + location.hostname.split('.').slice(-2).join('.');
+    // Clear any existing cookie on both scopes first
+    document.cookie = 'googtrans=; Max-Age=0; path=/';
+    document.cookie = `googtrans=; Max-Age=0; path=/; domain=${domain}`;
+    if (code !== 'en') {
       document.cookie = `googtrans=/en/${code}; path=/`;
-      const domain = '.' + location.hostname.split('.').slice(-2).join('.');
       document.cookie = `googtrans=/en/${code}; path=/; domain=${domain}`;
     }
     location.reload();
