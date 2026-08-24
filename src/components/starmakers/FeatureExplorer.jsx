@@ -85,9 +85,9 @@ export default function FeatureExplorer() {
     <section id="features" className="relative px-5 py-28 md:px-10 md:py-40">
       <div className="mx-auto max-w-7xl">
         <div className="mb-14 max-w-3xl">
-          <span className="font-mono text-xs uppercase tracking-[.3em] text-[#FFD400]">The platform</span>
+          <span className="font-mono text-xs uppercase tracking-[.3em] text-[#E60000]">The platform</span>
           <h2 className="mt-5 text-5xl font-black uppercase leading-[.9] tracking-[-.05em] md:text-7xl">One dashboard.<br/>Every tool you need.</h2>
-          <p className="mt-6 text-lg leading-relaxed text-[#A1A1A1]">From your first upload to your first million streams, Star Makers equips you with the same tools the majors use.</p>
+          <p className="mt-6 text-lg leading-relaxed text-black/60">From your first upload to your first million streams, Star Makers equips you with the same tools the majors use.</p>
         </div>
 
         <div className="grid gap-8 lg:grid-cols-[300px_1fr]">
@@ -97,16 +97,16 @@ export default function FeatureExplorer() {
               <button
                 key={feat.id}
                 onClick={() => setActive(i)}
-                className={`flex shrink-0 items-center gap-3 rounded-2xl border px-5 py-4 text-left transition lg:w-full ${i === active ? 'border-[#FFD400] bg-[#FFD400] text-black' : 'border-white/15 bg-white/[.04] text-white hover:border-white/40'}`}
+                className={`flex shrink-0 items-center gap-3 rounded-2xl border px-5 py-4 text-left transition lg:w-full ${i === active ? 'border-black bg-black text-[#FFD400]' : 'border-black/15 bg-black/[.05] text-black hover:border-black/40'}`}
               >
-                <feat.Icon size={20} className={i === active ? 'text-black' : 'text-[#FFD400]'} />
+                <feat.Icon size={20} className={i === active ? 'text-[#FFD400]' : 'text-[#E60000]'} />
                 <span className="text-sm font-bold lg:text-base">{feat.title}</span>
               </button>
             ))}
           </div>
 
           {/* Active feature detail */}
-          <div className="rounded-[2rem] border border-white/15 bg-white/[.04] p-5 backdrop-blur-xl md:p-9">
+          <div className="rounded-[2rem] border border-black/15 bg-black p-5 text-white md:p-9">
             <div className="mb-7 flex items-center justify-between">
               <span className="font-mono text-xs uppercase tracking-widest text-[#FFD400]">{f.tag}</span>
               <div className="flex items-center gap-2 text-sm text-white/40"><span className="font-mono">{String(active+1).padStart(2,'0')}</span><span>/</span><span className="font-mono">{String(features.length).padStart(2,'0')}</span></div>

@@ -9,7 +9,7 @@ import FinalCTA from '@/components/starmakers/FinalCTA';
 import StarCursor from '@/components/starmakers/StarCursor';
 
 export default function Home() {
-  return <main className="min-h-screen overflow-hidden bg-[#0A0A0A] text-white selection:bg-[#FFD400] selection:text-black">
+  return <main className="min-h-screen overflow-hidden bg-[#FFD400] text-black selection:bg-black selection:text-[#FFD400]">
     <StarCursor /><Navbar /><Hero /><PlatformOrbit /><Services /><FeatureExplorer /><GrowthDashboard /><Artists /><FinalCTA />
   </main>;
 }
