@@ -4,15 +4,25 @@ import { ShieldCheck, Globe2, Wallet, FileSignature, Send, Search, Flag, Banknot
 const LOGO = 'https://media.base44.com/images/public/6a8b7896579934157a739c62/28062eb28_smp.png';
 
 const proLogos = [
+  { name: 'ASCAP', img: 'https://upload.wikimedia.org/wikipedia/commons/8/8d/ASCAP_logo.svg' },
+  { name: 'BMI', img: 'https://upload.wikimedia.org/wikipedia/commons/d/d3/Broadcast_Music_Incorporated_Logo.svg' },
+  { name: 'SESAC', img: 'https://upload.wikimedia.org/wikipedia/commons/9/9b/SESAC_logo.svg' },
+  { name: 'PRS for Music', img: 'https://upload.wikimedia.org/wikipedia/en/d/de/PRS_for_Music_logo.svg' },
+  { name: 'SACEM', img: 'https://upload.wikimedia.org/wikipedia/commons/2/2d/LOGO_SACEM_2025.svg' },
+  { name: 'GEMA', img: 'https://upload.wikimedia.org/wikipedia/en/9/92/GEMA_logo.png' },
   { name: 'SOCAN', img: 'https://upload.wikimedia.org/wikipedia/commons/9/9b/SOCAN_logo.svg' },
+  { name: 'APRA AMCOS', img: 'https://upload.wikimedia.org/wikipedia/en/8/8e/APRA_AMCOS_logo.svg' },
+  { name: 'JASRAC', img: 'https://upload.wikimedia.org/wikipedia/commons/9/98/JASRAC_logo.svg' },
+  { name: 'SIAE', img: 'https://upload.wikimedia.org/wikipedia/commons/3/33/SIAE_-_Nuovo_logo.svg' },
+  { name: 'Buma / Stemra', img: 'https://upload.wikimedia.org/wikipedia/commons/9/92/BumaStemra_Logo.svg' },
+  { name: 'The MLC', img: 'https://upload.wikimedia.org/wikipedia/commons/3/31/The_MLC_Mechanical_Licensing_Collective_Logo.svg' },
+  { name: 'SoundExchange', img: 'https://upload.wikimedia.org/wikipedia/commons/4/4b/SoundExchange_logo.svg' },
   { name: 'LyricFind', img: 'https://upload.wikimedia.org/wikipedia/commons/3/33/LyricFind_logo.png' },
   { name: 'Musixmatch', img: 'https://upload.wikimedia.org/wikipedia/commons/b/b2/Musixmatch_horizontal_logo_on_white.svg' },
 ];
 
-const pros = [
-  'ASCAP', 'BMI', 'SESAC', 'GMR', 'PRS', 'SACEM', 'GEMA',
-  'APRA AMCOS', 'JASRAC', 'SIAE', 'BUMA / STEMRA', 'The MLC', 'SoundExchange',
-];
+// GMR (Global Music Rights) has no freely-hosted official logo — rendered as a text plate.
+const proText = ['GMR'];
 
 const benefits = [
   { Icon: ShieldCheck, title: 'Keep 100% of your publishing rights' },
@@ -85,22 +95,19 @@ export default function StarMakersPublishing() {
             {proLogos.map((p, i) => (
               <div
                 key={p.name}
-                className="animate-float group flex h-16 min-w-[180px] items-center justify-center gap-4 rounded-full border border-white/15 bg-white/[.06] px-6 backdrop-blur-md transition hover:border-[#FFC400]"
-                style={{ animationDelay: `${i * 0.9}s`, animationDuration: `${6 + i}s` }}
+                className="animate-float grid h-14 w-32 place-items-center rounded-xl border border-white/15 bg-white p-2 transition hover:border-[#FFC400] hover:-translate-y-1"
+                style={{ animationDelay: `${(i % 6) * 0.5}s`, animationDuration: `${5 + (i % 4)}s` }}
               >
-                <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-white/95">
-                  <Image src={p.img} alt={`${p.name} logo`} className="h-7 w-7" fittingType="fit" />
-                </span>
-                <span className="text-sm font-black tracking-tight">{p.name}</span>
+                <Image src={p.img} alt={`${p.name} logo`} className="h-full w-full object-contain" fittingType="fit" />
               </div>
             ))}
-            {pros.map((p, i) => (
+            {proText.map((p, i) => (
               <div
                 key={p}
-                className="animate-float rounded-full border border-white/15 bg-white/[.05] px-6 py-3 text-sm font-bold tracking-tight backdrop-blur-md transition hover:border-[#FFC400] hover:text-[#FFC400]"
-                style={{ animationDelay: `${(i % 6) * 0.6}s`, animationDuration: `${5 + (i % 4)}s` }}
+                className="animate-float grid h-14 w-32 place-items-center rounded-xl border border-white/15 bg-white px-2 transition hover:border-[#FFC400] hover:-translate-y-1"
+                style={{ animationDelay: `${(i % 6) * 0.5}s`, animationDuration: `${5 + (i % 4)}s` }}
               >
-                {p}
+                <span className="text-center text-sm font-black uppercase tracking-tight text-black">{p}</span>
               </div>
             ))}
           </div>
