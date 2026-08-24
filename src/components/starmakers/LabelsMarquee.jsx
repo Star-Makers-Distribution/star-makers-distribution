@@ -10,7 +10,7 @@ const labels = [
 { name: 'Next World Music', img: `${SHOT}/1864512cb_nextworld.jpg` },
 { name: 'Jamawap', img: `${SHOT}/07da504e7_jama.webp` },
 { name: 'JENZ HUB', img: `${SHOT}/f308762a1_images.png` },
-{ name: 'NaijaLoaded', img: `${SHOT}/d87d9d812_NAIJAILOADEDPNG2.png` }];
+{ name: 'NaijaIloaded', img: `${SHOT}/d87d9d812_NAIJAILOADEDPNG2.png` }];
 
 
 export default function LabelsMarquee() {
