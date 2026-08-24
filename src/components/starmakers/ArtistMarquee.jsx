@@ -45,7 +45,7 @@ export default function ArtistMarquee() {
       <div className="relative mx-auto mb-12 max-w-6xl px-5 text-center">
         <span className="font-mono text-xs uppercase tracking-[.3em] text-[#FFD400]">The roster</span>
         <h2 className="mt-4 text-4xl font-black uppercase tracking-[-.04em] md:text-6xl">Global superstars trust us.</h2>
-        <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-[#A1A1A1]">000over 7Independent artists from across the globe building their careers on Star Makers.</p>
+        <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-[#A1A1A1]">over 7000+Independent artists from across the globe building their careers on Star Makers.</p>
       </div>
       <div className="rotate-[-1.5deg]">
         <Row items={artists1} />
