@@ -1,21 +1,21 @@
 import { Check, ArrowUpRight } from 'lucide-react';
 
 const features = [
-  'Unlimited releases',
-  'Unlimited artists',
-  'Free playlist pitching',
-  '450+ platforms',
-  'RightsEngine',
-  'Copyright Check',
-  'Royalty analytics',
-  'Splits & statements',
-  'Wallet & payouts',
-  'StarLinks',
-  'Fast Distribution',
-  'ISRC & UPC tools',
-  'Full platform access',
-  'Support',
-];
+'Unlimited releases',
+'Unlimited artists',
+'Free playlist pitching',
+'450+ platforms',
+'RightsEngine',
+'Copyright Check',
+'Royalty analytics',
+'Splits & statements',
+'Wallet & payouts',
+'StarLinks',
+'Fast Distribution',
+'ISRC & UPC tools',
+'Full platform access',
+'Support'];
+
 
 export default function PricingSection() {
   return (
@@ -35,7 +35,7 @@ export default function PricingSection() {
         <div className="rounded-[2rem] border border-[#FFD400]/40 bg-white/[.05] p-8 backdrop-blur-xl md:p-10">
           <div className="flex items-center justify-between">
             <span className="font-mono text-xs uppercase tracking-widest text-[#FFD400]">Pro</span>
-            <span className="rounded-full border border-[#E60000]/50 px-3 py-1 font-mono text-[10px] uppercase tracking-widest text-[#E60000]">All access</span>
+            <span className="rounded-full border border-[#E60000]/50 px-3 py-1 font-mono text-[10px] uppercase tracking-widest text-[hsl(var(--destructive-foreground))]">All access</span>
           </div>
 
           <div className="mt-8 flex items-end gap-2">
@@ -48,20 +48,20 @@ export default function PricingSection() {
             href="https://forms.zohopublic.com/starmakersdistribution/form/RequestanInvite/formperma/21gm4cP-QlLFxtOdOvtYGpBoQqMfxlKwt5yuAzALRME"
             target="_blank"
             rel="noreferrer"
-            className="pulse-button mt-8 flex w-full items-center justify-center gap-3 rounded-full bg-[#ff8400] px-7 py-4 font-bold text-black transition hover:bg-[#FFD400]"
-          >
+            className="pulse-button mt-8 flex w-full items-center justify-center gap-3 rounded-full bg-[#ff8400] px-7 py-4 font-bold text-black transition hover:bg-[#FFD400]">
+            
             Get started <ArrowUpRight size={18} />
           </a>
 
           <div className="mt-10 border-t border-white/10 pt-8">
             <p className="mb-5 font-mono text-xs uppercase tracking-widest text-[#FFD400]">What's included</p>
             <ul className="grid grid-cols-1 gap-x-6 gap-y-3 sm:grid-cols-2">
-              {features.map((item) => (
-                <li key={item} className="flex items-center gap-2.5 text-sm text-white/85">
+              {features.map((item) =>
+              <li key={item} className="flex items-center gap-2.5 text-sm text-white/85">
                   <Check size={15} className="shrink-0 text-[#FFD400]" />
                   {item}
                 </li>
-              ))}
+              )}
             </ul>
           </div>
         </div>
@@ -70,6 +70,6 @@ export default function PricingSection() {
           Keep 80% of royalties. Retain 100% of your rights. Cancel anytime.
         </p>
       </div>
-    </section>
-  );
+    </section>);
+
 }
