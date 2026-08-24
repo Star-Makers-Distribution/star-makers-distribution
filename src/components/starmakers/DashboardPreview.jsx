@@ -24,10 +24,10 @@ export default function DashboardPreview() {
               {stats.map((s) =>
               <li key={s.label} className="flex items-baseline justify-between border-b border-black/15 pb-3 hidden">
                   <span className="text-sm font-bold uppercase tracking-wide text-black/70">{s.label}</span>
-                  <span className="flex items-baseline gap-2 hidden">
-                    <span className="text-2xl font-black tracking-tight">{s.value}</span>
-                    <span className="font-mono text-[11px] uppercase tracking-widest text-[#E60000]">{s.sub}</span>
-                  </span>
+                  
+
+
+                
                 </li>
               )}
             </ul>
