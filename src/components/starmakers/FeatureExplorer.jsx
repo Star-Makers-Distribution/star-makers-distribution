@@ -116,7 +116,7 @@ export default function FeatureExplorer() {
               {/* Screenshot */}
               <div className="relative aspect-[4/3] overflow-hidden rounded-xl border border-white/10 bg-black/40">
                 {f.img ?
-                <Image src={f.img} alt={`${f.title} dashboard`} className="block h-full w-full" fittingType="fit" /> :
+                <Image src="https://media.base44.com/images/public/6a8b7896579934157a739c62/01c9c0502_FeatureforTrackScanning.png" alt={`${f.title} dashboard`} className="block h-full w-full" fittingType="fit" /> :
 
                 <div className="flex aspect-[4/3] flex-col items-center justify-center gap-4 p-8 text-center">
                     <div className="grid h-16 w-16 place-items-center rounded-2xl bg-[#E60000]"><f.Icon size={28} className="text-white" /></div>
