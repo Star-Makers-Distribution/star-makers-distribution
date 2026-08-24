@@ -244,7 +244,7 @@ const storeLogos = {
   // Simple Icons slugs (black SVG served on a white chip)
   'Spotify': 'spotify',
   'Apple Music': 'applemusic',
-  'YouTube Music': 'youtubemusic',
+  'YouTube Music': { favicon: 'music.youtube.com' },
   'YouTube': 'youtube',
   'YouTube Content ID': 'youtube',
   'TikTok': 'tiktok',
@@ -324,7 +324,7 @@ const storeLogos = {
   'Tencent QQ': 'tencentqq',
 
   // Additional Simple Icons slugs (verified on cdn.simpleicons.org)
-  'Deezer': 'deezer',
+  'Deezer': { favicon: 'deezer.com' },
   'Deutsche Telekom Austria and Netherlands': 'deutschetelekom',
   'Orange France': 'orange',
   'Pretzel Rocks': 'pretzel',
