@@ -49,7 +49,7 @@ export default function PlatformOrbit() {
         <span className="font-mono text-xs uppercase tracking-[.3em] text-[#FFD400]">The streaming nebula</span>
         <div className="mt-4 text-8xl font-black tracking-[-.08em] text-white md:text-[11rem]">400<span className="text-[#ffaa00]">+</span></div>
         <h2 className="-mt-3 text-3xl font-black uppercase tracking-tight md:text-5xl">Stores & Platforms</h2>
-        <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-[#A1A1A1]">!One upload. A worldwide audience. Deliver audio and video across the platforms your fans already use. Fast Delivery Guaranteed</p>
+        <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-[#A1A1A1]">One upload. A worldwide audience. Deliver audio and video across the platforms your fans already use. Fast Delivery Guaranteed!</p>
       </div>
       <div className="rotate-[-2deg]">
         <Row items={stores1} />
