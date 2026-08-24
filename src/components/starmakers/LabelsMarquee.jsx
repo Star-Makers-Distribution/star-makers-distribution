@@ -9,7 +9,8 @@ const labels = [
 { name: 'MSN Gang', img: `${SHOT}/fc7655504_msn.jpg` },
 { name: 'Next World Music', img: `${SHOT}/1864512cb_nextworld.jpg` },
 { name: 'Jamawap', img: `${SHOT}/07da504e7_jama.webp` },
-{ name: 'JENZ HUB', img: `${SHOT}/f308762a1_images.png` }];
+{ name: 'JENZ HUB', img: `${SHOT}/f308762a1_images.png` },
+{ name: 'NaijaLoaded', img: `${SHOT}/d87d9d812_NAIJAILOADEDPNG2.png` }];
 
 
 export default function LabelsMarquee() {
