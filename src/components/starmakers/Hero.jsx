@@ -1,8 +1,9 @@
 import { ArrowDownRight, ArrowUpRight } from 'lucide-react';
-import { Image } from '@/components/ui/image';
 
 export default function Hero() {return <section id="top" className="relative flex min-h-screen items-end overflow-hidden px-5 pb-12 pt-28 md:px-10 md:pb-16">
-  <Image src="https://media.base44.com/images/public/6a8b7896579934157a739c62/3838c294a_generated_3cbfbc50.png" alt="Recording artist performing under kinetic red and gold light" className="absolute inset-0 h-full w-full opacity-60" fittingType="fill" focalPointX={0.7} /><div className="absolute inset-0 bg-gradient-to-r from-black via-black/55 to-transparent" /><div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-black/30" />
+  <video autoPlay loop muted playsInline className="absolute inset-0 h-full w-full object-cover opacity-60">
+    <source src="https://media.base44.com/videos/public/6a8b7896579934157a739c62/67b7c6680_Artist_performing_hero_bg.mp4" type="video/mp4" />
+  </video><div className="absolute inset-0 bg-gradient-to-r from-black via-black/55 to-transparent" /><div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-black/30" />
   <div className="relative z-10 w-full"><div className="mb-8 flex items-center gap-3 font-mono text-xs uppercase tracking-[.25em] text-[#FFD400]"><span className="h-px w-12 bg-[#FFD400]" />Independent sound. Global scale.</div>
     <h1 className="max-w-6xl text-[14vw] font-black uppercase leading-[.78] tracking-[-.07em] sm:text-[11vw] lg:text-[8.5rem]">Your sound.<br /><span className="text-[#FFD400]">Our reach.</span><br />Global fame.</h1>
     <p className="mt-5 font-mono text-sm uppercase tracking-[.2em] text-[#FFD400] sm:text-base">Africa's No. 1 Music distribution platform, trusted globally.</p>
