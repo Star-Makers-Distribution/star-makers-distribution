@@ -42,7 +42,9 @@ export default function MarketingServices() {
         {/* Services grid */}
         <div className="mt-16">
           <div className="mb-8 flex items-center gap-3">
-            <span className="grid h-9 w-9 place-items-center rounded-xl bg-[#E60000] text-xs font-black text-white">M</span>
+            <span className="grid h-9 w-9 place-items-center rounded-xl bg-[#E60000] text-white">
+              <TrendingUp size={20} strokeWidth={2.5} />
+            </span>
             <h3 className="text-2xl font-black uppercase tracking-tight md:text-3xl">Our Marketing Services</h3>
           </div>
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
