@@ -55,7 +55,7 @@ const features = [
     tag: 'MARKETING',
     desc: 'Smart presave and release links that route fans to the right store in their region and capture pre-release momentum.',
     bullets: ['Presave campaigns', 'One smart link per release', 'Auto region routing', 'Click & conversion analytics'],
-    img: `${SHOT}/481c7099c_generated_image.png`,
+    img: `${SHOT}/01c9c0502_FeatureforTrackScanning.png`,
     Icon: Link2
   },
   {
