@@ -66,8 +66,8 @@ export default function PricingSection() {
           </div>
         </div>
 
-        <p className="mt-6 text-center text-sm text-white/40">
-          Keep 80% of royalties. Retain 100% of your rights. Cancel anytime.
+        <p className="mt-6 text-center text-sm text-white/40">Keep 80% of royalties. Retain 100% of your rights.
+
         </p>
       </div>
     </section>);
