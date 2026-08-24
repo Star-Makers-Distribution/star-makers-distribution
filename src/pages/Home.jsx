@@ -14,9 +14,10 @@ import AboutSection from '@/components/starmakers/AboutSection';
 import StarMakersPublishing from '@/components/starmakers/StarMakersPublishing';
 import FinalCTA from '@/components/starmakers/FinalCTA';
 import StarCursor from '@/components/starmakers/StarCursor';
+import LanguageTranslator from '@/components/starmakers/LanguageTranslator';
 
 export default function Home() {
   return <main className="min-h-screen overflow-hidden bg-[#0A0A0A] text-white selection:bg-[#FFD400] selection:text-black">
-    <StarCursor /><Navbar /><Hero /><PlatformOrbit /><ArtistMarquee /><SpotifyEmbeds /><LabelsMarquee /><Services /><MarketingServices /><FeatureExplorer /><GrowthDashboard /><PricingSection /><DashboardPreview /><StarMakersPublishing /><AboutSection /><FinalCTA />
+    <StarCursor /><Navbar /><Hero /><PlatformOrbit /><ArtistMarquee /><SpotifyEmbeds /><LabelsMarquee /><Services /><MarketingServices /><FeatureExplorer /><GrowthDashboard /><PricingSection /><DashboardPreview /><StarMakersPublishing /><AboutSection /><FinalCTA /><LanguageTranslator />
   </main>;
 }

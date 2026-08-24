@@ -64,18 +64,10 @@ export default function LanguageTranslator({ className = '' }) {
   const label = LANGS.find((l) => l.code === active)?.label || 'English';
 
   return (
-    <div ref={ref} className={`relative ${className}`}>
-      <button
-        type="button"
-        aria-label="Translate site"
-        onClick={() => setOpen((v) => !v)}
-        className="flex items-center gap-1.5 rounded-full border border-white/20 bg-white/5 px-2.5 py-2 text-[10px] font-bold uppercase tracking-widest text-white/80 transition hover:border-[#FFD400]/60 hover:text-white sm:px-3 sm:text-xs"
-      >
-        <Globe size={14} />
-        <span className="max-w-[64px] truncate">{label}</span>
-      </button>
+    <div ref={ref} className={`fixed right-4 bottom-6 z-[90] sm:right-6 sm:bottom-8 ${className}`}>
       {open && (
-        <div className="absolute right-0 z-[80] mt-2 max-h-72 w-44 overflow-y-auto rounded-2xl border border-white/15 bg-[#0A0A0A]/95 p-1.5 shadow-2xl backdrop-blur-xl">
+        <div className="mb-2 w-48 max-h-72 overflow-y-auto rounded-2xl border border-white/15 bg-[#0A0A0A]/95 p-1.5 shadow-2xl backdrop-blur-xl">
+          <div className="px-3 py-1.5 font-mono text-[9px] uppercase tracking-widest text-white/40">Select language</div>
           {LANGS.map((l) => (
             <button
               key={l.code}
@@ -91,6 +83,15 @@ export default function LanguageTranslator({ className = '' }) {
           ))}
         </div>
       )}
+      <button
+        type="button"
+        aria-label="Translate site"
+        onClick={() => setOpen((v) => !v)}
+        className="group grid h-12 w-12 place-items-center rounded-full border border-[#FFD400]/40 bg-black/70 text-[#FFD400] shadow-2xl backdrop-blur-xl transition hover:scale-110 hover:bg-[#FFD400] hover:text-black sm:h-14 sm:w-14"
+      >
+        <Globe size={22} />
+        <span className="pointer-events-none absolute -bottom-9 whitespace-nowrap rounded-full bg-black/80 px-2 py-0.5 font-mono text-[9px] uppercase tracking-widest text-white/0 transition group-hover:text-white/70">{label}</span>
+      </button>
     </div>
   );
 }
