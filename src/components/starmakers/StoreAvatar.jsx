@@ -36,7 +36,7 @@ export default function StoreAvatar({ name, className = 'h-9 w-9' }) {
 
   if (logo.kind === 'img') {
     return (
-      <span className={`grid ${className} shrink-0 place-items-center rounded-full bg-white p-1`}>
+      <span className={`grid ${className} shrink-0 place-items-center overflow-hidden rounded-xl bg-white`}>
         <Image src={logo.url} alt={name} className="h-full w-full object-contain" fittingType="fit" />
       </span>
     );
