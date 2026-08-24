@@ -4,12 +4,13 @@ import PlatformOrbit from '@/components/starmakers/PlatformOrbit';
 import Services from '@/components/starmakers/Services';
 import FeatureExplorer from '@/components/starmakers/FeatureExplorer';
 import GrowthDashboard from '@/components/starmakers/GrowthDashboard';
+import PricingSection from '@/components/starmakers/PricingSection';
 import Artists from '@/components/starmakers/Artists';
 import FinalCTA from '@/components/starmakers/FinalCTA';
 import StarCursor from '@/components/starmakers/StarCursor';
 
 export default function Home() {
   return <main className="min-h-screen overflow-hidden bg-[#0A0A0A] text-white selection:bg-[#FFD400] selection:text-black">
-    <StarCursor /><Navbar /><Hero /><PlatformOrbit /><Services /><FeatureExplorer /><GrowthDashboard /><Artists /><FinalCTA />
+    <StarCursor /><Navbar /><Hero /><PlatformOrbit /><Services /><FeatureExplorer /><GrowthDashboard /><PricingSection /><Artists /><FinalCTA />
   </main>;
 }
