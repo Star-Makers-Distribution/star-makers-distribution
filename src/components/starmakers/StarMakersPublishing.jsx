@@ -19,6 +19,7 @@ const proLogos = [
   { name: 'SoundExchange', img: 'https://upload.wikimedia.org/wikipedia/commons/4/4b/SoundExchange_logo.svg' },
   { name: 'LyricFind', img: 'https://upload.wikimedia.org/wikipedia/commons/3/33/LyricFind_logo.png' },
   { name: 'Musixmatch', img: 'https://upload.wikimedia.org/wikipedia/commons/b/b2/Musixmatch_horizontal_logo_on_white.svg' },
+  { name: 'COSON', img: 'https://media.base44.com/images/public/6a8b7896579934157a739c62/27601c709_copyright_society_of_nigeria_coson__cover.jpeg' },
 ];
 
 // GMR (Global Music Rights) has no freely-hosted official logo — rendered as a text plate.
@@ -110,6 +111,9 @@ export default function StarMakersPublishing() {
                 <span className="text-center text-sm font-black uppercase tracking-tight text-black">{p}</span>
               </div>
             ))}
+            <span className="animate-float grid h-14 w-44 place-items-center rounded-xl border border-[#FFC400]/40 bg-white/[.04] px-4 backdrop-blur-md" style={{ animationDelay: '1s', animationDuration: '6s' }}>
+              <span className="text-sm font-black uppercase tracking-tight text-[#FFC400]">and many more</span>
+            </span>
           </div>
         </div>
 
