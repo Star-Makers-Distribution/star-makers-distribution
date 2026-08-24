@@ -51,7 +51,7 @@ export default function AboutSection() {
             <div className="absolute -left-10 -bottom-10 h-40 w-40 rounded-full bg-[#E60000]/12 blur-3xl transition group-hover:bg-[#E60000]/25" />
             <div className="relative">
               <div className="mb-6 flex items-center gap-4">
-                <span className="grid h-12 w-12 place-items-center rounded-2xl bg-[#E60000] text-white">
+                <span className="grid h-12 w-12 place-items-center rounded-2xl text-white bg-[#ff990a]">
                   <Globe2 size={22} />
                 </span>
                 <h3 className="text-2xl font-black uppercase tracking-tight md:text-3xl">Our Vision</h3>
@@ -93,14 +93,14 @@ export default function AboutSection() {
                 href="https://forms.zohopublic.com/starmakersdistribution/form/RequestanInvite/formperma/21gm4cP-QlLFxtOdOvtYGpBoQqMfxlKwt5yuAzALRME"
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-3 rounded-full bg-[#FFD400] px-8 py-4 font-bold text-black transition hover:bg-white"
-              >
+                className="inline-flex items-center gap-3 rounded-full bg-[#FFD400] px-8 py-4 font-bold text-black transition hover:bg-white">
+                
                 Join Star Makers <ArrowUpRight size={18} />
               </a>
             </div>
           </div>
         </div>
       </div>
-    </section>
-  );
+    </section>);
+
 }
