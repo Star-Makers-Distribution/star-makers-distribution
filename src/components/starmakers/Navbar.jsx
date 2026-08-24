@@ -12,6 +12,7 @@ const links = [
   ['Royalties', '#royalties'],
   ['Pricing', '#pricing'],
   ['Dashboard', '#dashboard'],
+  ['Publishing', '#publishing'],
   ['About', '#about'],
 ];
 export default function Navbar() {
