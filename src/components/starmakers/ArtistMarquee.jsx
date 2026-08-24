@@ -7,7 +7,7 @@ const artists1 = [
 { name: 'Big Fearless', img: `${SHOT}/8dda7e5d8_BIGFEARLESS.JPEG` },
 { name: 'BIGKHALID', img: `${SHOT}/e4545beb3_BIGKHALID.JPG` },
 { name: 'Jaywon', img: `${SHOT}/13e4d6edd_JAYWON.JPEG` },
-{ name: 'Jenz', img: `${SHOT}/829c91053_JENZ.JPEG` },
+{ name: 'Smur Lee', img: `${SHOT}/64634c6e2_SMURLEE.JPG` },
 { name: 'Oritse Femi', img: `${SHOT}/ee12bc80f_ORITSEFEMI.JPEG` }];
 
 
@@ -15,7 +15,7 @@ const artists2 = [
 { name: 'Richplug', img: `${SHOT}/bf225aa8c_RICHPLUG.JPEG` },
 { name: 'Rord Kelly', img: `${SHOT}/f9361a8ff_RORDKELLY.jpg` },
 { name: 'Sammie Ca$h', img: `${SHOT}/4131b84c1_SAMMIECAH.PNG` },
-{ name: 'Smur Lee', img: `${SHOT}/64634c6e2_SMURLEE.JPG` },
+{ name: 'Jenz', img: `${SHOT}/829c91053_JENZ.JPEG` },
 { name: 'Tusure', img: `${SHOT}/9a8bfe0dc_TUSURE.JPEG` },
 { name: 'Yungmillz', img: `${SHOT}/57e503d8c_YUNGMILLZ.JPG` }];
 
