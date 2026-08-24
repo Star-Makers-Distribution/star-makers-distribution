@@ -90,11 +90,11 @@ export default function AboutSection() {
             <div className="flex items-center gap-4">
               <InfinityIcon size={44} className="hidden shrink-0 text-[#FFD400] md:block" />
               <a
-                href="https://forms.zohopublic.com/starmakersdistribution/form/RequestanInvite/formperma/21gm4cP-QlLFxtOdOvtYGpBoQqMfxlKwt5yuAzALRME"
+                href="https://app.starmakersdistro.com/register"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-3 rounded-full bg-[#FFD400] px-8 py-4 font-bold text-black transition hover:bg-white">
-                
+
                 Join Star Makers <ArrowUpRight size={18} />
               </a>
             </div>

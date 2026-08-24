@@ -45,11 +45,11 @@ export default function PricingSection() {
           <p className="mt-2 font-mono text-xs uppercase tracking-widest text-white/50">$10 billed annually</p>
 
           <a
-            href="https://forms.zohopublic.com/starmakersdistribution/form/RequestanInvite/formperma/21gm4cP-QlLFxtOdOvtYGpBoQqMfxlKwt5yuAzALRME"
+            href="https://app.starmakersdistro.com/register"
             target="_blank"
             rel="noreferrer"
             className="pulse-button mt-8 flex w-full items-center justify-center gap-3 rounded-full bg-[#ff8400] px-7 py-4 font-bold text-black transition hover:bg-[#FFD400]">
-            
+
             Get started <ArrowUpRight size={18} />
           </a>
 

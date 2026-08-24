@@ -33,7 +33,7 @@ export default function FinalCTA() {
               Keep 80% of your royalties and retain 100% of your rights—with a team invested in your growth.
             </p>
             <a
-              href="https://forms.zohopublic.com/starmakersdistribution/form/RequestanInvite/formperma/21gm4cP-QlLFxtOdOvtYGpBoQqMfxlKwt5yuAzALRME"
+              href="https://app.starmakersdistro.com/register"
               target="_blank"
               rel="noreferrer"
               className="mt-6 inline-flex items-center gap-5 rounded-full bg-black px-8 py-4 font-bold text-white"

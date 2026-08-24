@@ -33,11 +33,11 @@ Create. Distribute. Manage. Grow. All in one place.</p>
             </ul>
           </div>
           <a
-            href="https://dashboard.starmakersdistro.com/"
+            href="https://app.starmakersdistro.com/"
             target="_blank"
             rel="noreferrer"
             className="mt-10 flex w-fit items-center gap-4 rounded-full bg-black px-7 py-4 font-bold text-white transition hover:bg-[#E60000]">
-            
+
             Open the dashboard <ArrowUpRight size={18} />
           </a>
         </div>
