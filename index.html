@@ -6,8 +6,36 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="manifest" href="/manifest.json" />
     <title>Base44 APP</title>
+
+    <!-- Auto-translate to the visitor's language on first visit -->
+    <script>
+      (function () {
+        try {
+          if (!/googtrans=/.test(document.cookie)) {
+            var lang = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
+            var base = lang.split('-')[0];
+            if (base && base !== 'en') {
+              var domain = '.' + location.hostname.split('.').slice(-2).join('.');
+              document.cookie = 'googtrans=/en/' + base + '; path=/';
+              document.cookie = 'googtrans=/en/' + base + '; path=/; domain=' + domain;
+            }
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="text/javascript">
+      function googleTranslateElementInit() {
+        new google.translate.TranslateElement({
+          pageLanguage: 'en',
+          autoDisplay: false,
+          includedLanguages: 'es,fr,pt,de,it,nl,ru,ar,hi,zh-CN,ja,ko,tr,id,vi,sw,yo,ig,ha'
+        }, 'google_translate_element');
+      }
+    </script>
+    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" async></script>
   </head>
   <body>
+    <div id="google_translate_element" style="display:none"></div>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
