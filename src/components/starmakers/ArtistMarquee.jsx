@@ -3,21 +3,21 @@ import { Image } from '@/components/ui/image';
 const SHOT = 'https://media.base44.com/images/public/6a8b7896579934157a739c62';
 
 const artists1 = [
-{ name: 'Benzy', img: `${SHOT}/f77137be2_BENZY_WGT.JPG` },
+{ name: 'Benzy_wgt', img: `${SHOT}/f77137be2_BENZY_WGT.JPG` },
 { name: 'Big Fearless', img: `${SHOT}/8dda7e5d8_BIGFEARLESS.JPEG` },
-{ name: 'Big Khalid', img: `${SHOT}/e4545beb3_BIGKHALID.JPG` },
+{ name: 'BIGKHALID', img: `${SHOT}/e4545beb3_BIGKHALID.JPG` },
 { name: 'Jaywon', img: `${SHOT}/13e4d6edd_JAYWON.JPEG` },
 { name: 'Jenz', img: `${SHOT}/829c91053_JENZ.JPEG` },
-{ name: 'Oritsefemi', img: `${SHOT}/ee12bc80f_ORITSEFEMI.JPEG` }];
+{ name: 'Oritse Femi', img: `${SHOT}/ee12bc80f_ORITSEFEMI.JPEG` }];
 
 
 const artists2 = [
-{ name: 'Rich Plug', img: `${SHOT}/bf225aa8c_RICHPLUG.JPEG` },
+{ name: 'Richplug', img: `${SHOT}/bf225aa8c_RICHPLUG.JPEG` },
 { name: 'Rord Kelly', img: `${SHOT}/f9361a8ff_RORDKELLY.jpg` },
-{ name: 'Sammie Cah', img: `${SHOT}/4131b84c1_SAMMIECAH.PNG` },
-{ name: 'Smurlee', img: `${SHOT}/64634c6e2_SMURLEE.JPG` },
+{ name: 'Sammie Ca$h', img: `${SHOT}/4131b84c1_SAMMIECAH.PNG` },
+{ name: 'Smur Lee', img: `${SHOT}/64634c6e2_SMURLEE.JPG` },
 { name: 'Tusure', img: `${SHOT}/9a8bfe0dc_TUSURE.JPEG` },
-{ name: 'Yung Millz', img: `${SHOT}/57e503d8c_YUNGMILLZ.JPG` }];
+{ name: 'Yungmillz', img: `${SHOT}/57e503d8c_YUNGMILLZ.JPG` }];
 
 
 const Card = ({ a }) =>
