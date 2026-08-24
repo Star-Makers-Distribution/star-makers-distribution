@@ -136,6 +136,9 @@ export default function FinalCTA() {
         {/* Bottom bar */}
         <div className="mt-16 flex flex-col items-center justify-between gap-6 border-t border-white/15 pt-8 md:flex-row">
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
+            <a href="mailto:support@starmakersdistro.com" className="inline-flex items-center gap-2 text-sm text-white/60 transition hover:text-[#FFD400]">
+              <Mail size={15} /> support@starmakersdistro.com
+            </a>
             <a href="mailto:marketing@starmakersdistro.com" className="inline-flex items-center gap-2 text-sm text-white/60 transition hover:text-[#FFD400]">
               <Mail size={15} /> marketing@starmakersdistro.com
             </a>
