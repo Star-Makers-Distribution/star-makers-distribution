@@ -123,7 +123,7 @@ export default function MarketingServices() {
             </a>
             <a
               href="mailto:marketing@starmakersdistro.com"
-              className="inline-flex w-fit items-center gap-2 font-mono text-sm tracking-widest text-white/70 transition hover:text-[#FFD400] lowercase no-underline">
+              className="inline-flex w-fit items-center gap-2 font-mono text-sm tracking-widest text-white/70 transition hover:text-[#FFD400] lowercase no-underline not-italic">
               
               <Mail size={16} /> marketing@starmakersdistro.com
             </a>
