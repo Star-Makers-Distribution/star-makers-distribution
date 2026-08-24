@@ -23,7 +23,13 @@ export default function Navbar() {
     </header>
     <div className={`fixed inset-0 z-[60] bg-[#E60000] transition-all duration-500 ${open ? 'visible opacity-100' : 'invisible opacity-0'}`}>
       <button aria-label="Close menu" onClick={() => setOpen(false)} className="absolute right-6 top-6 grid h-12 w-12 place-items-center rounded-full bg-black"><X /></button>
-      <nav className="flex h-full flex-col justify-center px-7 md:px-20 bg-[hsl(var(--sidebar-accent))]">{links.map(([label, href], i) => <a key={label} onClick={() => setOpen(false)} href={href} className="group flex items-center justify-between border-b border-black/20 py-4 text-4xl font-black uppercase tracking-tighter text-black transition hover:pl-4 md:text-7xl"><span><sup className="mr-4 font-mono text-xs">{String(i + 1).padStart(2, '0')}</sup>{label}</span><ArrowUpRight className="transition group-hover:rotate-45" /></a>)}</nav>
+      <nav className="flex h-full flex-col justify-center px-7 md:px-20 bg-[hsl(var(--sidebar-accent))]">
+        {links.map(([label, href], i) => <a key={label} onClick={() => setOpen(false)} href={href} className="group flex items-center justify-between border-b border-black/20 py-4 text-4xl font-black uppercase tracking-tighter text-black transition hover:pl-4 md:text-7xl"><span><sup className="mr-4 font-mono text-xs">{String(i + 1).padStart(2, '0')}</sup>{label}</span><ArrowUpRight className="transition group-hover:rotate-45" /></a>)}
+        <div className="mt-8 flex flex-wrap gap-3">
+          <a onClick={() => setOpen(false)} href="https://app.starmakersdistro.com/" target="_blank" rel="noreferrer" className="flex-1 rounded-full border-2 border-black px-6 py-3 text-center text-lg font-black uppercase tracking-tight text-black transition hover:bg-black hover:text-white">Sign in</a>
+          <a onClick={() => setOpen(false)} href="https://app.starmakersdistro.com/register" target="_blank" rel="noreferrer" className="flex-1 rounded-full bg-[#e67a00] px-6 py-3 text-center text-lg font-black uppercase tracking-tight text-black transition hover:bg-[#FFD400]">Sign up</a>
+        </div>
+      </nav>
     </div>
   </>;
 }
