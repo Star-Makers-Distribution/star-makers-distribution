@@ -8,6 +8,7 @@ const links = [
   ['Artists', '#artists-marquee'],
   ['Labels', '#labels'],
   ['Services', '#services'],
+  ['Marketing', '#marketing'],
   ['Features', '#features'],
   ['Royalties', '#royalties'],
   ['Pricing', '#pricing'],
