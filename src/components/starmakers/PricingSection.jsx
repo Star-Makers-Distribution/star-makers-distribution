@@ -33,9 +33,9 @@ export default function PricingSection() {
 
       <div className="relative mx-auto mt-14 max-w-lg">
         <div className="rounded-[2rem] border border-[#FFD400]/40 bg-white/[.05] p-8 backdrop-blur-xl md:p-10">
-          <div className="flex items-center justify-between">
+          <div className="flex items-center justify-between bg-[#000000]">
             <span className="font-mono text-xs uppercase tracking-widest text-[#FFD400]">Pro</span>
-            <span className="rounded-full border border-[#E60000]/50 px-3 py-1 font-mono text-[10px] uppercase tracking-widest text-[hsl(var(--destructive-foreground))]">All access</span>
+            <span className="rounded-full border border-[#E60000]/50 px-3 py-1 font-mono text-[10px] uppercase tracking-widest text-[#E60000]">All access</span>
           </div>
 
           <div className="mt-8 flex items-end gap-2">
