@@ -1,4 +1,4 @@
-import { ListMusic, ShoppingBag, Store, TrendingUp, Instagram, Users, Clapperboard, Target, ArrowUpRight } from 'lucide-react';
+import { ListMusic, ShoppingBag, Store, TrendingUp, Instagram, Users, Clapperboard, Target, ArrowUpRight, Mail } from 'lucide-react';
 import StoreAvatar from '@/components/starmakers/StoreAvatar';
 
 const services = [
@@ -120,6 +120,12 @@ export default function MarketingServices() {
               className="pulse-button inline-flex w-fit items-center gap-3 rounded-full bg-[#FFD400] px-8 py-4 font-bold text-black transition hover:bg-white"
             >
               Start your campaign <ArrowUpRight size={18} />
+            </a>
+            <a
+              href="mailto:marketing@starmakersdistro.com"
+              className="inline-flex w-fit items-center gap-2 font-mono text-sm uppercase tracking-widest text-white/70 transition hover:text-[#FFD400]"
+            >
+              <Mail size={16} /> marketing@starmakersdistro.com
             </a>
           </div>
         </div>
