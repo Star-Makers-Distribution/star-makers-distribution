@@ -42,12 +42,12 @@ export default function DashboardPreview() {
           </a>
         </div>
 
-        <div className="relative rotate-1 overflow-hidden rounded-[2rem] border-4 border-black bg-black shadow-[14px_14px_0_#E60000]">
+        <div className="relative aspect-[4/3] rotate-1 overflow-hidden rounded-[2rem] border-4 border-black bg-black shadow-[14px_14px_0_#E60000]">
           <Image
             src="https://media.base44.com/images/public/6a8b7896579934157a739c62/79d77f381_EEC35410-4328-4940-9875-2A43F20BD5F3.PNG"
             alt="Star Makers Distribution dashboard preview on mobile and desktop"
-            className="w-full"
-            fittingType="fill"
+            className="h-full w-full"
+            fittingType="fit"
           />
         </div>
       </div>
