@@ -2,15 +2,15 @@ import { ListMusic, ShoppingBag, Store, TrendingUp, Instagram, Users, Clapperboa
 import StoreAvatar from '@/components/starmakers/StoreAvatar';
 
 const services = [
-  { icon: ListMusic, title: 'Editorial Playlist Pitching', desc: 'Strategic pitching to editorial and curated playlists across major streaming platforms.' },
-  { icon: ShoppingBag, title: 'Exclusive Store Promotions', desc: 'Promotional opportunities and campaigns across leading digital music stores.' },
-  { icon: Store, title: 'In-Store Advertising', desc: 'Increased visibility through promotional placements within music platforms and stores.' },
-  { icon: TrendingUp, title: 'TikTok Advertising', desc: 'Targeted campaigns designed to increase awareness, streams, engagement, and sound usage.' },
-  { icon: Instagram, title: 'Meta Advertising', desc: 'Performance-driven advertising across Instagram and Facebook.' },
-  { icon: Users, title: 'TikTok Influencer Marketing', desc: 'From micro-influencers to large creators, we connect your music with creators who can turn your sound into content and trends.' },
-  { icon: Clapperboard, title: 'Instagram Reels Promotion', desc: 'Strategic promotion through creators and music-focused pages to increase discovery and engagement.' },
-  { icon: Target, title: 'Custom Campaign Strategy', desc: 'A campaign designed around your budget, target audience, release objectives, and desired results.' },
-];
+{ icon: ListMusic, title: 'Editorial Playlist Pitching', desc: 'Strategic pitching to editorial and curated playlists across major streaming platforms.' },
+{ icon: ShoppingBag, title: 'Exclusive Store Promotions', desc: 'Promotional opportunities and campaigns across leading digital music stores.' },
+{ icon: Store, title: 'In-Store Advertising', desc: 'Increased visibility through promotional placements within music platforms and stores.' },
+{ icon: TrendingUp, title: 'TikTok Advertising', desc: 'Targeted campaigns designed to increase awareness, streams, engagement, and sound usage.' },
+{ icon: Instagram, title: 'Meta Advertising', desc: 'Performance-driven advertising across Instagram and Facebook.' },
+{ icon: Users, title: 'TikTok Influencer Marketing', desc: 'From micro-influencers to large creators, we connect your music with creators who can turn your sound into content and trends.' },
+{ icon: Clapperboard, title: 'Instagram Reels Promotion', desc: 'Strategic promotion through creators and music-focused pages to increase discovery and engagement.' },
+{ icon: Target, title: 'Custom Campaign Strategy', desc: 'A campaign designed around your budget, target audience, release objectives, and desired results.' }];
+
 
 const provenPlatforms = ['Spotify', 'Apple Music', 'Boomplay', 'YouTube Music', 'Deezer', 'Audiomack'];
 const featuredArtists = ['Rord Kelly', 'Oritse Femi', 'Smur Lee', 'Jaywon', 'BIGKHALID'];
@@ -46,18 +46,18 @@ export default function MarketingServices() {
             <h3 className="text-2xl font-black uppercase tracking-tight md:text-3xl">Our Marketing Services</h3>
           </div>
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {services.map(({ icon: Icon, title, desc }) => (
-              <div
-                key={title}
-                className="group flex flex-col rounded-2xl border border-white/12 bg-white/[.03] p-6 backdrop-blur-md transition duration-300 hover:-translate-y-1 hover:border-[#FFD400]/60 hover:bg-white/[.06]"
-              >
+            {services.map(({ icon: Icon, title, desc }) =>
+            <div
+              key={title}
+              className="group flex flex-col rounded-2xl border border-white/12 bg-white/[.03] p-6 backdrop-blur-md transition duration-300 hover:-translate-y-1 hover:border-[#FFD400]/60 hover:bg-white/[.06]">
+              
                 <span className="mb-5 grid h-12 w-12 place-items-center rounded-xl bg-gradient-to-br from-[#E60000] to-[#FFD400] text-black transition group-hover:scale-110">
                   <Icon size={22} strokeWidth={2.4} />
                 </span>
                 <h4 className="text-base font-black uppercase leading-tight tracking-tight">{title}</h4>
                 <p className="mt-2 text-sm leading-relaxed text-white/60">{desc}</p>
               </div>
-            ))}
+            )}
           </div>
         </div>
 
@@ -85,11 +85,11 @@ export default function MarketingServices() {
               The go-to marketing team<br />for artists and labels
             </h3>
             <p className="mt-6 text-lg leading-relaxed text-white/70">
-              From {featuredArtists.map((a, i) => (
-                <span key={a}>
-                  <span className="font-bold text-white">{a}</span>{i < featuredArtists.length - 1 ? (i === featuredArtists.length - 2 ? ' and ' : ', ') : ''}
+              From {featuredArtists.map((a, i) =>
+              <span key={a}>
+                  <span className="font-bold text-white">{a}</span>{i < featuredArtists.length - 1 ? i === featuredArtists.length - 2 ? ' and ' : ', ' : ''}
                 </span>
-              ))}, and hundreds of other artist and label campaigns, our marketing team has helped drive releases to chart-topping positions and major editorial playlist placements across the world's leading music platforms.
+              )}, and hundreds of other artist and label campaigns, our marketing team has helped drive releases to chart-topping positions and major editorial playlist placements across the world's leading music platforms.
             </p>
             <p className="mt-4 text-lg leading-relaxed text-white/70">
               We combine strategic playlist pitching, digital advertising, influencer campaigns, platform promotions, and release strategy to turn great music into measurable momentum.
@@ -103,12 +103,12 @@ export default function MarketingServices() {
             <div>
               <span className="font-mono text-xs uppercase tracking-[.25em] text-white/50">Visibility generated across</span>
               <div className="mt-5 flex flex-wrap gap-4">
-                {provenPlatforms.map((name) => (
-                  <div key={name} className="flex items-center gap-3 rounded-2xl border border-white/12 bg-black/30 px-4 py-3 transition hover:border-[#FFD400]/60">
+                {provenPlatforms.map((name) =>
+                <div key={name} className="flex items-center gap-3 rounded-2xl border border-white/12 bg-black/30 px-4 py-3 transition hover:border-[#FFD400]/60">
                     <StoreAvatar name={name} className="h-9 w-9" />
                     <span className="text-sm font-black uppercase tracking-tight">{name}</span>
                   </div>
-                ))}
+                )}
                 <span className="grid place-items-center rounded-2xl border border-dashed border-white/15 px-4 py-3 font-mono text-xs uppercase tracking-widest text-white/45">+ many more</span>
               </div>
             </div>
@@ -117,19 +117,19 @@ export default function MarketingServices() {
               href="https://app.starmakersdistro.com/register"
               target="_blank"
               rel="noreferrer"
-              className="pulse-button inline-flex w-fit items-center gap-3 rounded-full bg-[#FFD400] px-8 py-4 font-bold text-black transition hover:bg-white"
-            >
+              className="pulse-button inline-flex w-fit items-center gap-3 rounded-full bg-[#FFD400] px-8 py-4 font-bold text-black transition hover:bg-white">
+              
               Start your campaign <ArrowUpRight size={18} />
             </a>
             <a
               href="mailto:marketing@starmakersdistro.com"
-              className="inline-flex w-fit items-center gap-2 font-mono text-sm uppercase tracking-widest text-white/70 transition hover:text-[#FFD400]"
-            >
+              className="inline-flex w-fit items-center gap-2 font-mono text-sm tracking-widest text-white/70 transition hover:text-[#FFD400] lowercase no-underline">
+              
               <Mail size={16} /> marketing@starmakersdistro.com
             </a>
           </div>
         </div>
       </div>
-    </section>
-  );
+    </section>);
+
 }
