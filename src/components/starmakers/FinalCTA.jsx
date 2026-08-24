@@ -124,11 +124,6 @@ export default function FinalCTA() {
                   </Link>
                 </li>
               ))}
-              <li>
-                <a href="https://starmakersdistro.tawk.help/" target="_blank" rel="noreferrer" className="text-sm font-semibold text-white/80 transition hover:translate-x-1 hover:text-[#FFD400] inline-block">
-                  Support Center
-                </a>
-              </li>
             </ul>
           </nav>
         </div>
