@@ -1,4 +1,60 @@
-const stores1 = ['Spotify', 'Apple Music', 'Boomplay', 'Audiomack', 'YouTube Music', 'VEVO', 'Deezer', 'TIDAL'];
-const stores2 = ['Amazon Music', 'TikTok', 'Instagram', 'Facebook', 'Triller', 'SoundCloud', 'Pandora', 'iHeartRadio'];
-const Row = ({ items, reverse = false }) => <div className="marquee-mask my-4 flex overflow-hidden"><div className={`flex min-w-max gap-4 ${reverse ? 'animate-marquee-reverse' : 'animate-marquee'}`}>{[...items, ...items].map((name, i) => <div title="Global delivery & reporting" key={`${name}-${i}`} className="platform-chip group flex h-24 min-w-[220px] items-center justify-center rounded-full border border-white/15 bg-white/[.06] px-8 text-center text-xl font-black tracking-tight backdrop-blur-md transition hover:border-[#FFD400] hover:bg-[#FFD400] hover:text-black"><span className="mr-3 h-2 w-2 rounded-full transition group-hover:bg-black bg-[#ff9705]" />{name}</div>)}</div></div>;
-export default function PlatformOrbit() {return <section id="platforms" className="relative py-28 md:py-40"><div className="absolute left-1/2 top-28 h-72 w-72 -translate-x-1/2 rounded-full bg-[#E60000]/15 blur-[110px]" /><div className="relative mx-auto mb-16 max-w-6xl px-5 text-center"><span className="font-mono text-xs uppercase tracking-[.3em] text-[#FFD400]">The streaming nebula</span><div className="mt-4 text-8xl font-black tracking-[-.08em] text-white md:text-[11rem]">400<span className="text-[#ffaa00]">+</span></div><h2 className="-mt-3 text-3xl font-black uppercase tracking-tight md:text-5xl">Stores & Platforms</h2><p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-[#A1A1A1]">One upload. A worldwide audience. Deliver audio and video across the platforms your fans already use.</p></div><div className="rotate-[-2deg]"><Row items={stores1} /><Row items={stores2} reverse /></div></section>;}
+import { Image } from '@/components/ui/image';
+
+const CDNB = 'https://cdn.simpleicons.org';
+const stores1 = [
+  { name: 'Spotify', slug: 'spotify', color: '#1DB954' },
+  { name: 'Apple Music', slug: 'applemusic', color: '#FA243C' },
+  { name: 'Boomplay', slug: 'boomplay', color: '#FF6B00' },
+  { name: 'Audiomack', slug: 'audiomack', color: '#FFA200' },
+  { name: 'YouTube Music', slug: 'youtubemusic', color: '#FF0000' },
+  { name: 'VEVO', slug: 'vevo', color: '#FF1A1A' },
+  { name: 'Deezer', slug: 'deezer', color: '#FEAA2D' },
+  { name: 'TIDAL', slug: 'tidal', color: '#000000' },
+];
+const stores2 = [
+  { name: 'Amazon Music', slug: 'amazonmusic', color: '#25D1DA' },
+  { name: 'TikTok', slug: 'tiktok', color: '#FF0050' },
+  { name: 'Instagram', slug: 'instagram', color: '#E4405F' },
+  { name: 'Facebook', slug: 'facebook', color: '#0866FF' },
+  { name: 'Triller', slug: 'triller', color: '#FF0089' },
+  { name: 'SoundCloud', slug: 'soundcloud', color: '#FF5500' },
+  { name: 'Pandora', slug: 'pandora', color: '#3A75C4' },
+  { name: 'iHeartRadio', slug: 'iheartradio', color: '#C6002B' },
+];
+
+const Row = ({ items, reverse = false }) => (
+  <div className="marquee-mask my-4 flex overflow-hidden">
+    <div className={`flex min-w-max gap-4 ${reverse ? 'animate-marquee-reverse' : 'animate-marquee'}`}>
+      {[...items, ...items].map((p, i) => (
+        <div
+          title="Global delivery & reporting"
+          key={`${p.name}-${i}`}
+          className="platform-chip group flex h-24 min-w-[220px] items-center justify-center gap-4 rounded-full border border-white/15 bg-white/[.06] px-8 text-center backdrop-blur-md transition hover:border-[#FFD400] hover:bg-[#FFD400] hover:text-black"
+        >
+          <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-white/95 transition group-hover:bg-black">
+            <Image src={`${CDNB}/${p.slug}`} alt={`${p.name} logo`} className="h-7 w-7" fittingType="fit" />
+          </span>
+          <span className="text-lg font-black tracking-tight">{p.name}</span>
+        </div>
+      ))}
+    </div>
+  </div>
+);
+
+export default function PlatformOrbit() {
+  return (
+    <section id="platforms" className="relative py-28 md:py-40">
+      <div className="absolute left-1/2 top-28 h-72 w-72 -translate-x-1/2 rounded-full bg-[#E60000]/15 blur-[110px]" />
+      <div className="relative mx-auto mb-16 max-w-6xl px-5 text-center">
+        <span className="font-mono text-xs uppercase tracking-[.3em] text-[#FFD400]">The streaming nebula</span>
+        <div className="mt-4 text-8xl font-black tracking-[-.08em] text-white md:text-[11rem]">400<span className="text-[#ffaa00]">+</span></div>
+        <h2 className="-mt-3 text-3xl font-black uppercase tracking-tight md:text-5xl">Stores & Platforms</h2>
+        <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-[#A1A1A1]">One upload. A worldwide audience. Deliver audio and video across the platforms your fans already use.</p>
+      </div>
+      <div className="rotate-[-2deg]">
+        <Row items={stores1} />
+        <Row items={stores2} reverse />
+      </div>
+    </section>
+  );
+}
