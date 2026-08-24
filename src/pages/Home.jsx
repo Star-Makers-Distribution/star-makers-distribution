@@ -9,11 +9,12 @@ import GrowthDashboard from '@/components/starmakers/GrowthDashboard';
 import PricingSection from '@/components/starmakers/PricingSection';
 import DashboardPreview from '@/components/starmakers/DashboardPreview';
 import AboutSection from '@/components/starmakers/AboutSection';
+import StarMakersPublishing from '@/components/starmakers/StarMakersPublishing';
 import FinalCTA from '@/components/starmakers/FinalCTA';
 import StarCursor from '@/components/starmakers/StarCursor';
 
 export default function Home() {
   return <main className="min-h-screen overflow-hidden bg-[#0A0A0A] text-white selection:bg-[#FFD400] selection:text-black">
-    <StarCursor /><Navbar /><Hero /><PlatformOrbit /><ArtistMarquee /><LabelsMarquee /><Services /><FeatureExplorer /><GrowthDashboard /><PricingSection /><DashboardPreview /><AboutSection /><FinalCTA />
+    <StarCursor /><Navbar /><Hero /><PlatformOrbit /><ArtistMarquee /><LabelsMarquee /><Services /><FeatureExplorer /><GrowthDashboard /><PricingSection /><DashboardPreview /><AboutSection /><StarMakersPublishing /><FinalCTA />
   </main>;
 }
