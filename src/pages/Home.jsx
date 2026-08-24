@@ -2,6 +2,7 @@ import Navbar from '@/components/starmakers/Navbar';
 import Hero from '@/components/starmakers/Hero';
 import PlatformOrbit from '@/components/starmakers/PlatformOrbit';
 import ArtistMarquee from '@/components/starmakers/ArtistMarquee';
+import LabelsMarquee from '@/components/starmakers/LabelsMarquee';
 import Services from '@/components/starmakers/Services';
 import FeatureExplorer from '@/components/starmakers/FeatureExplorer';
 import GrowthDashboard from '@/components/starmakers/GrowthDashboard';
@@ -12,6 +13,6 @@ import StarCursor from '@/components/starmakers/StarCursor';
 
 export default function Home() {
   return <main className="min-h-screen overflow-hidden bg-[#0A0A0A] text-white selection:bg-[#FFD400] selection:text-black">
-    <StarCursor /><Navbar /><Hero /><PlatformOrbit /><ArtistMarquee /><Services /><FeatureExplorer /><GrowthDashboard /><PricingSection /><Artists /><FinalCTA />
+    <StarCursor /><Navbar /><Hero /><PlatformOrbit /><ArtistMarquee /><LabelsMarquee /><Services /><FeatureExplorer /><GrowthDashboard /><PricingSection /><Artists /><FinalCTA />
   </main>;
 }
