@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Search, ArrowUpRight } from 'lucide-react';
 import { popularStores, storesByLetter } from '@/data/stores';
+import StoreAvatar from '@/components/starmakers/StoreAvatar';
 
 export default function Stores() {
   const [query, setQuery] = useState('');
@@ -78,9 +79,7 @@ export default function Stores() {
                   key={name}
                   className="flex items-center gap-3 rounded-2xl border border-white/15 bg-white/[.04] px-5 py-4 backdrop-blur-md transition hover:border-[#FFD400] hover:bg-[#FFD400] hover:text-black"
                 >
-                  <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-white/95 text-black">
-                    <span className="text-sm font-black">{name.charAt(0)}</span>
-                  </span>
+                  <StoreAvatar name={name} className="h-10 w-10" />
                   <span className="text-sm font-black uppercase tracking-tight">{name}</span>
                 </div>
               ))}
@@ -116,10 +115,10 @@ export default function Stores() {
                   {group.names.map((name) => (
                     <span
                       key={name}
-                      className="flex items-center gap-2 border-b border-white/5 py-2 text-sm font-semibold text-white/85 transition hover:text-[#FFD400]"
+                      className="flex items-center gap-2.5 border-b border-white/5 py-2 text-sm font-semibold text-white/85 transition hover:text-[#FFD400]"
                     >
-                      <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#E60000]" />
-                      {name}
+                      <StoreAvatar name={name} className="h-7 w-7" />
+                      <span className="truncate">{name}</span>
                     </span>
                   ))}
                 </div>

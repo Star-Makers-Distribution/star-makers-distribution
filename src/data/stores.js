@@ -236,3 +236,102 @@ export const storesByLetter = [
 ];
 
 export const totalStores = storesByLetter.reduce((sum, g) => sum + g.names.length, 0);
+
+// Logo map: store name -> Simple Icons slug (verified against cdn.simpleicons.org)
+// or { img: url } for custom logo images. Anything not listed falls back to an
+// initial-letter avatar in the UI.
+const storeLogos = {
+  // Simple Icons slugs (black SVG served on a white chip)
+  'Spotify': 'spotify',
+  'Apple Music': 'applemusic',
+  'YouTube Music': 'youtubemusic',
+  'YouTube': 'youtube',
+  'YouTube Content ID': 'youtube',
+  'TikTok': 'tiktok',
+  'Amazon Music': 'amazonmusic',
+  'Tidal': 'tidal',
+  'Pandora': 'pandora',
+  'Soundcloud': 'soundcloud',
+  'Instagram': 'instagram',
+  'Facebook': 'facebook',
+  'Shazam': 'shazam',
+  'Beatport': 'beatport',
+  'Audiomack': 'audiomack',
+  'Napster': 'napster',
+  'Triller': 'triller',
+  'Twitch': 'twitch',
+  'Peloton': 'peloton',
+  'iHeart': 'iheartradio',
+  'Acer': 'acer',
+  'Agora': 'agora',
+  'AirAsia': 'airasia',
+  'Alipay': 'alipay',
+  'Astro': 'astro',
+  'Bandcamp': 'bandcamp',
+  'Bilibili': 'bilibili',
+  'Bose': 'bose',
+  'Canva': 'canva',
+  'Coda Music': 'coda',
+  'Discogs': 'discogs',
+  'Douban Music': 'douban',
+  'FNAC': 'fnac',
+  'Google Play': 'googleplay',
+  'Huawei Music': 'huawei',
+  'Huawei Middle East': 'huawei',
+  'Huawei Middle Eeast': 'huawei',
+  'Huawei South Africa': 'huawei',
+  'Huawei Global Radio': 'huawei',
+  'Huawei Music - Hi res': 'huawei',
+  'Huawei Ringtone': 'huawei',
+  'HUAWEI Hi-Res': 'huawei',
+  'iTunes': 'itunes',
+  'iTunes Ringtone': 'itunes',
+  'Kakao': 'kakao',
+  'Kuaishou': 'kuaishou',
+  'Lenovo Music': 'lenovo',
+  'Lenovo Sound': 'lenovo',
+  'LINE Music': 'line',
+  'Line Music (JP)': 'line',
+  'Media Markt': 'mediamarkt',
+  'Mixcloud': 'mixcloud',
+  'MOO': 'moo',
+  'Naver': 'naver',
+  'Naver Vibe': 'naver',
+  'NEC': 'nec',
+  'NetEase Cloud Music': 'neteasecloudmusic',
+  'Odnoklassniki': 'odnoklassniki',
+  'Pinterest': 'pinterest',
+  'Qantas': 'qantas',
+  'Rakuten': 'rakuten',
+  'Rakuten Music': 'rakuten',
+  'Samsung Music': 'samsung',
+  'Saturn': 'saturn',
+  'Snapchat': 'snapchat',
+  'Sonos': 'sonos',
+  'Stellar': 'stellar',
+  'Sunrise': 'sunrise',
+  'T-Mobile': 'tmobile',
+  'Taobao': 'taobao',
+  'Tesla Music': 'tesla',
+  'Virgin Australia': 'virgin',
+  'Vodafone': 'vodafone',
+  'WeChat': 'wechat',
+  'wondershare': 'wondershare',
+  'xiaohongshu': 'xiaohongshu',
+  'Xiaomi Music': 'xiaomi',
+  'Alibaba Cloud Computing Co. Ltd.': 'alibabacloud',
+  'Tencent': 'tencentqq',
+  'Tencent QQ': 'tencentqq',
+
+  // Custom logo images (no Simple Icons entry)
+  'Boomplay': { img: 'https://media.base44.com/images/public/6a8b7896579934157a739c62/495178f17_Boomplay_Music_Logo.png' },
+  'Boomplay Music': { img: 'https://media.base44.com/images/public/6a8b7896579934157a739c62/495178f17_Boomplay_Music_Logo.png' },
+  'VEVO': { img: 'https://media.base44.com/images/public/6a8b7896579934157a739c62/e70a2e669_Vevo_2016_Logo.svg' },
+};
+
+export function logoFor(name) {
+  const entry = storeLogos[name];
+  if (!entry) return null;
+  if (typeof entry === 'string') return { kind: 'slug', slug: entry };
+  return { kind: 'img', url: entry.img };
+}
