@@ -9,6 +9,7 @@ import ScrollToTop from './components/ScrollToTop';
 import Home from '@/pages/Home';
 import Pricing from '@/pages/Pricing';
 import Legal from '@/pages/Legal';
+import Stores from '@/pages/Stores';
 // Add page imports here
 
 const AuthenticatedApp = () => {
@@ -40,6 +41,7 @@ const AuthenticatedApp = () => {
       <Route path="/" element={<Home />} />
       <Route path="/pricing" element={<Pricing />} />
       <Route path="/legal" element={<Legal />} />
+      <Route path="/stores" element={<Stores />} />
       <Route path="*" element={<PageNotFound />} />
     </Routes>
   );

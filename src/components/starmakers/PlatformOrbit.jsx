@@ -50,6 +50,7 @@ export default function PlatformOrbit() {
         <div className="mt-4 text-8xl font-black tracking-[-.08em] text-white md:text-[11rem]">450<span className="text-[#ffaa00]">+</span></div>
         <h2 className="-mt-3 text-3xl font-black uppercase tracking-tight md:text-5xl">Stores & Platforms</h2>
         <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-[#A1A1A1]">One upload. A worldwide audience. Deliver audio and video across the platforms your fans already use. Fast Delivery Guaranteed!</p>
+        <a href="/stores" className="mt-7 inline-flex items-center gap-2 rounded-full border border-white/25 px-6 py-3 text-sm font-bold transition hover:border-[#FFD400] hover:bg-[#FFD400] hover:text-black">View all 450+ partners →</a>
       </div>
       <div className="rotate-[-2deg]">
         <Row items={stores1} />
