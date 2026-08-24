@@ -1,3 +1,4 @@
+import { Image } from '@/components/ui/image';
 import { logoFor } from '@/data/stores';
 
 // Brand-tinted gradient palette for initial-letter fallbacks (literal strings
@@ -36,12 +37,7 @@ export default function StoreAvatar({ name, className = 'h-9 w-9' }) {
   if (logo.kind === 'img') {
     return (
       <span className={`grid ${className} shrink-0 place-items-center overflow-hidden rounded-xl bg-white`}>
-        <img
-          src={logo.url}
-          alt={name}
-          loading="lazy"
-          className="h-full w-full object-contain"
-        />
+        <Image src={logo.url} alt={name} className="h-full w-full object-contain" fittingType="fit" />
       </span>
     );
   }
