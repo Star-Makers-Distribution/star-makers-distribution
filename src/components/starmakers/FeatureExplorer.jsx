@@ -128,7 +128,7 @@ export default function FeatureExplorer() {
               {/* Details */}
               <div className="flex flex-col justify-between">
                 <div>
-                  <div className="mb-4 flex items-center gap-3"><div className="grid h-11 w-11 place-items-center rounded-xl bg-[hsl(var(--chart-5))]"><f.Icon size={20} className="text-white" /></div><h3 className="text-2xl font-black uppercase tracking-tight">{f.title}</h3></div>
+                  <div className="mb-4 flex items-center gap-3"><div className="grid h-11 w-11 place-items-center rounded-xl bg-[#a55050]"><f.Icon size={20} className="text-white" /></div><h3 className="text-2xl font-black uppercase tracking-tight">{f.title}</h3></div>
                   <p className="mb-6 leading-relaxed text-white/65">{f.desc}</p>
                   <ul className="space-y-3">{f.bullets.map((b) => <li key={b} className="flex items-center gap-3 text-sm text-white/80"><span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#FFD400]" />{b}</li>)}</ul>
                 </div>
