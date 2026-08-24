@@ -15,6 +15,6 @@ import StarCursor from '@/components/starmakers/StarCursor';
 
 export default function Home() {
   return <main className="min-h-screen overflow-hidden bg-[#0A0A0A] text-white selection:bg-[#FFD400] selection:text-black">
-    <StarCursor /><Navbar /><Hero /><PlatformOrbit /><ArtistMarquee /><LabelsMarquee /><Services /><FeatureExplorer /><GrowthDashboard /><PricingSection /><DashboardPreview /><AboutSection /><StarMakersPublishing /><FinalCTA />
+    <StarCursor /><Navbar /><Hero /><PlatformOrbit /><ArtistMarquee /><LabelsMarquee /><Services /><FeatureExplorer /><GrowthDashboard /><PricingSection /><DashboardPreview /><StarMakersPublishing /><AboutSection /><FinalCTA />
   </main>;
 }

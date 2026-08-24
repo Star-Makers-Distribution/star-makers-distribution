@@ -3,8 +3,14 @@ import { ShieldCheck, Globe2, Wallet, FileSignature, Send, Search, Flag, Banknot
 
 const LOGO = 'https://media.base44.com/images/public/6a8b7896579934157a739c62/28062eb28_smp.png';
 
+const proLogos = [
+  { name: 'SOCAN', img: 'https://upload.wikimedia.org/wikipedia/commons/9/9b/SOCAN_logo.svg' },
+  { name: 'LyricFind', img: 'https://upload.wikimedia.org/wikipedia/commons/3/33/LyricFind_logo.png' },
+  { name: 'Musixmatch', img: 'https://upload.wikimedia.org/wikipedia/commons/b/b2/Musixmatch_horizontal_logo_on_white.svg' },
+];
+
 const pros = [
-  'ASCAP', 'BMI', 'SESAC', 'GMR', 'PRS', 'SACEM', 'GEMA', 'SOCAN',
+  'ASCAP', 'BMI', 'SESAC', 'GMR', 'PRS', 'SACEM', 'GEMA',
   'APRA AMCOS', 'JASRAC', 'SIAE', 'BUMA / STEMRA', 'The MLC', 'SoundExchange',
 ];
 
@@ -75,7 +81,19 @@ export default function StarMakersPublishing() {
         {/* Floating PROs */}
         <div className="mt-16">
           <span className="block text-center font-mono text-xs uppercase tracking-[.3em] text-[#FFC400]">Registered with PROs worldwide</span>
-          <div className="marquee-mask mt-6 flex flex-wrap justify-center gap-4">
+          <div className="mt-6 flex flex-wrap items-center justify-center gap-4">
+            {proLogos.map((p, i) => (
+              <div
+                key={p.name}
+                className="animate-float group flex h-16 min-w-[180px] items-center justify-center gap-4 rounded-full border border-white/15 bg-white/[.06] px-6 backdrop-blur-md transition hover:border-[#FFC400]"
+                style={{ animationDelay: `${i * 0.9}s`, animationDuration: `${6 + i}s` }}
+              >
+                <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-white/95">
+                  <Image src={p.img} alt={`${p.name} logo`} className="h-7 w-7" fittingType="fit" />
+                </span>
+                <span className="text-sm font-black tracking-tight">{p.name}</span>
+              </div>
+            ))}
             {pros.map((p, i) => (
               <div
                 key={p}
