@@ -4,10 +4,10 @@ const CDNB = 'https://cdn.simpleicons.org';
 const stores1 = [
   { name: 'Spotify', slug: 'spotify', color: '#1DB954' },
   { name: 'Apple Music', slug: 'applemusic', color: '#FA243C' },
-  { name: 'Boomplay', slug: 'boomplay', color: '#FF6B00' },
+  { name: 'Boomplay', slug: 'boomplay', color: '#FF6B00', img: 'https://media.base44.com/images/public/6a8b7896579934157a739c62/495178f17_Boomplay_Music_Logo.png' },
   { name: 'Audiomack', slug: 'audiomack', color: '#FFA200' },
   { name: 'YouTube Music', slug: 'youtubemusic', color: '#FF0000' },
-  { name: 'VEVO', slug: 'vevo', color: '#FF1A1A' },
+  { name: 'VEVO', slug: 'vevo', color: '#FF1A1A', img: 'https://media.base44.com/images/public/6a8b7896579934157a739c62/e70a2e669_Vevo_2016_Logo.svg' },
   { name: 'Deezer', slug: 'deezer', color: '#FEAA2D' },
   { name: 'TIDAL', slug: 'tidal', color: '#000000' },
 ];
@@ -32,7 +32,7 @@ const Row = ({ items, reverse = false }) => (
           className="platform-chip group flex h-24 min-w-[220px] items-center justify-center gap-4 rounded-full border border-white/15 bg-white/[.06] px-8 text-center backdrop-blur-md transition hover:border-[#FFD400] hover:bg-[#FFD400] hover:text-black"
         >
           <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-white/95 transition group-hover:bg-black">
-            <Image src={`${CDNB}/${p.slug}`} alt={`${p.name} logo`} className="h-7 w-7" fittingType="fit" />
+            <Image src={p.img || `${CDNB}/${p.slug}`} alt={`${p.name} logo`} className={p.img ? 'h-8 w-8' : 'h-7 w-7'} fittingType="fit" />
           </span>
           <span className="text-lg font-black tracking-tight">{p.name}</span>
         </div>
