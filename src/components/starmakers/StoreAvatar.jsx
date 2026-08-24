@@ -42,6 +42,19 @@ export default function StoreAvatar({ name, className = 'h-9 w-9' }) {
     );
   }
 
+  if (logo.kind === 'favicon') {
+    return (
+      <span className={`grid ${className} shrink-0 place-items-center rounded-full bg-white p-1`}>
+        <img
+          src={`https://www.google.com/s2/favicons?domain=${logo.domain}&sz=128`}
+          alt={name}
+          loading="lazy"
+          className="h-full w-full object-contain"
+        />
+      </span>
+    );
+  }
+
   // Simple Icons black SVG, shown on a white chip.
   return (
     <span className={`grid ${className} shrink-0 place-items-center rounded-full bg-white p-1.5`}>
