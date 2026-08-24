@@ -26,7 +26,6 @@ const Card = ({ a }) => (
     <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/10 to-transparent" />
     <div className="absolute bottom-5 left-5 right-5 flex items-center justify-between">
       <span className="text-xl font-black uppercase tracking-tight text-white drop-shadow">{a.name}</span>
-      <span className="font-mono text-[10px] uppercase tracking-widest text-[#FFD400]">Star Maker</span>
     </div>
   </div>
 );
