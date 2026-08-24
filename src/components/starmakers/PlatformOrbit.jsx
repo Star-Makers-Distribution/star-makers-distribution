@@ -1,5 +1,3 @@
-import { Image } from '@/components/ui/image';
-
 const CDNB = 'https://cdn.simpleicons.org';
 const stores1 = [
 { name: 'Spotify', slug: 'spotify', color: '#1DB954' },
@@ -12,7 +10,7 @@ const stores1 = [
 { name: 'TIDAL', slug: 'tidal', color: '#000000' }];
 
 const stores2 = [
-{ name: 'Amazon Music', slug: 'amazonmusic', color: '#25D1DA' },
+{ name: 'Amazon Music', slug: 'amazonmusic', color: '#25D1DA', img: 'https://media.base44.com/images/public/6a8b7896579934157a739c62/bae76c6a4_channels4_profile.jpg' },
 { name: 'TikTok', slug: 'tiktok', color: '#FF0050' },
 { name: 'Instagram', slug: 'instagram', color: '#E4405F' },
 { name: 'Facebook', slug: 'facebook', color: '#0866FF' },
@@ -31,8 +29,12 @@ const Row = ({ items, reverse = false }) =>
       key={`${p.name}-${i}`}
       className="platform-chip group flex h-24 min-w-[220px] items-center justify-center gap-4 rounded-full border border-white/15 bg-white/[.06] px-8 text-center backdrop-blur-md transition hover:border-[#FFD400] hover:bg-[#FFD400] hover:text-black">
       
-          <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-white/95 transition group-hover:bg-black">
-            <Image src="https://media.base44.com/images/public/6a8b7896579934157a739c62/bae76c6a4_channels4_profile.jpg" alt={`${p.name} logo`} className={p.img ? 'h-8 w-8' : 'h-7 w-7'} fittingType="fit" />
+          <span className="grid h-11 w-11 shrink-0 place-items-center overflow-hidden rounded-full bg-white/95 p-1 transition group-hover:bg-black">
+            {p.img ? (
+              <img src={p.img} alt={`${p.name} logo`} loading="lazy" className="h-full w-full object-contain" />
+            ) : (
+              <img src={`https://cdn.simpleicons.org/${p.slug}`} alt={`${p.name} logo`} loading="lazy" className="h-full w-full object-contain" />
+            )}
           </span>
           <span className="text-lg font-black tracking-tight">{p.name}</span>
         </div>
