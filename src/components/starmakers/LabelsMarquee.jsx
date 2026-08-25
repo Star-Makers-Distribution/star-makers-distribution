@@ -16,7 +16,7 @@ const labels = [
 export default function LabelsMarquee() {
   return (
     <section id="labels" className="relative py-24 md:py-32">
-      <div className="absolute left-1/2 top-20 h-72 w-72 -translate-x-1/2 rounded-full bg-[#E60000]/10 blur-[110px]" />
+      <div className="absolute left-1/2 top-20 h-72 w-72 -translate-x-1/2 rounded-full bg-[#FFD400]/10 blur-[110px]" />
       <div className="relative mx-auto mb-12 max-w-6xl px-5 text-center">
         <span className="font-mono text-xs uppercase tracking-[.3em] text-[#FFD400]">Trusted by the Giants</span>
         <h2 className="mt-4 text-4xl font-black uppercase tracking-[-.04em] md:text-6xl">Some of the Labels we Powered</h2>

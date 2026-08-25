@@ -119,7 +119,7 @@ export default function FeatureExplorer() {
                 <Image src={f.img} alt={`${f.title} dashboard`} className="block h-full w-full" fittingType="fit" /> :
 
                 <div className="flex aspect-[4/3] flex-col items-center justify-center gap-4 p-8 text-center">
-                    <div className="grid h-16 w-16 place-items-center rounded-2xl bg-[#E60000]"><f.Icon size={28} className="text-white" /></div>
+                    <div className="grid h-16 w-16 place-items-center rounded-2xl bg-[#FFD400]"><f.Icon size={28} className="text-black" /></div>
                     <p className="text-sm text-white/40">Live preview coming soon</p>
                   </div>
                 }
@@ -128,7 +128,7 @@ export default function FeatureExplorer() {
               {/* Details */}
               <div className="flex flex-col justify-between">
                 <div>
-                  <div className="mb-4 flex items-center gap-3"><div className="grid h-11 w-11 place-items-center rounded-xl bg-[#e68600]"><f.Icon size={20} className="text-white" /></div><h3 className="text-2xl font-black uppercase tracking-tight">{f.title}</h3></div>
+                  <div className="mb-4 flex items-center gap-3"><div className="grid h-11 w-11 place-items-center rounded-xl bg-[#FFD400]"><f.Icon size={20} className="text-black" /></div><h3 className="text-2xl font-black uppercase tracking-tight">{f.title}</h3></div>
                   <p className="mb-6 leading-relaxed text-white/65">{f.desc}</p>
                   <ul className="space-y-3">{f.bullets.map((b) => <li key={b} className="flex items-center gap-3 text-sm text-white/80"><span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#FFD400]" />{b}</li>)}</ul>
                 </div>

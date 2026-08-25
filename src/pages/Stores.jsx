@@ -28,7 +28,7 @@ export default function Stores() {
 
   return (
     <main className="relative min-h-screen bg-black px-5 pb-24 pt-28 text-white md:px-10 md:pb-32 md:pt-36">
-      <div className="absolute left-1/2 top-10 h-72 w-72 -translate-x-1/2 rounded-full bg-[#E60000]/15 blur-[120px]" />
+      <div className="absolute left-1/2 top-10 h-72 w-72 -translate-x-1/2 rounded-full bg-[#FFD400]/15 blur-[120px]" />
       <div className="absolute right-10 top-40 h-64 w-64 rounded-full bg-[#FFD400]/10 blur-[120px]" />
 
       <div className="relative mx-auto max-w-7xl">
@@ -70,7 +70,7 @@ export default function Stores() {
         {!q || filteredPopular.length > 0 ? (
           <section className="mt-12">
             <div className="mb-6 flex items-center gap-3">
-              <span className="grid h-9 w-9 place-items-center rounded-xl bg-[#E60000] text-xs font-black text-white">★</span>
+              <span className="grid h-9 w-9 place-items-center rounded-xl bg-[#FFD400] text-xs font-black text-black">★</span>
               <h2 className="text-2xl font-black uppercase tracking-tight md:text-3xl">Most Popular</h2>
             </div>
             <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5">
@@ -132,7 +132,7 @@ export default function Stores() {
         </section>
 
         {/* CTA */}
-        <div className="mt-20 flex flex-col items-start gap-6 rounded-[2rem] border border-[#FFD400]/30 bg-gradient-to-r from-[#FFD400]/10 via-[#E60000]/10 to-[#FFD400]/10 p-8 md:flex-row md:items-center md:justify-between md:p-12">
+        <div className="mt-20 flex flex-col items-start gap-6 rounded-[2rem] border border-[#FFD400]/30 bg-gradient-to-r from-[#FFD400]/10 via-[#FFD400]/10 to-[#FFD400]/10 p-8 md:flex-row md:items-center md:justify-between md:p-12">
           <div>
             <h3 className="text-3xl font-black uppercase leading-[.95] tracking-tight md:text-5xl">
               Ready to reach them all?

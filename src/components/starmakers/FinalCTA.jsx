@@ -30,7 +30,7 @@ export default function FinalCTA() {
           className="absolute inset-0 h-full w-full opacity-10 mix-blend-screen"
           fittingType="fill"
         />
-        <div className="absolute left-1/2 top-0 h-80 w-80 -translate-x-1/2 rounded-full bg-[#E60000]/20 blur-[140px]" />
+        <div className="absolute left-1/2 top-0 h-80 w-80 -translate-x-1/2 rounded-full bg-[#FFD400]/20 blur-[140px]" />
         <div className="absolute right-0 bottom-0 h-72 w-72 rounded-full bg-[#FFD400]/10 blur-[140px]" />
       </div>
 
@@ -87,7 +87,7 @@ export default function FinalCTA() {
               Africa-based music distribution and technology platform helping independent artists and labels reach global audiences, keep more royalties, and retain their rights.
             </p>
             <div className="mt-6 flex items-start gap-3">
-              <MapPin size={18} className="mt-0.5 shrink-0 text-[#E60000]" />
+              <MapPin size={18} className="mt-0.5 shrink-0 text-[#FFD400]" />
               <div>
                 <p className="text-sm font-bold leading-snug">Star Makers Distribution</p>
                 <p className="text-sm text-white/55">Lagos, Nigeria</p>

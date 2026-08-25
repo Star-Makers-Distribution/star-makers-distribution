@@ -26,7 +26,7 @@ Create. Distribute. Manage. Grow. All in one place.</p>
                   <span className="text-sm font-bold uppercase tracking-wide text-black/70">{s.label}</span>
                   <span className="flex items-baseline gap-2 hidden">
                     <span className="text-2xl font-black tracking-tight">{s.value}</span>
-                    <span className="font-mono text-[11px] uppercase tracking-widest text-[#E60000]">{s.sub}</span>
+                    <span className="font-mono text-[11px] uppercase tracking-widest text-[#FFD400]">{s.sub}</span>
                   </span>
                 </li>
               )}
@@ -36,7 +36,7 @@ Create. Distribute. Manage. Grow. All in one place.</p>
             href="https://app.starmakersdistro.com/"
             target="_blank"
             rel="noreferrer"
-            className="mt-10 flex w-fit items-center gap-4 rounded-full bg-black px-7 py-4 font-bold text-white transition hover:bg-[#E60000]">
+            className="mt-10 flex w-fit items-center gap-4 rounded-full bg-black px-7 py-4 font-bold text-white transition hover:bg-[#FFD400] hover:text-black">
 
             Open the dashboard <ArrowUpRight size={18} />
           </a>

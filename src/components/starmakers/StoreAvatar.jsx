@@ -4,16 +4,16 @@ import { logoFor } from '@/data/stores';
 // Brand-tinted gradient palette for initial-letter fallbacks (literal strings
 // so Tailwind's purge keeps them).
 const COLORS = [
-  'from-[#E60000] to-[#FF4D00]',
-  'from-[#FFD400] to-[#FF9900]',
-  'from-[#1DB954] to-[#0d7a35]',
-  'from-[#FF5500] to-[#E60000]',
-  'from-[#FF0050] to-[#B00040]',
-  'from-[#25D1DA] to-[#0E8B8E]',
-  'from-[#E4405F] to-[#9B2540]',
-  'from-[#FA243C] to-[#A8121F]',
-  'from-[#FFA200] to-[#E07000]',
-  'from-[#3A75C4] to-[#1E4D8C]',
+  'from-[#FFD400] to-black',
+  'from-black to-[#FFD400]',
+  'from-[#FFD400] to-[#1a1a1a]',
+  'from-[#1a1a1a] to-[#FFD400]',
+  'from-black to-black',
+  'from-[#FFD400] to-[#1a1a1a]',
+  'from-black to-[#FFD400]',
+  'from-[#FFD400] to-black',
+  'from-[#1a1a1a] to-[#FFD400]',
+  'from-[#FFD400] to-black',
 ];
 
 function hash(str) {

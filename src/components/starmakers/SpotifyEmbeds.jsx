@@ -15,15 +15,15 @@ export default function SpotifyEmbeds() {
 
   return (
     <section id="artists-spotify" className="relative overflow-hidden bg-[#0A0A0A] py-24 text-white md:py-32">
-      <div className="absolute left-1/2 top-10 h-72 w-72 -translate-x-1/2 rounded-full bg-[#1DB954]/15 blur-[130px]" />
+      <div className="absolute left-1/2 top-10 h-72 w-72 -translate-x-1/2 rounded-full bg-[#FFD400]/15 blur-[130px]" />
       <div className="absolute bottom-0 right-10 h-64 w-64 rounded-full bg-[#FFD400]/8 blur-[130px]" />
 
       <div className="relative mx-auto mb-14 max-w-6xl px-5 text-center">
-        <div className="mb-5 flex items-center justify-center gap-3 font-mono text-xs uppercase tracking-[.3em] text-[#1DB954]">
-          <span className="h-px w-12 bg-[#1DB954]" />Now Playing<span className="h-px w-12 bg-[#1DB954]" />
+        <div className="mb-5 flex items-center justify-center gap-3 font-mono text-xs uppercase tracking-[.3em] text-[#FFD400]">
+          <span className="h-px w-12 bg-[#FFD400]" />Now Playing<span className="h-px w-12 bg-[#FFD400]" />
         </div>
         <h2 className="text-4xl font-black uppercase leading-[.86] tracking-[-.04em] md:text-6xl">
-          Our Artists on <span className="text-[#1DB954]">Spotify</span>
+          Our Artists on <span className="text-[#FFD400]">Spotify</span>
         </h2>
         <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-white/70">
           Stream the sounds of the talented artists we distribute. Tap any card to listen, follow, and explore their full catalog.
@@ -35,10 +35,10 @@ export default function SpotifyEmbeds() {
           {loop.map((a, i) => (
             <div
               key={`${a.id}-${i}`}
-              className="group w-[300px] shrink-0 overflow-hidden rounded-3xl border border-white/12 bg-white/[.04] p-4 backdrop-blur-md transition hover:border-[#1DB954]/70 hover:bg-white/[.08]"
+              className="group w-[300px] shrink-0 overflow-hidden rounded-3xl border border-white/12 bg-white/[.04] p-4 backdrop-blur-md transition hover:border-[#FFD400]/70 hover:bg-white/[.08]"
             >
               <div className="mb-3 flex items-center gap-2">
-                <span className="grid h-8 w-8 place-items-center rounded-full bg-[#1DB954] text-black">
+                <span className="grid h-8 w-8 place-items-center rounded-full bg-[#FFD400] text-black">
                   <Headphones size={16} strokeWidth={2.5} />
                 </span>
                 <span className="truncate text-sm font-black uppercase tracking-tight">{a.name}</span>

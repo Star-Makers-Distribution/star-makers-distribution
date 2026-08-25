@@ -18,7 +18,7 @@ const featuredArtists = ['Rord Kelly', 'Oritse Femi', 'Smur Lee', 'Jaywon', 'BIG
 export default function MarketingServices() {
   return (
     <section id="marketing" className="relative overflow-hidden bg-[#0A0A0A] px-5 py-24 text-white md:px-10 md:py-32">
-      <div className="absolute left-1/2 top-0 h-72 w-72 -translate-x-1/2 rounded-full bg-[#E60000]/12 blur-[130px]" />
+      <div className="absolute left-1/2 top-0 h-72 w-72 -translate-x-1/2 rounded-full bg-[#FFD400]/12 blur-[130px]" />
       <div className="absolute right-0 top-40 h-64 w-64 rounded-full bg-[#FFD400]/10 blur-[130px]" />
 
       <div className="relative mx-auto max-w-7xl">
@@ -42,7 +42,7 @@ export default function MarketingServices() {
         {/* Services grid */}
         <div className="mt-16">
           <div className="mb-8 flex items-center gap-3">
-            <span className="grid h-9 w-9 place-items-center rounded-xl text-[#ffffff] bg-[#ff8400]">
+            <span className="grid h-9 w-9 place-items-center rounded-xl text-black bg-[#FFD400]">
               <TrendingUp size={20} strokeWidth={2.5} />
             </span>
             <h3 className="text-2xl font-black uppercase tracking-tight md:text-3xl">Our Marketing Services</h3>
@@ -53,7 +53,7 @@ export default function MarketingServices() {
               key={title}
               className="group flex flex-col rounded-2xl border border-white/12 bg-white/[.03] p-6 backdrop-blur-md transition duration-300 hover:-translate-y-1 hover:border-[#FFD400]/60 hover:bg-white/[.06]">
               
-                <span className="mb-5 grid h-12 w-12 place-items-center rounded-xl bg-gradient-to-br from-[#E60000] to-[#FFD400] text-black transition group-hover:scale-110">
+                <span className="mb-5 grid h-12 w-12 place-items-center rounded-xl bg-gradient-to-br from-[#FFD400] to-[#FFD400] text-black transition group-hover:scale-110">
                   <Icon size={22} strokeWidth={2.4} />
                 </span>
                 <h4 className="text-base font-black uppercase leading-tight tracking-tight">{title}</h4>

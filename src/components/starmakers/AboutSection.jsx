@@ -4,7 +4,7 @@ export default function AboutSection() {
   return (
     <section id="about" className="relative overflow-hidden bg-[#0A0A0A] px-5 py-28 text-white md:px-10 md:py-40">
       <div className="pointer-events-none absolute left-1/2 top-0 h-80 w-80 -translate-x-1/2 rounded-full bg-[#FFD400]/12 blur-[120px]" />
-      <div className="pointer-events-none absolute bottom-10 right-10 h-64 w-64 rounded-full bg-[#E60000]/12 blur-[120px]" />
+      <div className="pointer-events-none absolute bottom-10 right-10 h-64 w-64 rounded-full bg-[#FFD400]/12 blur-[120px]" />
 
       <div className="relative mx-auto max-w-7xl">
         {/* Header */}
@@ -48,10 +48,10 @@ export default function AboutSection() {
           </article>
 
           <article className="group relative overflow-hidden rounded-[2rem] border border-white/15 bg-white/[.04] p-8 backdrop-blur-xl md:p-10">
-            <div className="absolute -left-10 -bottom-10 h-40 w-40 rounded-full bg-[#E60000]/12 blur-3xl transition group-hover:bg-[#E60000]/25" />
+            <div className="absolute -left-10 -bottom-10 h-40 w-40 rounded-full bg-[#FFD400]/12 blur-3xl transition group-hover:bg-[#FFD400]/25" />
             <div className="relative">
               <div className="mb-6 flex items-center gap-4">
-                <span className="grid h-12 w-12 place-items-center rounded-2xl text-white bg-[#ff990a]">
+                <span className="grid h-12 w-12 place-items-center rounded-2xl text-black bg-[#FFD400]">
                   <Globe2 size={22} />
                 </span>
                 <h3 className="text-2xl font-black uppercase tracking-tight md:text-3xl">Our Vision</h3>
@@ -70,7 +70,7 @@ export default function AboutSection() {
         </div>
 
         {/* More Than Distribution banner */}
-        <div className="relative mt-6 overflow-hidden rounded-[2rem] border border-[#FFD400]/30 bg-gradient-to-r from-[#FFD400]/10 via-[#E60000]/10 to-[#FFD400]/10 p-8 md:p-12">
+        <div className="relative mt-6 overflow-hidden rounded-[2rem] border border-[#FFD400]/30 bg-gradient-to-r from-[#FFD400]/10 via-[#FFD400]/10 to-[#FFD400]/10 p-8 md:p-12">
           <div className="flex flex-col items-start gap-8 lg:flex-row lg:items-center lg:justify-between">
             <div className="max-w-2xl">
               <div className="mb-5 flex items-center gap-3">

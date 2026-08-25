@@ -20,7 +20,7 @@ const features = [
 export default function PricingSection() {
   return (
     <section id="pricing" className="relative px-5 py-28 md:px-10 md:py-40">
-      <div className="absolute -top-20 left-1/2 h-80 w-80 -translate-x-1/2 rounded-full bg-[#E60000]/15 blur-[120px]" />
+      <div className="absolute -top-20 left-1/2 h-80 w-80 -translate-x-1/2 rounded-full bg-[#FFD400]/15 blur-[120px]" />
       <div className="relative mx-auto max-w-3xl text-center">
         <span className="font-mono text-xs uppercase tracking-[.3em] text-[#FFD400]">Pricing</span>
         <h2 className="mt-6 text-5xl font-black uppercase leading-[.9] tracking-[-.05em] md:text-7xl">
@@ -48,7 +48,7 @@ export default function PricingSection() {
             href="https://app.starmakersdistro.com/register"
             target="_blank"
             rel="noreferrer"
-            className="pulse-button mt-8 flex w-full items-center justify-center gap-3 rounded-full bg-[#ff8400] px-7 py-4 font-bold text-black transition hover:bg-[#FFD400]">
+            className="pulse-button mt-8 flex w-full items-center justify-center gap-3 rounded-full bg-[#FFD400] px-7 py-4 font-bold text-black transition hover:bg-[#FFD400]">
 
             Get started <ArrowUpRight size={18} />
           </a>
