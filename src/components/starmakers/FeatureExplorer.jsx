@@ -1,7 +1,16 @@
 import { useState, useEffect } from 'react';
+import { motion } from 'framer-motion';
 import { Image } from '@/components/ui/image';
 import { Shield, Sparkles, FileCheck2, Link2, UserCircle, Split, LifeBuoy, Library } from 'lucide-react';
 import FeatureBackground3D from '@/components/starmakers/FeatureBackground3D';
+import Magnet from '@/components/starmakers/Magnet';
+
+const reveal = (delay = 0, y = 30) => ({
+  initial: { opacity: 0, y },
+  whileInView: { opacity: 1, y: 0 },
+  viewport: { once: true, margin: '60px' },
+  transition: { duration: 0.7, delay, ease: [0.25, 0.1, 0.25, 1] },
+});
 
 const SHOT = 'https://media.base44.com/images/public/6a8b7896579934157a739c62';
 const features = [
@@ -98,31 +107,37 @@ export default function FeatureExplorer() {
       onMouseLeave={() => setPaused(false)}
     >
       <div className="mx-auto max-w-7xl">
-        <div className="mb-14 max-w-3xl">
+        <motion.div className="mb-14 max-w-3xl" {...reveal(0, 30)}>
           <span className="font-mono text-xs uppercase tracking-[.3em] text-[#FFD400]">The platform</span>
           <h2 className="mt-5 text-3xl font-black uppercase leading-[.9] tracking-[-.05em] md:text-4xl">One dashboard.<br />Every tool you need.</h2>
           <p className="mt-6 text-lg leading-relaxed text-[#A1A1A1]">From your first upload to your first million streams, Star Makers equips you with the same tools the majors use.</p>
-        </div>
+        </motion.div>
 
         <div className="grid gap-8 lg:grid-cols-[300px_1fr]">
           {/* Feature list */}
           <div className="flex gap-3 overflow-x-auto pb-2 lg:flex-col lg:overflow-visible lg:pb-0">
             {features.map((feat, i) =>
-            <button
-              key={feat.id}
-              onClick={() => setActive(i)}
-              className={`flex shrink-0 items-center gap-3 rounded-2xl border px-5 py-4 text-left transition lg:w-full ${i === active ? 'border-[#FFD400] bg-[#FFD400] text-black' : 'border-white/15 bg-white/[.04] text-white hover:border-white/40'}`}>
-              
+            <Magnet key={feat.id} strength={0.25} className="shrink-0 lg:w-full">
+              <button
+                onClick={() => setActive(i)}
+                className={`flex w-full items-center gap-3 rounded-2xl border px-5 py-4 text-left transition ${i === active ? 'border-[#FFD400] bg-[#FFD400] text-black' : 'border-white/15 bg-white/[.04] text-white hover:border-white/40'}`}>
                 <feat.Icon size={20} className={i === active ? 'text-black' : 'text-[#FFD400]'} />
                 <span className="text-sm font-bold lg:text-base">{feat.title}</span>
               </button>
+            </Magnet>
             )}
           </div>
 
           {/* Active feature detail */}
           <div className="relative overflow-hidden rounded-[2rem] border border-white/15 bg-white/[.02] p-5 backdrop-blur-xl md:p-9">
             <FeatureBackground3D featureId={f.id} />
-            <div className="relative z-10">
+            <motion.div
+              key={f.id}
+              initial={{ opacity: 0, y: 24 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.5, ease: [0.25, 0.1, 0.25, 1] }}
+              className="relative z-10"
+            >
             <div className="mb-7 flex items-center justify-between">
               <span className="font-mono text-xs uppercase tracking-widest text-[#FFD400]">{f.tag}</span>
               <div className="flex items-center gap-2 text-sm text-white/40"><span className="font-mono">{String(active + 1).padStart(2, '0')}</span><span>/</span><span className="font-mono">{String(features.length).padStart(2, '0')}</span></div>
@@ -148,10 +163,12 @@ export default function FeatureExplorer() {
                   <p className="mb-6 leading-relaxed text-white/65">{f.desc}</p>
                   <ul className="space-y-3">{f.bullets.map((b) => <li key={b} className="flex items-center gap-3 text-sm text-white/80"><span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#FFD400]" />{b}</li>)}</ul>
                 </div>
-                <a href="https://app.starmakersdistro.com/register" target="_blank" rel="noreferrer" className="mt-8 inline-flex w-fit items-center gap-3 rounded-full border border-white/25 px-6 py-3 text-sm font-bold transition hover:bg-[#FFD400] hover:text-black hover:border-[#FFD400]">Get access →</a>
+                <Magnet strength={0.3} className="mt-8 inline-block w-fit">
+                  <a href="https://app.starmakersdistro.com/register" target="_blank" rel="noreferrer" className="inline-flex w-fit items-center gap-3 rounded-full border border-white/25 px-6 py-3 text-sm font-bold transition hover:bg-[#FFD400] hover:text-black hover:border-[#FFD400]">Get access →</a>
+                </Magnet>
               </div>
             </div>
-            </div>
+            </motion.div>
           </div>
         </div>
       </div>
