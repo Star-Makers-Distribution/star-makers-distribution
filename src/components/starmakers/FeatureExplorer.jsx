@@ -2,7 +2,6 @@ import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Image } from '@/components/ui/image';
 import { Shield, Sparkles, FileCheck2, Link2, UserCircle, Split, LifeBuoy, Library } from 'lucide-react';
-import FeatureBackground3D from '@/components/starmakers/FeatureBackground3D';
 import Magnet from '@/components/starmakers/Magnet';
 
 const reveal = (delay = 0, y = 30) => ({
@@ -130,7 +129,6 @@ export default function FeatureExplorer() {
 
           {/* Active feature detail */}
           <div className="relative overflow-hidden rounded-[2rem] border border-white/15 bg-white/[.02] p-5 backdrop-blur-xl md:p-9">
-            <FeatureBackground3D featureId={f.id} />
             <motion.div
               key={f.id}
               initial={{ opacity: 0, y: 24 }}
