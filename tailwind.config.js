@@ -68,6 +68,21 @@ module.exports = {
   			display: ['var(--font-display)'],
   			mono: ['var(--font-mono)']
   		},
+  		fontSize: {
+  			xs: ['0.45rem', { lineHeight: '0.6rem' }],
+  			sm: ['0.525rem', { lineHeight: '0.75rem' }],
+  			base: ['0.6rem', { lineHeight: '0.9rem' }],
+  			lg: ['0.675rem', { lineHeight: '1.05rem' }],
+  			xl: ['0.75rem', { lineHeight: '1.05rem' }],
+  			'2xl': ['0.9rem', { lineHeight: '1.2rem' }],
+  			'3xl': ['1.125rem', { lineHeight: '1.35rem' }],
+  			'4xl': ['1.35rem', { lineHeight: '1.5rem' }],
+  			'5xl': ['1.8rem', { lineHeight: '1' }],
+  			'6xl': ['2.25rem', { lineHeight: '1' }],
+  			'7xl': ['2.7rem', { lineHeight: '1' }],
+  			'8xl': ['3.6rem', { lineHeight: '1' }],
+  			'9xl': ['4.8rem', { lineHeight: '1' }]
+  		},
   		keyframes: {
   			'accordion-down': {
   				from: {

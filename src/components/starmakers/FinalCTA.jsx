@@ -41,7 +41,7 @@ export default function FinalCTA() {
             <Star size={14} className="text-[#FFD400]" />
             Your next release starts here
           </div>
-          <h2 className="mt-5 text-[13vw] font-black uppercase leading-[.7] tracking-[-.09em] text-white md:text-[7.5rem]">
+          <h2 className="mt-5 text-[7.8vw] font-black uppercase leading-[.7] tracking-[-.09em] text-white md:text-[4.5rem]">
             Start
             <br />
             <span className="text-[#FFD400]">now.</span>
