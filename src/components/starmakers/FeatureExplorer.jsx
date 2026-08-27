@@ -85,7 +85,7 @@ export default function FeatureExplorer() {
 
   useEffect(() => {
     if (paused) return;
-    const t = setInterval(() => setActive((a) => (a + 1) % features.length), 4500);
+    const t = setInterval(() => setActive((a) => (a + 1) % features.length), 1000);
     return () => clearInterval(t);
   }, [paused]);
 
