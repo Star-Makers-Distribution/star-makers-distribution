@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { Image } from '@/components/ui/image';
 import { Shield, Sparkles, FileCheck2, Link2, UserCircle, Split, LifeBuoy, Library } from 'lucide-react';
 
@@ -80,9 +80,22 @@ const features = [
 
 export default function FeatureExplorer() {
   const [active, setActive] = useState(0);
+  const [paused, setPaused] = useState(false);
   const f = features[active];
+
+  useEffect(() => {
+    if (paused) return;
+    const t = setInterval(() => setActive((a) => (a + 1) % features.length), 4500);
+    return () => clearInterval(t);
+  }, [paused]);
+
   return (
-    <section id="features" className="relative px-5 py-28 md:px-10 md:py-40">
+    <section
+      id="features"
+      className="relative px-5 py-28 md:px-10 md:py-40"
+      onMouseEnter={() => setPaused(true)}
+      onMouseLeave={() => setPaused(false)}
+    >
       <div className="mx-auto max-w-7xl">
         <div className="mb-14 max-w-3xl">
           <span className="font-mono text-xs uppercase tracking-[.3em] text-[#FFD400]">The platform</span>
