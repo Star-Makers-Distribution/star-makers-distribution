@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Image } from '@/components/ui/image';
 import { Shield, Sparkles, FileCheck2, Link2, UserCircle, Split, LifeBuoy, Library } from 'lucide-react';
+import FeatureBackground3D from '@/components/starmakers/FeatureBackground3D';
 
 const SHOT = 'https://media.base44.com/images/public/6a8b7896579934157a739c62';
 const features = [
@@ -119,7 +120,9 @@ export default function FeatureExplorer() {
           </div>
 
           {/* Active feature detail */}
-          <div className="rounded-[2rem] border border-white/15 bg-white/[.04] p-5 backdrop-blur-xl md:p-9">
+          <div className="relative overflow-hidden rounded-[2rem] border border-white/15 bg-white/[.02] p-5 backdrop-blur-xl md:p-9">
+            <FeatureBackground3D featureId={f.id} />
+            <div className="relative z-10">
             <div className="mb-7 flex items-center justify-between">
               <span className="font-mono text-xs uppercase tracking-widest text-[#FFD400]">{f.tag}</span>
               <div className="flex items-center gap-2 text-sm text-white/40"><span className="font-mono">{String(active + 1).padStart(2, '0')}</span><span>/</span><span className="font-mono">{String(features.length).padStart(2, '0')}</span></div>
@@ -147,6 +150,7 @@ export default function FeatureExplorer() {
                 </div>
                 <a href="https://app.starmakersdistro.com/register" target="_blank" rel="noreferrer" className="mt-8 inline-flex w-fit items-center gap-3 rounded-full border border-white/25 px-6 py-3 text-sm font-bold transition hover:bg-[#FFD400] hover:text-black hover:border-[#FFD400]">Get access →</a>
               </div>
+            </div>
             </div>
           </div>
         </div>
