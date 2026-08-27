@@ -10,7 +10,7 @@ export default function AboutSection() {
         {/* Header */}
         <div className="mx-auto max-w-4xl text-center">
           <span className="font-mono text-xs uppercase tracking-[.3em] text-[#FFD400]">Who we are</span>
-          <h2 className="mt-5 text-5xl font-black uppercase leading-[.9] tracking-[-.05em] md:text-7xl">
+          <h2 className="mt-5 text-3xl font-black uppercase leading-[.9] tracking-[-.05em] md:text-4xl">
             About Star Makers<br />Distribution
           </h2>
           <p className="mx-auto mt-7 max-w-3xl text-lg leading-relaxed text-[#A1A1A1]">
@@ -34,7 +34,7 @@ export default function AboutSection() {
                 <span className="grid h-12 w-12 place-items-center rounded-2xl bg-[#FFD400] text-black">
                   <Rocket size={22} />
                 </span>
-                <h3 className="text-2xl font-black uppercase tracking-tight md:text-3xl">Our Mission</h3>
+                <h3 className="text-2xl font-black uppercase tracking-tight md:text-2xl">Our Mission</h3>
               </div>
               <p className="text-lg leading-relaxed text-white/85">
                 Our mission is to empower artists, strengthen independent music businesses, and create sustainable
@@ -51,10 +51,10 @@ export default function AboutSection() {
             <div className="absolute -left-10 -bottom-10 h-40 w-40 rounded-full bg-[#FFD400]/12 blur-3xl transition group-hover:bg-[#FFD400]/25" />
             <div className="relative">
               <div className="mb-6 flex items-center gap-4">
-                <span className="grid h-12 w-12 place-items-center rounded-2xl text-black bg-[#FFD400]">
+                <span className="grid h-12 w-12 place-items-center rounded-2xl bg-[#FFD400] text-black">
                   <Globe2 size={22} />
                 </span>
-                <h3 className="text-2xl font-black uppercase tracking-tight md:text-3xl">Our Vision</h3>
+                <h3 className="text-2xl font-black uppercase tracking-tight md:text-2xl">Our Vision</h3>
               </div>
               <p className="text-lg leading-relaxed text-white/85">
                 We envision a music industry where talent—not access—is the biggest barrier to success.
@@ -79,7 +79,7 @@ export default function AboutSection() {
                 </span>
                 <span className="font-mono text-xs uppercase tracking-[.3em] text-[#FFD400]">More than distribution</span>
               </div>
-              <h3 className="text-3xl font-black uppercase leading-[.95] tracking-tight md:text-5xl">
+              <h3 className="text-2xl font-black uppercase leading-[.95] tracking-tight md:text-3xl">
                 We don't just distribute your music.<br />We become part of your team.
               </h3>
               <p className="mt-5 text-lg leading-relaxed text-white/80">

@@ -22,7 +22,7 @@ export default function SpotifyEmbeds() {
         <div className="mb-5 flex items-center justify-center gap-3 font-mono text-xs uppercase tracking-[.3em] text-[#FFD400]">
           <span className="h-px w-12 bg-[#FFD400]" />Now Playing<span className="h-px w-12 bg-[#FFD400]" />
         </div>
-        <h2 className="text-4xl font-black uppercase leading-[.86] tracking-[-.04em] md:text-6xl">
+        <h2 className="text-4xl font-black uppercase leading-[.86] tracking-[-.04em] md:text-4xl">
           Our Artists on <span className="text-[#FFD400]">Spotify</span>
         </h2>
         <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-white/70">

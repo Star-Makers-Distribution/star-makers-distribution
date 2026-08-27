@@ -19,7 +19,7 @@ export default function LabelsMarquee() {
       <div className="absolute left-1/2 top-20 h-72 w-72 -translate-x-1/2 rounded-full bg-[#FFD400]/10 blur-[110px]" />
       <div className="relative mx-auto mb-12 max-w-6xl px-5 text-center">
         <span className="font-mono text-xs uppercase tracking-[.3em] text-[#FFD400]">Trusted by the Giants</span>
-        <h2 className="mt-4 text-4xl font-black uppercase tracking-[-.04em] md:text-6xl">Some of the Labels we Powered</h2>
+        <h2 className="mt-4 text-3xl font-black uppercase tracking-[-.04em] md:text-4xl">Some of the Labels we Powered</h2>
       </div>
 
       <div className="marquee-mask flex overflow-hidden">

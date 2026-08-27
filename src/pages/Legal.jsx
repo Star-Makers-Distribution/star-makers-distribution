@@ -147,7 +147,7 @@ const policies = [
       {
         heading: 'Types of Cookies',
         body: [
-          'Functional (always active): The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.',
+          'Functional (always active): The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication via an electronic communications network.',
           'Preferences: The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.',
           'Statistics: The technical storage or access that is used exclusively for statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.',
           'Marketing: The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.',
@@ -395,7 +395,7 @@ const policies = [
       {
         heading: 'What Happens If the Privacy Policy Changes',
         body: [
-          'We will let our Visitors and Authorized Customers know about changes to our privacy policy by posting such changes on the Site. However, if we are changing our privacy policy in a manner that might cause disclosure of Personally Identifiable Information that a Visitor or Authorized Customer has previously requested not be disclosed, we will contact such Visitor or Authorized Customer to allow them to prevent such disclosure.',
+          'We will let our Visitors and Authorized Customers know about changes to our privacy policy by posting such changes on the Site. However, if we are changing our privacy policy in a manner that might cause disclosure of Personally Identifiable Information that a Visitor or Authorized Customer has previously requested not to be disclosed, we will contact such Visitor or Authorized Customer to allow them to prevent such disclosure.',
         ],
       },
       {
@@ -417,7 +417,7 @@ export default function Legal() {
           <ArrowLeft size={14} /> Back to home
         </Link>
         <span className="font-mono text-xs uppercase tracking-[.3em] text-[#FFD400]">Legal & policies</span>
-        <h1 className="mt-4 text-5xl font-black uppercase leading-[.9] tracking-[-.05em] md:text-7xl">Policies &<br />Legal</h1>
+        <h1 className="mt-4 text-3xl font-black uppercase leading-[.9] tracking-[-.05em] md:text-4xl">Policies &amp;<br />Legal</h1>
 
         <nav className="mt-10 flex flex-wrap gap-3">
           {policies.map((p) => (
@@ -430,7 +430,7 @@ export default function Legal() {
         <div className="mt-14 space-y-20">
           {policies.map((p) => (
             <section key={p.id} id={p.id} className="scroll-mt-24">
-              <h2 className="text-3xl font-black uppercase tracking-tight md:text-5xl">
+              <h2 className="text-2xl font-black uppercase tracking-tight md:text-3xl">
                 <span className="text-[#FFD400]">— </span>{p.title}
               </h2>
               {p.intro && <p className="mt-5 text-lg leading-relaxed text-white/80">{p.intro}</p>}

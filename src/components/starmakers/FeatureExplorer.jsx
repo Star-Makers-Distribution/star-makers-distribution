@@ -86,7 +86,7 @@ export default function FeatureExplorer() {
       <div className="mx-auto max-w-7xl">
         <div className="mb-14 max-w-3xl">
           <span className="font-mono text-xs uppercase tracking-[.3em] text-[#FFD400]">The platform</span>
-          <h2 className="mt-5 text-5xl font-black uppercase leading-[.9] tracking-[-.05em] md:text-7xl">One dashboard.<br />Every tool you need.</h2>
+          <h2 className="mt-5 text-3xl font-black uppercase leading-[.9] tracking-[-.05em] md:text-4xl">One dashboard.<br />Every tool you need.</h2>
           <p className="mt-6 text-lg leading-relaxed text-[#A1A1A1]">From your first upload to your first million streams, Star Makers equips you with the same tools the majors use.</p>
         </div>
 

@@ -35,7 +35,7 @@ export default function Stores() {
         {/* Header */}
         <div className="max-w-3xl">
           <span className="font-mono text-xs uppercase tracking-[.3em] text-[#FFD400]">The streaming nebula</span>
-          <h1 className="mt-5 text-5xl font-black uppercase leading-[.86] tracking-[-.06em] md:text-8xl">
+          <h1 className="mt-5 text-4xl font-black uppercase leading-[.86] tracking-[-.06em] md:text-5xl">
             Stores &amp; Platforms
           </h1>
           <p className="mt-6 text-lg leading-relaxed text-[#A1A1A1] md:text-xl">
@@ -134,7 +134,7 @@ export default function Stores() {
         {/* CTA */}
         <div className="mt-20 flex flex-col items-start gap-6 rounded-[2rem] border border-[#FFD400]/30 bg-gradient-to-r from-[#FFD400]/10 via-[#FFD400]/10 to-[#FFD400]/10 p-8 md:flex-row md:items-center md:justify-between md:p-12">
           <div>
-            <h3 className="text-3xl font-black uppercase leading-[.95] tracking-tight md:text-5xl">
+            <h3 className="text-2xl font-black uppercase leading-[.95] tracking-tight md:text-3xl">
               Ready to reach them all?
             </h3>
             <p className="mt-3 max-w-xl text-lg leading-relaxed text-white/80">

@@ -15,7 +15,7 @@ export default function DashboardPreview() {
         <div className="flex flex-col justify-between">
           <div>
             <span className="font-mono text-xs uppercase tracking-[.3em]">Your command center</span>
-            <h2 className="mt-6 text-5xl font-black uppercase leading-[.86] tracking-[-.06em] md:text-7xl">Every metric.<br />One dashboard.</h2>
+            <h2 className="mt-6 text-3xl font-black uppercase leading-[.86] tracking-[-.06em] md:text-4xl">Every metric.<br />One dashboard.</h2>
             <p className="mt-7 max-w-md text-lg leading-relaxed text-black/65">One technology platform. Everything your music business needs.
 
 From distribution and release management to royalties, analytics, rights, playlist pitching, publishing, and artist support — Star Makers brings your entire music business together in one powerful platform.
@@ -26,7 +26,7 @@ Create. Distribute. Manage. Grow. All in one place.</p>
                   <span className="text-sm font-bold uppercase tracking-wide text-black/70">{s.label}</span>
                   <span className="flex items-baseline gap-2 hidden">
                     <span className="text-2xl font-black tracking-tight">{s.value}</span>
-                    <span className="font-mono text-[11px] uppercase tracking-widest text-[#FFD400]">{s.sub}</span>
+                    <span className="font-mono text-[11px] uppercase tracking-widest text-black">{s.sub}</span>
                   </span>
                 </li>
               )}
@@ -36,14 +36,14 @@ Create. Distribute. Manage. Grow. All in one place.</p>
             href="https://app.starmakersdistro.com/"
             target="_blank"
             rel="noreferrer"
-            className="mt-10 flex w-fit items-center gap-4 rounded-full bg-black px-7 py-4 font-bold text-white transition hover:bg-[#FFD400] hover:text-black">
+            className="mt-10 flex w-fit items-center gap-4 rounded-full bg-black px-7 py-4 font-bold text-white transition hover:bg-black/80">
 
             Open the dashboard <ArrowUpRight size={18} />
           </a>
         </div>
 
-        <div className="relative aspect-[4/3] rotate-1 overflow-hidden rounded-[2rem] border-4 border-black bg-black shadow-[14px_14px_0_#FFD400]">
-          <div className="pointer-events-none absolute inset-0 z-0 opacity-70" style={{ background: 'radial-gradient(120% 120% at 50% 0%, rgba(255,212,0,.28), transparent 60%)' }} />
+        <div className="relative aspect-[4/3] rotate-1 overflow-hidden rounded-[2rem] border-4 border-black bg-black shadow-[14px_14px_0_#000]">
+          <div className="pointer-events-none absolute inset-0 z-0 opacity-70" style={{ background: 'radial-gradient(120% 120% at 50% 0%, rgba(0,0,0,.28), transparent 60%)' }} />
           {[...Array(7)].map((_, i) =>
           <span
             key={i}
@@ -53,7 +53,7 @@ Create. Distribute. Manage. Grow. All in one place.</p>
               left: `${6 + i * 13 % 80}%`,
               width: i % 2 ? '6px' : '4px',
               height: i % 2 ? '6px' : '4px',
-              boxShadow: '0 0 10px 2px rgba(255,212,0,.8), 0 0 22px 4px rgba(255,170,0,.45)',
+              boxShadow: '0 0 10px 2px rgba(255,212,0,.8), 0 0 22px 4px rgba(255,212,0,.45)',
               transform: `rotate(${20 + i * 4}deg)`
             }}>
             

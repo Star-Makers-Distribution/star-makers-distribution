@@ -27,7 +27,7 @@ export default function MarketingServices() {
           <div className="mb-5 flex items-center gap-3 font-mono text-xs uppercase tracking-[.25em] text-[#FFD400]">
             <span className="h-px w-12 bg-[#FFD400]" />Marketing Services
           </div>
-          <h2 className="text-4xl font-black uppercase leading-[.86] tracking-[-.04em] md:text-7xl">
+          <h2 className="text-3xl font-black uppercase leading-[.86] tracking-[-.04em] md:text-4xl">
             Marketing built around your goals.<br />
             <span className="text-[#FFD400]">Campaigns built around your budget.</span>
           </h2>
@@ -53,7 +53,7 @@ export default function MarketingServices() {
               key={title}
               className="group flex flex-col rounded-2xl border border-white/12 bg-white/[.03] p-6 backdrop-blur-md transition duration-300 hover:-translate-y-1 hover:border-[#FFD400]/60 hover:bg-white/[.06]">
               
-                <span className="mb-5 grid h-12 w-12 place-items-center rounded-xl bg-gradient-to-br from-[#FFD400] to-[#FFD400] text-black transition group-hover:scale-110">
+                <span className="mb-5 grid h-12 w-12 place-items-center rounded-xl bg-[#FFD400] text-black transition group-hover:scale-110">
                   <Icon size={22} strokeWidth={2.4} />
                 </span>
                 <h4 className="text-base font-black uppercase leading-tight tracking-tight">{title}</h4>
@@ -67,7 +67,7 @@ export default function MarketingServices() {
         <div className="mt-16 grid grid-cols-1 gap-8 rounded-[2rem] border border-white/12 bg-gradient-to-br from-white/[.05] via-white/[.02] to-transparent p-8 md:grid-cols-2 md:p-12">
           <div>
             <span className="font-mono text-xs uppercase tracking-[.25em] text-[#FFD400]">From emerging artists to chart campaigns</span>
-            <h3 className="mt-5 text-3xl font-black uppercase leading-[.92] tracking-[-.03em] md:text-5xl">
+            <h3 className="mt-5 text-2xl font-black uppercase leading-[.92] tracking-[-.03em] md:text-3xl">
               Your budget sets the scale.<br />
               <span className="text-[#FFD400]">Our strategy maximizes the opportunity.</span>
             </h3>
@@ -83,7 +83,7 @@ export default function MarketingServices() {
         <div className="mt-16 grid grid-cols-1 gap-10 lg:grid-cols-2">
           <div>
             <span className="font-mono text-xs uppercase tracking-[.25em] text-[#FFD400]">Proven Marketing. Real Results.</span>
-            <h3 className="mt-5 text-3xl font-black uppercase leading-[.92] tracking-[-.03em] md:text-5xl">
+            <h3 className="mt-5 text-2xl font-black uppercase leading-[.92] tracking-[-.03em] md:text-3xl">
               The go-to marketing team<br />for artists and labels
             </h3>
             <p className="mt-6 text-lg leading-relaxed text-white/70">

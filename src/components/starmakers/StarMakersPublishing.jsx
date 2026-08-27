@@ -72,8 +72,8 @@ export default function StarMakersPublishing() {
         {/* Logo + headline */}
         <div className="flex flex-col items-center text-center">
           <Image src={LOGO} alt="Star Makers Publishing" className="w-56 md:w-72" fittingType="fit" />
-          <h2 className="mt-8 max-w-4xl text-4xl font-black uppercase leading-[.95] tracking-[-.04em] md:text-6xl">
-            Global Publishing Administration for <span className="bg-gradient-to-r from-[#FFD400] via-[#FFD400] to-[#FFD400] bg-clip-text text-transparent">Writers & Composers</span> Worldwide
+          <h2 className="mt-8 max-w-4xl text-3xl font-black uppercase leading-[.95] tracking-[-.04em] md:text-4xl">
+            Global Publishing Administration for <span className="bg-gradient-to-r from-[#FFD400] via-[#FFD400] to-[#FFD400] bg-clip-text text-transparent">Writers &amp; Composers</span> Worldwide
           </h2>
         </div>
 
@@ -81,7 +81,7 @@ export default function StarMakersPublishing() {
         <div className="mt-14 grid gap-5 md:grid-cols-3">
           {benefits.map((b) => (
             <div key={b.title} className="flex items-center gap-4 rounded-2xl border border-white/15 bg-white/[.04] p-6 backdrop-blur-md">
-              <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-[#FFD400] to-[#FFD400] text-black">
+              <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-[#FFD400] text-black">
                 <b.Icon size={22} />
               </span>
               <p className="text-base font-bold leading-snug">{b.title}</p>
@@ -121,14 +121,14 @@ export default function StarMakersPublishing() {
         <div className="mt-24">
           <div className="mb-12 text-center">
             <span className="font-mono text-xs uppercase tracking-[.3em] text-[#FFD400]">The process</span>
-            <h3 className="mt-4 text-4xl font-black uppercase tracking-[-.04em] md:text-6xl">How it works</h3>
+            <h3 className="mt-4 text-3xl font-black uppercase tracking-[-.04em] md:text-4xl">How it works</h3>
           </div>
 
           <div className="grid gap-5 md:grid-cols-5">
             {steps.map((s, i) => (
               <div key={s.n} className="group relative rounded-2xl border border-white/15 bg-white/[.04] p-6 backdrop-blur-md transition hover:border-[#FFD400]">
                 <div className="flex items-center justify-between">
-                  <span className="grid h-12 w-12 place-items-center rounded-xl bg-gradient-to-br from-[#FFD400] to-[#FFD400] text-black">
+                  <span className="grid h-12 w-12 place-items-center rounded-xl bg-[#FFD400] text-black">
                     <s.Icon size={22} />
                   </span>
                   <span className="font-mono text-2xl font-black text-white/20 transition group-hover:text-[#FFD400]/40">{s.n}</span>

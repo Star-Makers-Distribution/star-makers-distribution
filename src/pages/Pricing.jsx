@@ -17,7 +17,7 @@ export default function Pricing() {
 
       <div className="relative mx-auto max-w-3xl text-center">
         <span className="font-mono text-xs uppercase tracking-[.3em] text-[#FFD400]">Pricing</span>
-        <h1 className="mt-6 text-5xl font-black uppercase leading-[.9] tracking-[-.05em] md:text-7xl">
+        <h1 className="mt-6 text-3xl font-black uppercase leading-[.9] tracking-[-.05em] md:text-4xl">
           One plan.<br /><span className="text-[#FFD400]">Everything in.</span>
         </h1>
         <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-[#A1A1A1]">
@@ -29,11 +29,11 @@ export default function Pricing() {
         <div className="rounded-[2rem] border border-[#FFD400]/40 bg-white/[.05] p-8 backdrop-blur-xl md:p-10">
           <div className="flex items-center justify-between">
             <span className="font-mono text-xs uppercase tracking-widest text-[#FFD400]">Pro</span>
-            <span className="rounded-full border border-[#FFD400]/50 px-3 py-1 font-mono text-[10px] uppercase tracking-widest text-[#FFD400]">Most popular</span>
+            <span className="rounded-full border border-[#FFD400]/50 bg-[#FFD400] px-3 py-1 font-mono text-[10px] uppercase tracking-widest text-black">Most popular</span>
           </div>
 
           <div className="mt-8 flex items-end gap-2">
-            <span className="text-6xl font-black tracking-tight md:text-7xl">$0.8</span>
+            <span className="text-5xl font-black tracking-tight md:text-6xl">$0.8</span>
             <span className="mb-2 text-sm text-white/50">/month</span>
           </div>
           <p className="mt-2 font-mono text-xs uppercase tracking-widest text-white/50">Billed annually</p>
@@ -42,7 +42,7 @@ export default function Pricing() {
             href="https://app.starmakersdistro.com/register"
             target="_blank"
             rel="noreferrer"
-            className="pulse-button mt-8 flex w-full items-center justify-center gap-3 rounded-full bg-[#FFD400] px-7 py-4 font-bold text-black transition hover:bg-[#FFD400]"
+            className="pulse-button mt-8 flex w-full items-center justify-center gap-3 rounded-full bg-[#FFD400] px-7 py-4 font-bold text-black transition hover:bg-white"
           >
             Get started <ArrowUpRight size={18} />
           </a>

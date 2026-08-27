@@ -1,20 +1,20 @@
 import { Check, ArrowUpRight } from 'lucide-react';
 
 const features = [
-'Unlimited releases',
-'Unlimited artists',
-'Free playlist pitching',
-'450+ platforms',
-'RightsEngine',
-'Copyright Check',
-'Royalty analytics',
-'Splits & statements',
-'Wallet & payouts',
-'StarLinks',
-'Fast Distribution',
-'ISRC & UPC tools',
-'Full platform access',
-'Support'];
+  'Unlimited releases',
+  'Unlimited artists',
+  'Free playlist pitching',
+  '450+ platforms',
+  'RightsEngine',
+  'Copyright Check',
+  'Royalty analytics',
+  'Splits & statements',
+  'Wallet & payouts',
+  'StarLinks',
+  'Fast Distribution',
+  'ISRC & UPC tools',
+  'Full platform access',
+  'Support'];
 
 
 export default function PricingSection() {
@@ -23,7 +23,7 @@ export default function PricingSection() {
       <div className="absolute -top-20 left-1/2 h-80 w-80 -translate-x-1/2 rounded-full bg-[#FFD400]/15 blur-[120px]" />
       <div className="relative mx-auto max-w-3xl text-center">
         <span className="font-mono text-xs uppercase tracking-[.3em] text-[#FFD400]">Pricing</span>
-        <h2 className="mt-6 text-5xl font-black uppercase leading-[.9] tracking-[-.05em] md:text-7xl">
+        <h2 className="mt-6 text-3xl font-black uppercase leading-[.9] tracking-[-.05em] md:text-4xl">
           One plan.<br /><span className="text-[#FFD400]">Everything in.</span>
         </h2>
         <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-[#A1A1A1]">
@@ -39,7 +39,7 @@ export default function PricingSection() {
           </div>
 
           <div className="mt-8 flex items-end gap-2">
-            <span className="text-6xl font-black tracking-tight md:text-7xl">$0.80</span>
+            <span className="text-5xl font-black tracking-tight md:text-6xl">$0.80</span>
             <span className="mb-2 text-sm text-white/50">/month</span>
           </div>
           <p className="mt-2 font-mono text-xs uppercase tracking-widest text-white/50">$10 billed annually</p>
@@ -48,7 +48,7 @@ export default function PricingSection() {
             href="https://app.starmakersdistro.com/register"
             target="_blank"
             rel="noreferrer"
-            className="pulse-button mt-8 flex w-full items-center justify-center gap-3 rounded-full bg-[#FFD400] px-7 py-4 font-bold text-black transition hover:bg-[#FFD400]">
+            className="pulse-button mt-8 flex w-full items-center justify-center gap-3 rounded-full bg-[#FFD400] px-7 py-4 font-bold text-black transition hover:bg-white">
 
             Get started <ArrowUpRight size={18} />
           </a>
