@@ -64,6 +64,8 @@ export default function PricingSection() {
             Get started <ArrowUpRight size={18} />
           </a>
 
+          <p className="mt-5 text-sm text-white/55">Keep 80% of royalties. Retain 100% of your rights.</p>
+
           <div className="mt-10 border-t border-white/10 pt-8">
             <p className="mb-5 font-mono text-xs uppercase tracking-widest text-[#FFD400]">What's included</p>
             <ul className="grid grid-cols-1 gap-x-6 gap-y-3 sm:grid-cols-2">
@@ -102,6 +104,8 @@ export default function PricingSection() {
             Request invite <ArrowUpRight size={18} />
           </a>
 
+          <p className="relative mt-5 text-sm text-white/55">Keep 70% of royalties. Retain 100% of your rights.</p>
+
           <div className="relative mt-10 border-t border-white/10 pt-8">
             <p className="mb-5 font-mono text-xs uppercase tracking-widest text-[#FFD400]">What's included</p>
             <ul className="grid grid-cols-1 gap-x-6 gap-y-3 sm:grid-cols-2">
@@ -116,7 +120,7 @@ export default function PricingSection() {
         </div>
       </div>
 
-      <p className="relative mx-auto mt-10 max-w-5xl text-center text-sm text-white/40">Keep 70% of royalties. Retain 100% of your rights.</p>
+      <p className="relative mx-auto mt-10 max-w-5xl text-center text-sm text-white/40">Retain 100% of your rights.</p>
     </section>);
 
 }

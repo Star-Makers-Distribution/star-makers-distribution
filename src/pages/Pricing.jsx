@@ -64,6 +64,8 @@ export default function Pricing() {
             Get started <ArrowUpRight size={18} />
           </a>
 
+          <p className="mt-5 text-sm text-white/55">Keep 80% of royalties. Retain 100% of your rights.</p>
+
           <div className="mt-10 border-t border-white/10 pt-8">
             <p className="mb-5 font-mono text-xs uppercase tracking-widest text-[#FFD400]">What's included</p>
             <ul className="space-y-4">
@@ -105,6 +107,8 @@ export default function Pricing() {
             Request invite <ArrowUpRight size={18} />
           </a>
 
+          <p className="relative mt-5 text-sm text-white/55">Keep 70% of royalties. Retain 100% of your rights.</p>
+
           <div className="relative mt-10 border-t border-white/10 pt-8">
             <p className="mb-5 font-mono text-xs uppercase tracking-widest text-[#FFD400]">What's included</p>
             <ul className="space-y-4">
@@ -122,7 +126,7 @@ export default function Pricing() {
       </div>
 
       <p className="relative mx-auto mt-10 max-w-5xl text-center text-sm text-white/40">
-        Subscription required. Keep 70% of royalties. Retain 100% of your rights.
+        Retain 100% of your rights.
       </p>
     </section>
   );
