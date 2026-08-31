@@ -91,7 +91,7 @@ export default function PricingSection() {
           <div className="relative mt-8 flex items-end gap-2">
             <span className="text-5xl font-black tracking-tight md:text-6xl">Custom</span>
           </div>
-          <p className="mt-2 font-mono text-xs uppercase tracking-widest text-white/50">Tailored to your catalog &amp; goals · Subscription required</p>
+          <p className="mt-2 font-mono text-xs uppercase tracking-widest text-white/50">Tailored to your catalog &amp; goals</p>
 
           <p className="relative mt-6 text-lg font-bold leading-snug text-white">For artists and labels selected for more.</p>
           <p className="relative mt-3 inline-flex w-fit rounded-full border border-[#FFD400]/40 bg-[#FFD400]/10 px-3 py-1 font-mono text-[11px] uppercase tracking-widest text-[#FFD400]">50K+ monthly listeners? You may qualify for SELECT.</p>
