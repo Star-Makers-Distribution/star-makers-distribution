@@ -62,7 +62,7 @@ export default function FinalCTA() {
                 Sign Up Now! <ArrowUpRight size={18} />
               </a>
               <a
-                href="https://app.starmakersdistro.com/"
+                href="https://dashboard.starmakersdistro.com/"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 rounded-full border border-white/25 px-7 py-4 font-bold uppercase tracking-tight text-white transition hover:border-[#FFD400] hover:text-[#FFD400]"
