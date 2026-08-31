@@ -99,7 +99,7 @@ export default function Pricing() {
           </p>
 
           <a
-            href="https://app.starmakersdistro.com/register"
+            href="https://forms.zohopublic.com/starmakersdistribution/form/RequestanInvite/formperma/21gm4cP-QlLFxtOdOvtYGpBoQqMfxlKwt5yuAzALRME"
             target="_blank"
             rel="noreferrer"
             className="relative mt-8 flex w-full items-center justify-center gap-3 rounded-full border-2 border-[#FFD400] px-7 py-4 font-bold text-[#FFD400] transition hover:bg-[#FFD400] hover:text-black"
