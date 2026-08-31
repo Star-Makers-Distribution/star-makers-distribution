@@ -89,9 +89,8 @@
   }
 
   html { scroll-behavior: smooth; }
-  body { @apply bg-background text-foreground font-body; cursor: none; }
+  body { @apply bg-background text-foreground font-body; }
   h1, h2, h3 { font-family: 'Archivo Black', sans-serif; }
-  a, button, input { cursor: none; }
 }
 
 /* Google Translate: hide the banner / toolbar while keeping translation active */
@@ -117,5 +116,5 @@ body { top: 0 !important; position: static !important; }
 .pulse-button { box-shadow:0 0 0 0 rgba(255,212,0,.6); animation:pulse-ring 2s infinite; }
 @keyframes pulse-ring { 70% { box-shadow:0 0 0 14px rgba(255,212,0,0); } 100% { box-shadow:0 0 0 0 rgba(255,212,0,0); } }
 .chart-grid { background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:40px 40px; }
-@media (max-width:767px){ body,a,button,input{cursor:auto;} .animate-marquee{animation-duration:22s}.animate-marquee-reverse{animation-duration:25s} }
+@media (max-width:767px){ .animate-marquee{animation-duration:22s}.animate-marquee-reverse{animation-duration:25s} }
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}.animate-marquee,.animate-marquee-reverse,.pulse-line,.pulse-button,.animate-float{animation:none!important}}
