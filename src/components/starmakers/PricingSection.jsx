@@ -17,15 +17,16 @@ const features = [
   'Support'];
 
 const selectIncludes = [
-  'Everything in Pro',
-  'Release strategy & planning',
-  'Editorial playlist pitching',
-  'Publishing administration',
-  'Rights management & copyright protection',
-  'Royalty reporting & statements',
-  'Marketing solutions & campaigns',
-  'Dedicated account manager',
-  'Priority 24/7 artist support',
+  'Free global music distribution',
+  'Priority playlist pitching',
+  'Dedicated 24/7 label manager',
+  'Hands-on artist & label support',
+  'Priority release & delivery support',
+  'Strategic release guidance',
+  'Marketing & campaign support',
+  'Advanced royalty & analytics tools',
+  '70/30 royalty split — you keep 70%',
+  'Limited spots. Curated artists. Premium support',
 ];
 
 export default function PricingSection() {
@@ -84,7 +85,7 @@ export default function PricingSection() {
           <div className="absolute -right-16 -top-16 h-48 w-48 rounded-full bg-[#FFD400]/20 blur-[90px]" />
           <div className="relative flex items-center justify-between">
             <span className="font-mono text-xs uppercase tracking-widest text-[#FFD400]">Star Makers Select</span>
-            <span className="rounded-full border border-[#FFD400]/60 px-3 py-1 font-mono text-[10px] uppercase tracking-widest text-[#FFD400]">Fully managed</span>
+            <span className="rounded-full border border-[#FFD400]/60 px-3 py-1 font-mono text-[10px] uppercase tracking-widest text-[#FFD400]">Curated</span>
           </div>
 
           <div className="relative mt-8 flex items-end gap-2">
@@ -92,9 +93,8 @@ export default function PricingSection() {
           </div>
           <p className="mt-2 font-mono text-xs uppercase tracking-widest text-white/50">Tailored to your catalog &amp; goals · Subscription required</p>
 
-          <p className="relative mt-6 text-base leading-relaxed text-white/75">
-            An Africa-based global music distribution and technology program built to empower independent artists, labels, and music businesses to turn their creativity into sustainable careers — release strategy, playlist pitching, publishing, rights management, royalty reporting, and dedicated artist support, fully managed by our team.
-          </p>
+          <p className="relative mt-6 text-lg font-bold leading-snug text-white">For artists and labels selected for more.</p>
+          <p className="relative mt-3 inline-flex w-fit rounded-full border border-[#FFD400]/40 bg-[#FFD400]/10 px-3 py-1 font-mono text-[11px] uppercase tracking-widest text-[#FFD400]">50K+ monthly listeners? You may qualify for SELECT.</p>
 
           <a
             href="https://forms.zohopublic.com/starmakersdistribution/form/RequestanInvite/formperma/21gm4cP-QlLFxtOdOvtYGpBoQqMfxlKwt5yuAzALRME"
@@ -104,7 +104,7 @@ export default function PricingSection() {
             Request invite <ArrowUpRight size={18} />
           </a>
 
-          <p className="relative mt-5 text-sm text-white/55">Keep 70% of royalties. Retain 100% of your rights.</p>
+          <p className="relative mt-5 text-sm font-bold text-white/70">You make the music. We help take it further.</p>
 
           <div className="relative mt-10 border-t border-white/10 pt-8">
             <p className="mb-5 font-mono text-xs uppercase tracking-widest text-[#FFD400]">What's included</p>
