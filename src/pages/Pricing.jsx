@@ -49,7 +49,7 @@ export default function Pricing() {
             <span className="text-5xl font-black tracking-tight md:text-6xl">$0.8</span>
             <span className="mb-2 text-sm text-white/50">/month</span>
           </div>
-          <p className="mt-2 font-mono text-xs uppercase tracking-widest text-white/50">Billed annually</p>
+          <p className="mt-2 font-mono text-xs uppercase tracking-widest text-white/50">Billed annually · Subscription required</p>
 
           <p className="mt-6 text-base leading-relaxed text-white/70">
             No tiers, no hidden fees. A single flat rate unlocks the entire Star Makers platform for every artist and label.
@@ -90,7 +90,7 @@ export default function Pricing() {
           <div className="relative mt-8 flex items-end gap-2">
             <span className="text-5xl font-black tracking-tight md:text-6xl">Custom</span>
           </div>
-          <p className="mt-2 font-mono text-xs uppercase tracking-widest text-white/50">Tailored to your catalog &amp; goals</p>
+          <p className="mt-2 font-mono text-xs uppercase tracking-widest text-white/50">Tailored to your catalog &amp; goals · Subscription required</p>
 
           <p className="relative mt-6 text-base leading-relaxed text-white/75">
             Star Makers Distribution is an Africa-based global music distribution and technology company built to empower independent artists, labels, and music businesses to turn their creativity into sustainable careers. We provide the technology, distribution infrastructure, marketing solutions, and industry support artists need to take their music beyond borders — from releasing music across 450+ platforms to release strategy, playlist pitching, publishing, rights management, royalty reporting, and artist support.
@@ -102,7 +102,7 @@ export default function Pricing() {
             rel="noreferrer"
             className="relative mt-8 flex w-full items-center justify-center gap-3 rounded-full border-2 border-[#FFD400] px-7 py-4 font-bold text-[#FFD400] transition hover:bg-[#FFD400] hover:text-black"
           >
-            Apply for Select <ArrowUpRight size={18} />
+            Request invite <ArrowUpRight size={18} />
           </a>
 
           <div className="relative mt-10 border-t border-white/10 pt-8">
@@ -122,7 +122,7 @@ export default function Pricing() {
       </div>
 
       <p className="relative mx-auto mt-10 max-w-5xl text-center text-sm text-white/40">
-        Keep 80% of royalties. Retain 100% of your rights. Cancel anytime.
+        Subscription required. Keep 70% of royalties. Retain 100% of your rights.
       </p>
     </section>
   );
