@@ -91,7 +91,7 @@ export default function Pricing() {
           </div>
 
           <div className="relative mt-8 flex items-end gap-2">
-            <span className="text-5xl font-black tracking-tight md:text-6xl">Custom</span>
+            <span className="text-5xl font-black tracking-tight md:text-6xl">Select Program</span>
           </div>
           <p className="mt-2 font-mono text-xs uppercase tracking-widest text-white/50">Tailored to your catalog &amp; goals</p>
 
