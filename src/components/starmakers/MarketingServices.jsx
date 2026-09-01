@@ -1,9 +1,9 @@
-import { ListMusic, ShoppingBag, Store, TrendingUp, Instagram, Users, Clapperboard, Target, ArrowUpRight, Mail } from 'lucide-react';
+import { ListMusic, Tag, Store, TrendingUp, Instagram, Users, Clapperboard, Target, ArrowUpRight, Mail } from 'lucide-react';
 import StoreAvatar from '@/components/starmakers/StoreAvatar';
 
 const services = [
 { icon: ListMusic, title: 'Editorial Playlist Pitching', desc: 'Strategic pitching to editorial and curated playlists across major streaming platforms.' },
-{ icon: ShoppingBag, title: 'Exclusive Store Promotions', desc: 'Promotional opportunities and campaigns across leading digital music stores.' },
+{ icon: Tag, title: 'Exclusive Store Promotions', desc: 'Promotional opportunities and campaigns across leading digital music stores.' },
 { icon: Store, title: 'In-Store Advertising', desc: 'Increased visibility through promotional placements within music platforms and stores.' },
 { icon: TrendingUp, title: 'TikTok Advertising', desc: 'Targeted campaigns designed to increase awareness, streams, engagement, and sound usage.' },
 { icon: Instagram, title: 'Meta Advertising', desc: 'Performance-driven advertising across Instagram and Facebook.' },

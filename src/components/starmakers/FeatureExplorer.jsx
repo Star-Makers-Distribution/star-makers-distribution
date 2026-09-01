@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Image } from '@/components/ui/image';
-import { Shield, Sparkles, FileCheck2, Link2, UserCircle, Split, LifeBuoy, Library } from 'lucide-react';
+import { BarChart3, Sparkles, FileCheck2, Link2, UserCircle, Split, LifeBuoy, Library } from 'lucide-react';
 import Magnet from '@/components/starmakers/Magnet';
 
 const reveal = (delay = 0, y = 30) => ({
@@ -29,7 +29,7 @@ const features = [
   desc: 'Track royalties, performance and trends across all platforms with transparent financial reporting and worldwide payouts.',
   bullets: ['Total, net & pending royalties', 'Royalty-over-time charts', 'By release, platform & territory', 'Wallet balance & withdrawals'],
   img: `${SHOT}/ae8c544b1_ABDC4D57-284F-4B40-B3DB-5F9018EF9798.jpeg`,
-  Icon: Shield
+  Icon: BarChart3
 },
 {
   id: 'copyright',
