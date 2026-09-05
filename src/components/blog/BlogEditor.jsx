@@ -1,17 +1,9 @@
-import { useRef, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import ReactQuill from 'react-quill-new';
 import 'react-quill-new/dist/quill.snow.css';
 import { ArrowLeft, ImagePlus, Loader2, X } from 'lucide-react';
 import { base44 } from '@/api/base44Client';
 import { slugify, plainExcerpt } from '@/lib/blog';
-
-const toolbar = [
-  [{ header: [2, 3, false] }],
-  ['bold', 'italic', 'underline'],
-  [{ list: 'ordered' }, { list: 'bullet' }],
-  ['link', 'blockquote'],
-  ['clean'],
-];
 
 const CATEGORIES = ['Guides', 'Royalties', 'Marketing', 'Industry News', 'Artists'];
 
@@ -29,6 +21,54 @@ export default function BlogEditor({ post, existingSlugs, onCancel, onSaved }) {
   const [uploading, setUploading] = useState(false);
   const [error, setError] = useState('');
   const fileRef = useRef(null);
+  const quillRef = useRef(null);
+  const imageFileRef = useRef(null);
+  const docFileRef = useRef(null);
+
+  const insertImageFile = async (file) => {
+    setError('');
+    try {
+      const { file_url } = await base44.integrations.Core.UploadFile({ file });
+      const editor = quillRef.current?.getEditor();
+      const range = editor.getSelection(true);
+      editor.insertEmbed(range.index, 'image', file_url);
+      editor.setSelection(range.index + 1);
+    } catch {
+      setError('Image upload failed. Please try again.');
+    }
+  };
+
+  const insertDocumentFile = async (file) => {
+    setError('');
+    try {
+      const { file_url } = await base44.integrations.Core.UploadFile({ file });
+      const editor = quillRef.current?.getEditor();
+      const range = editor.getSelection(true);
+      editor.insertText(range.index, file.name, 'link', file_url);
+      editor.setSelection(range.index + file.name.length);
+    } catch {
+      setError('File upload failed. Please try again.');
+    }
+  };
+
+  const modules = useMemo(
+    () => ({
+      toolbar: {
+        container: [
+          [{ header: [2, 3, false] }],
+          ['bold', 'italic', 'underline'],
+          [{ list: 'ordered' }, { list: 'bullet' }],
+          ['link', 'image', 'video', 'blockquote'],
+          ['document', 'clean'],
+        ],
+        handlers: {
+          image: () => imageFileRef.current?.click(),
+          document: () => docFileRef.current?.click(),
+        },
+      },
+    }),
+    []
+  );
 
   const handleTitle = (value) => {
     setTitle(value);
@@ -201,11 +241,32 @@ export default function BlogEditor({ post, existingSlugs, onCancel, onSaved }) {
               </button>
             )}
             <input ref={fileRef} type="file" accept="image/*" onChange={uploadCover} className="hidden" />
+            <input
+              ref={imageFileRef}
+              type="file"
+              accept="image/*"
+              className="hidden"
+              onChange={(e) => {
+                const file = e.target.files?.[0];
+                if (file) insertImageFile(file);
+                e.target.value = '';
+              }}
+            />
+            <input
+              ref={docFileRef}
+              type="file"
+              className="hidden"
+              onChange={(e) => {
+                const file = e.target.files?.[0];
+                if (file) insertDocumentFile(file);
+                e.target.value = '';
+              }}
+            />
           </div>
 
           <div>
             <label className="mb-2 block font-mono text-[11px] uppercase tracking-widest text-[#FFD400]">Content</label>
-            <ReactQuill theme="snow" value={body} onChange={setBody} modules={{ toolbar }} />
+            <ReactQuill ref={quillRef} theme="snow" value={body} onChange={setBody} modules={modules} />
           </div>
 
           {error && (
