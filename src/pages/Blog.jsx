@@ -44,7 +44,7 @@ export default function Blog() {
 
       <div className="relative mx-auto max-w-3xl text-center">
         <span className="font-mono text-xs uppercase tracking-[.3em] text-[#FFD400]">Star Makers Blog</span>
-        <h1 className="mt-6 text-3xl font-black uppercase leading-[.9] tracking-[-.05em] md:text-4xl">
+        <h1 className="mt-6 text-3xl font-black uppercase leading-[.9] tracking-[-.05em] text-white md:text-4xl">
           Stories for the <span className="text-[#FFD400]">independent.</span>
         </h1>
         <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-[#A1A1A1]">
