@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
-import { base44 } from "@/api/base44Client";
+import { autoSignIn, confirmSignUp, resendSignUpCode, signInWithRedirect, signUp } from "aws-amplify/auth";
+import { isAmplifyConfigured } from "@/lib/amplify";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -29,7 +30,12 @@ export default function Register() {
     }
     setLoading(true);
     try {
-      await base44.auth.register({ email, password });
+      if (!isAmplifyConfigured) throw new Error("Authentication has not been configured yet.");
+      const result = await signUp({ username: email, password, options: { userAttributes: { email }, autoSignIn: true } });
+      if (result.isSignUpComplete) {
+        window.location.href = safeReturnTo();
+        return;
+      }
       setShowOtp(true);
     } catch (err) {
       setError(err.message || "Registration failed");
@@ -42,10 +48,8 @@ export default function Register() {
     setError("");
     setLoading(true);
     try {
-      const result = await base44.auth.verifyOtp({ email, otpCode });
-      if (result?.access_token) {
-        base44.auth.setToken(result.access_token);
-      }
+      const result = await confirmSignUp({ username: email, confirmationCode: otpCode });
+      if (result.nextStep.signUpStep === 'COMPLETE_AUTO_SIGN_IN') await autoSignIn();
       window.location.href = safeReturnTo();
     } catch (err) {
       setError(err.message || "Invalid verification code");
@@ -57,7 +61,7 @@ export default function Register() {
   const handleResend = async () => {
     setError("");
     try {
-      await base44.auth.resendOtp(email);
+      await resendSignUpCode({ username: email });
       toast({
         title: "Code sent",
         description: "Check your email for the new code.",
@@ -67,8 +71,14 @@ export default function Register() {
     }
   };
 
-  const handleGoogle = () => {
-    base44.auth.loginWithProvider("google", safeReturnTo());
+  const handleGoogle = async () => {
+    try {
+      if (!isAmplifyConfigured) throw new Error("Authentication has not been configured yet.");
+      sessionStorage.setItem('auth_return_to', safeReturnTo());
+      await signInWithRedirect({ provider: "Google" });
+    } catch (err) {
+      setError(err.message || "Google sign-in is unavailable");
+    }
   };
 
   if (showOtp) {

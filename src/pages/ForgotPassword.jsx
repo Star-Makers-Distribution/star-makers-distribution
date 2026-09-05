@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
-import { base44 } from "@/api/base44Client";
+import { resetPassword } from "aws-amplify/auth";
+import { isAmplifyConfigured } from "@/lib/amplify";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -16,7 +17,8 @@ export default function ForgotPassword() {
     e.preventDefault();
     setLoading(true);
     try {
-      await base44.auth.resetPasswordRequest(email);
+      if (!isAmplifyConfigured) throw new Error("Authentication has not been configured yet.");
+      await resetPassword({ username: email });
     } catch {
       // Always show success regardless
     } finally {
@@ -38,7 +40,7 @@ export default function ForgotPassword() {
     >
       {sent ? (
         <p className="text-sm text-foreground text-center">
-          If an account exists with that email, you'll receive a password reset link shortly.
+          If an account exists with that email, you'll receive a reset code shortly. Enter it on the <Link to={'/reset-password?email=' + encodeURIComponent(email)} className="text-primary font-medium hover:underline">reset password page</Link>.
         </p>
       ) : (
         <form onSubmit={handleSubmit} className="space-y-4">

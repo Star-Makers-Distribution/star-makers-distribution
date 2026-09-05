@@ -1,7 +1,7 @@
 import { Image } from '@/components/ui/image';
 import { ShieldCheck, Globe2, Wallet, FileSignature, Send, Search, Flag, Banknote } from 'lucide-react';
 
-const LOGO = 'https://media.base44.com/images/public/6a8b7896579934157a739c62/28062eb28_smp.png';
+const LOGO = '/assets/28062eb28_smp.png';
 
 const proLogos = [
   { name: 'ASCAP', img: 'https://upload.wikimedia.org/wikipedia/commons/8/8d/ASCAP_logo.svg' },
@@ -19,7 +19,7 @@ const proLogos = [
   { name: 'SoundExchange', img: 'https://upload.wikimedia.org/wikipedia/commons/4/4b/SoundExchange_logo.svg' },
   { name: 'LyricFind', img: 'https://upload.wikimedia.org/wikipedia/commons/3/33/LyricFind_logo.png' },
   { name: 'Musixmatch', img: 'https://upload.wikimedia.org/wikipedia/commons/b/b2/Musixmatch_horizontal_logo_on_white.svg' },
-  { name: 'COSON', img: 'https://media.base44.com/images/public/6a8b7896579934157a739c62/27601c709_copyright_society_of_nigeria_coson__cover.jpeg' },
+  { name: 'COSON', img: '/assets/27601c709_copyright_society_of_nigeria_coson__cover.jpeg' },
 ];
 
 // GMR (Global Music Rights) has no freely-hosted official logo — rendered as a text plate.

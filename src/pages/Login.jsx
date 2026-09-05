@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
-import { base44 } from "@/api/base44Client";
+import { signIn, signInWithRedirect } from "aws-amplify/auth";
+import { isAmplifyConfigured } from "@/lib/amplify";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -14,8 +15,7 @@ export default function Login() {
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
-  // Post-login destination (e.g. the MCP OAuth consent page sends users here
-  // with returnTo so the grant flow can resume). Same-origin paths only.
+  // Post-login destination, limited to a same-origin path by safeReturnTo().
   const returnTo = safeReturnTo();
 
   const handleSubmit = async (e) => {
@@ -23,7 +23,11 @@ export default function Login() {
     setError("");
     setLoading(true);
     try {
-      await base44.auth.loginViaEmailPassword(email, password);
+      if (!isAmplifyConfigured) throw new Error("Authentication has not been configured yet.");
+      const { nextStep } = await signIn({ username: email, password });
+      if (nextStep.signInStep !== "DONE") {
+        throw new Error("Your account needs an additional sign-in step. Please contact support.");
+      }
       window.location.href = returnTo;
     } catch (err) {
       setError(err.message || "Invalid email or password");
@@ -32,8 +36,14 @@ export default function Login() {
     }
   };
 
-  const handleGoogle = () => {
-    base44.auth.loginWithProvider("google", returnTo);
+  const handleGoogle = async () => {
+    try {
+      if (!isAmplifyConfigured) throw new Error("Authentication has not been configured yet.");
+      sessionStorage.setItem('auth_return_to', returnTo);
+      await signInWithRedirect({ provider: "Google" });
+    } catch (err) {
+      setError(err.message || "Google sign-in is unavailable");
+    }
   };
 
   return (

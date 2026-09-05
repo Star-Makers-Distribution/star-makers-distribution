@@ -11,7 +11,7 @@ const reveal = (delay = 0, y = 30) => ({
   transition: { duration: 0.7, delay, ease: [0.25, 0.1, 0.25, 1] },
 });
 
-const SHOT = 'https://media.base44.com/images/public/6a8b7896579934157a739c62';
+const SHOT = '/assets';
 const features = [
 {
   id: 'release',
@@ -161,9 +161,7 @@ export default function FeatureExplorer() {
                   <p className="mb-6 leading-relaxed text-white/65">{f.desc}</p>
                   <ul className="space-y-3">{f.bullets.map((b) => <li key={b} className="flex items-center gap-3 text-sm text-white/80"><span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#FFD400]" />{b}</li>)}</ul>
                 </div>
-                <Magnet strength={0.3} className="mt-8 inline-block w-fit">
-                  <a href="https://app.starmakersdistro.com/register" target="_blank" rel="noreferrer" className="inline-flex w-fit items-center gap-3 rounded-full border border-white/25 px-6 py-3 text-sm font-bold transition hover:bg-[#FFD400] hover:text-black hover:border-[#FFD400]">Get access →</a>
-                </Magnet>
+                <a href="https://app.starmakersdistro.com/register" target="_blank" rel="noreferrer" className="mt-8 inline-flex w-fit items-center gap-3 rounded-full border border-white/25 px-6 py-3 text-sm font-bold transition hover:bg-[#FFD400] hover:text-black hover:border-[#FFD400]">Get access →</a>
               </div>
             </div>
             </motion.div>

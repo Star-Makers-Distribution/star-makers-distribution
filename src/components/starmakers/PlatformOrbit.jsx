@@ -2,15 +2,15 @@ const CDNB = 'https://cdn.simpleicons.org';
 const stores1 = [
 { name: 'Spotify', slug: 'spotify', color: '#1DB954' },
 { name: 'Apple Music', slug: 'applemusic', color: '#FA243C' },
-{ name: 'Boomplay', slug: 'boomplay', color: '#FF6B00', img: 'https://media.base44.com/images/public/6a8b7896579934157a739c62/495178f17_Boomplay_Music_Logo.png' },
+{ name: 'Boomplay', slug: 'boomplay', color: '#FF6B00', img: '/assets/495178f17_Boomplay_Music_Logo.png' },
 { name: 'Audiomack', slug: 'audiomack', color: '#FFA200' },
 { name: 'YouTube Music', slug: 'youtubemusic', color: '#FF0000' },
-{ name: 'VEVO', slug: 'vevo', color: '#FF1A1A', img: 'https://media.base44.com/images/public/6a8b7896579934157a739c62/e70a2e669_Vevo_2016_Logo.svg' },
+{ name: 'VEVO', slug: 'vevo', color: '#FF1A1A', img: '/assets/e70a2e669_Vevo_2016_Logo.svg' },
 { name: 'Deezer', slug: 'deezer', color: '#FEAA2D' },
 { name: 'TIDAL', slug: 'tidal', color: '#000000' }];
 
 const stores2 = [
-{ name: 'Amazon Music', slug: 'amazonmusic', color: '#25D1DA', img: 'https://media.base44.com/images/public/6a8b7896579934157a739c62/bae76c6a4_channels4_profile.jpg' },
+{ name: 'Amazon Music', slug: 'amazonmusic', color: '#25D1DA', img: '/assets/bae76c6a4_channels4_profile.jpg' },
 { name: 'TikTok', slug: 'tiktok', color: '#FF0050' },
 { name: 'Instagram', slug: 'instagram', color: '#E4405F' },
 { name: 'Facebook', slug: 'facebook', color: '#0866FF' },

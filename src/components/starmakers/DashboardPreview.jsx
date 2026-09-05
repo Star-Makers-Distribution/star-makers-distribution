@@ -33,9 +33,13 @@ Create. Distribute. Manage. Grow. All in one place.</p>
             </ul>
           </div>
           <a
+<<<<<<< HEAD
             href="https://dashboard.starmakersdistro.com/"
             target="_blank"
             rel="noreferrer"
+=======
+            href="/login"
+>>>>>>> 658d0a3 (Migrate to standalone Amplify app)
             className="mt-10 flex w-fit items-center gap-4 rounded-full bg-black px-7 py-4 font-bold text-white transition hover:bg-black/80">
 
             Open the dashboard <ArrowUpRight size={18} />
@@ -62,7 +66,7 @@ Create. Distribute. Manage. Grow. All in one place.</p>
           )}
           <div className="relative z-10 h-full w-full">
             <Image
-              src="https://media.base44.com/images/public/6a8b7896579934157a739c62/79d77f381_EEC35410-4328-4940-9875-2A43F20BD5F3.PNG"
+              src="/assets/79d77f381_EEC35410-4328-4940-9875-2A43F20BD5F3.PNG"
               alt="Star Makers Distribution dashboard preview on mobile and desktop"
               className="h-full w-full"
               fittingType="fit" />

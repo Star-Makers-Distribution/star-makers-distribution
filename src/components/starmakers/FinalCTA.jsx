@@ -26,7 +26,7 @@ export default function FinalCTA() {
       {/* Decorative background */}
       <div className="pointer-events-none absolute inset-0">
         <Image
-          src="https://media.base44.com/images/public/6a8b7896579934157a739c62/79d77f381_EEC35410-4328-4940-9875-2A43F20BD5F3.PNG"
+          src="/assets/79d77f381_EEC35410-4328-4940-9875-2A43F20BD5F3.PNG"
           alt=""
           className="absolute inset-0 h-full w-full opacity-10 mix-blend-screen"
           fittingType="fill"
@@ -55,17 +55,13 @@ export default function FinalCTA() {
             </p>
             <div className="flex flex-wrap items-center gap-4">
               <a
-                href="https://app.starmakersdistro.com/register"
-                target="_blank"
-                rel="noreferrer"
+                href="/register"
                 className="pulse-button inline-flex items-center gap-3 rounded-full bg-[#FFD400] px-8 py-4 font-bold uppercase tracking-tight text-black transition hover:bg-white"
               >
                 Sign Up Now! <ArrowUpRight size={18} />
               </a>
               <a
-                href="https://dashboard.starmakersdistro.com/"
-                target="_blank"
-                rel="noreferrer"
+                href="/login"
                 className="inline-flex items-center gap-2 rounded-full border border-white/25 px-7 py-4 font-bold uppercase tracking-tight text-white transition hover:border-[#FFD400] hover:text-[#FFD400]"
               >
                 Login
@@ -79,7 +75,7 @@ export default function FinalCTA() {
           {/* Brand + location */}
           <div>
             <Image
-              src="https://media.base44.com/images/public/user_6a8b788e6597efd0af2291b7/cc353b339_a51f10eb8__.PNG"
+              src="/assets/star-makers-logo.png"
               alt="Star Makers Distribution"
               className="h-14 w-28 object-contain"
               fittingType="fit"

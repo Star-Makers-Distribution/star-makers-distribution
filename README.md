@@ -1,77 +1,40 @@
-# Base44 Project
+# Star Makers Distribution
 
-Use this repository to run and edit the app locally, then publish changes back through Base44.
+A standalone Vite/React application hosted with AWS Amplify.
 
-Any change pushed to the repo will also be reflected in the Base44 Builder.
+## Local development
 
-## Prerequisites
+1. Install dependencies with `npm install`.
+2. Copy `.env.example` to `.env.local` and fill in the Amazon Cognito values.
+3. Start the app with `npm run dev`.
 
-1. Clone the repository using the project's Git URL.
-2. Navigate to the project directory.
-3. Install dependencies: `npm install`.
-4. Install the Base44 CLI: `npm install -g base44@latest`.
+## Authentication
 
-See the [Base44 CLI docs](https://docs.base44.com/developers/references/cli/get-started/overview) if you want to run Base44 commands directly.
+Authentication uses Amazon Cognito through the Amplify JavaScript library. Create a Cognito user pool with email sign-in and self-registration enabled, then set these Amplify environment variables:
 
-## Run Locally
-
-Run the full local development environment from the project root:
-
-```bash
-base44 dev
+```text
+VITE_AWS_REGION
+VITE_COGNITO_USER_POOL_ID
+VITE_COGNITO_USER_POOL_CLIENT_ID
 ```
 
-`base44 dev` starts the local Base44 development backend and, when this app is configured for it, also starts the frontend dev server for you. Use the frontend URL printed by the command.
+To enable Google sign-in, configure Google as an identity provider in the Cognito Hosted UI and also set:
 
-For example, when the Base44 project config includes a `serveCommand`, `base44 dev` can launch the frontend too:
-
-```json5
-{
-  "site": {
-    "serveCommand": "npm run dev"
-  }
-}
+```text
+VITE_COGNITO_DOMAIN
+VITE_COGNITO_REDIRECT_SIGN_IN
+VITE_COGNITO_REDIRECT_SIGN_OUT
 ```
 
-In a Base44 project this lives in `base44/config.jsonc`.
+The redirect URLs must exactly match the Cognito app client's allowed callback and sign-out URLs. For an Amplify deployment, use the deployed domain (and your custom domain, if applicable).
 
-## Run Only The Frontend
+## Deploy
 
-If you only want to work on the frontend against the hosted Base44 backend, run:
+Connect this repository to AWS Amplify Hosting. Set the variables above in the Amplify console under **Hosting → Environment variables**, then use the standard build settings:
 
-```bash
-npm run dev
+```text
+Build command: npm run build
+Output directory: dist
 ```
 
-Open the local URL printed by Vite.
-
-## Use The Hosted Backend
-
-For frontend-only development, create or update `.env.local` in the project root:
-
-```bash
-VITE_BASE44_APP_ID=your_app_id
-VITE_BASE44_APP_BASE_URL=https://your-app.base44.app
-```
-
-`VITE_BASE44_APP_ID` identifies the Base44 app.
-
-`VITE_BASE44_APP_BASE_URL` tells the Base44 Vite plugin where to send local `/api` requests. Point it at your deployed Base44 app URL when you want the local frontend to use the hosted backend.
-
-When you use `base44 dev`, the command injects the local Base44 values for you, so `.env.local` is mainly needed for frontend-only workflows.
-
-## Publish Your Changes
-
-After pushing your changes to git, open the Base44 dashboard and publish the app:
-
-```bash
-base44 dashboard open
-```
-
-## Docs & Support
-
-Documentation: [https://docs.base44.com/Integrations/Using-GitHub](https://docs.base44.com/Integrations/Using-GitHub)
-
-Base44 CLI command reference: [https://docs.base44.com/developers/references/cli/commands/introduction](https://docs.base44.com/developers/references/cli/commands/introduction)
-
-Support: [https://app.base44.com/support](https://app.base44.com/support)
+For a React single-page app, configure the Amplify rewrite rule `/* → /index.html` with status `200` so direct visits to routes such as `/login` work.

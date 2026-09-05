@@ -1,6 +1,6 @@
 import { Image } from '@/components/ui/image';
 
-const SHOT = 'https://media.base44.com/images/public/6a8b7896579934157a739c62';
+const SHOT = '/assets';
 
 const labels = [
 { name: 'Ethical Records', img: `${SHOT}/862af2b45_ethical.jpg` },

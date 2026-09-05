@@ -90,7 +90,7 @@ export default function AboutSection() {
             <div className="flex items-center gap-4">
               <InfinityIcon size={44} className="hidden shrink-0 text-[#FFD400] md:block" />
               <a
-                href="https://app.starmakersdistro.com/register"
+                href="/register"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-3 rounded-full bg-[#FFD400] px-8 py-4 font-bold text-black transition hover:bg-white">
