@@ -11,6 +11,8 @@ import Pricing from '@/pages/Pricing';
 import Legal from '@/pages/Legal';
 import Stores from '@/pages/Stores';
 import BlogAdmin from '@/pages/BlogAdmin';
+import Blog from '@/pages/Blog';
+import BlogPost from '@/pages/BlogPost';
 import CookieConsent from '@/components/starmakers/CookieConsent';
 // Add page imports here
 
@@ -46,6 +48,8 @@ const AuthenticatedApp = () => {
         <Route path="/legal" element={<Legal />} />
         <Route path="/stores" element={<Stores />} />
         <Route path="/blog-admin" element={<BlogAdmin />} />
+        <Route path="/blog" element={<Blog />} />
+        <Route path="/blog/:slug" element={<BlogPost />} />
         <Route path="*" element={<PageNotFound />} />
       </Routes>
       <CookieConsent />

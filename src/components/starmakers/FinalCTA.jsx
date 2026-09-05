@@ -17,6 +17,7 @@ const exploreLinks = [
   { label: 'Services', to: '/#services' },
   { label: 'Pricing', to: '/pricing' },
   { label: 'Stores', to: '/stores' },
+  { label: 'Blog', to: '/blog' },
 ];
 
 export default function FinalCTA() {
