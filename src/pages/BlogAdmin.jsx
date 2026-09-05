@@ -1,8 +1,12 @@
 import { useEffect, useState } from 'react';
-import { BellRing, Loader2, Lock, Pencil, Plus, Trash2 } from 'lucide-react';
+import { BarChart3, BellRing, FileText, Loader2, Lock, Pencil, Plus, Trash2, Users } from 'lucide-react';
 import { base44 } from '@/api/base44Client';
 import BlogEditor from '@/components/blog/BlogEditor';
+import SubscribersPanel from '@/components/blog/SubscribersPanel';
+import AnalyticsPanel from '@/components/blog/AnalyticsPanel';
 import { formatDate } from '@/lib/blog';
+
+const DEFAULT_CATEGORIES = ['Guides', 'Royalties', 'Marketing', 'Industry News', 'Artists'];
 
 export default function BlogAdmin() {
   const [user, setUser] = useState(undefined); // undefined = checking, null = not logged in
@@ -11,6 +15,11 @@ export default function BlogAdmin() {
   const [editing, setEditing] = useState(null); // null = list, 'new' = create, post = edit
   const [note, setNote] = useState('');
   const [busyId, setBusyId] = useState(null);
+  const [tab, setTab] = useState('posts');
+
+  const categories = Array.from(
+    new Set([...DEFAULT_CATEGORIES, ...posts.map((p) => p.category).filter(Boolean)])
+  ).sort();
 
   useEffect(() => {
     base44.auth
@@ -127,6 +136,7 @@ export default function BlogAdmin() {
     return (
       <BlogEditor
         post={editingPost}
+        categories={categories}
         existingSlugs={slugs}
         onCancel={() => setEditing(null)}
         onSaved={() => {
@@ -157,13 +167,36 @@ export default function BlogAdmin() {
           </button>
         </div>
 
-        {note && (
+        <div className="mt-8 flex flex-wrap gap-2">
+          {[
+            { id: 'posts', label: 'Posts', icon: FileText },
+            { id: 'subscribers', label: 'Subscribers', icon: Users },
+            { id: 'analytics', label: 'Analytics', icon: BarChart3 },
+          ].map(({ id, label, icon: Icon }) => (
+            <button
+              key={id}
+              onClick={() => setTab(id)}
+              className={`flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold transition ${
+                tab === id
+                  ? 'bg-[#FFD400] text-black'
+                  : 'border border-white/15 text-white/60 hover:border-[#FFD400]/50 hover:text-white'
+              }`}
+            >
+              <Icon size={15} /> {label}
+            </button>
+          ))}
+        </div>
+
+        {note && tab === 'posts' && (
           <p className="mt-6 rounded-xl border border-[#FFD400]/40 bg-[#FFD400]/10 px-4 py-3 text-sm text-[#FFD400]">
             {note}
           </p>
         )}
 
-        {loading ? (
+        {tab === 'subscribers' && <SubscribersPanel />}
+        {tab === 'analytics' && <AnalyticsPanel />}
+
+        {tab === 'posts' && (loading ? (
           <div className="mt-20 grid place-items-center">
             <Loader2 className="animate-spin text-[#FFD400]" size={28} />
           </div>
@@ -243,7 +276,7 @@ export default function BlogAdmin() {
               </div>
             ))}
           </div>
-        )}
+        ))}
       </div>
     </section>
   );
