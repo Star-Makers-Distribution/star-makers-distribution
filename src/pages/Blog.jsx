@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Search } from 'lucide-react';
 import { base44 } from '@/api/base44Client';
+import { Image } from '@/components/ui/image';
 import BlogCard from '@/components/blog/BlogCard';
 import SubscribeForm from '@/components/blog/SubscribeForm';
 
@@ -43,6 +44,14 @@ export default function Blog() {
       <div className="absolute -top-40 left-1/2 h-96 w-96 -translate-x-1/2 rounded-full bg-[#FFD400]/15 blur-[130px]" />
 
       <div className="relative mx-auto max-w-3xl text-center">
+        <a href="#top" aria-label="Star Makers home" className="mx-auto mb-6 block w-fit">
+          <Image
+            src="https://media.base44.com/images/public/user_6a8b788e6597efd0af2291b7/cc353b339_a51f10eb8__.PNG"
+            alt="Star Makers Distribution"
+            className="h-14 w-28 object-contain"
+            fittingType="fit"
+          />
+        </a>
         <span className="font-mono text-xs uppercase tracking-[.3em] text-[#FFD400]">Star Makers Blog</span>
         <h1 className="mt-6 text-3xl font-black uppercase leading-[.9] tracking-[-.05em] text-white md:text-4xl">
           Stories for the <span className="text-[#FFD400]">independent.</span>
