@@ -118,3 +118,27 @@ body { top: 0 !important; position: static !important; }
 .chart-grid { background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:40px 40px; }
 @media (max-width:767px){ .animate-marquee{animation-duration:22s}.animate-marquee-reverse{animation-duration:25s} }
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}.animate-marquee,.animate-marquee-reverse,.pulse-line,.pulse-button,.animate-float{animation:none!important}}
+
+/* Blog body typography */
+.blog-body{color:rgba(255,255,255,.85);font-size:1.05rem;line-height:1.85;}
+.blog-body h2,.blog-body h3{font-family:'Archivo Black',sans-serif;color:#fff;text-transform:uppercase;letter-spacing:-.02em;line-height:1.15;margin:2rem 0 .75rem;}
+.blog-body h2{font-size:1.5rem;}.blog-body h3{font-size:1.15rem;}
+.blog-body p{margin:0 0 1.25rem;}
+.blog-body a{color:#FFD400;text-decoration:underline;text-underline-offset:3px;}
+.blog-body ul,.blog-body ol{margin:0 0 1.25rem 1.25rem;}
+.blog-body li{margin-bottom:.5rem;}
+.blog-body img{border-radius:1rem;margin:1.5rem 0;width:100%;}
+.blog-body strong{color:#fff;}
+.blog-body blockquote{border-left:3px solid #FFD400;padding-left:1rem;color:rgba(255,255,255,.65);margin:0 0 1.25rem;}
+
+/* Blog editor (react-quill) dark theme */
+.ql-toolbar.ql-snow{border:none!important;background:rgba(255,255,255,.06);border-radius:.75rem .75rem 0 0;}
+.ql-toolbar.ql-snow .ql-stroke{stroke:rgba(255,255,255,.75);}
+.ql-toolbar.ql-snow .ql-fill{fill:rgba(255,255,255,.75);}
+.ql-toolbar.ql-snow .ql-picker-label{color:rgba(255,255,255,.75);}
+.ql-toolbar.ql-snow .ql-picker-options{background:#0A0A0A;border:1px solid rgba(255,255,255,.15);}
+.ql-toolbar.ql-snow button:hover .ql-stroke,.ql-toolbar.ql-snow .ql-active .ql-stroke{stroke:#FFD400;}
+.ql-toolbar.ql-snow button:hover .ql-fill,.ql-toolbar.ql-snow .ql-active .ql-fill{fill:#FFD400;}
+.ql-container.ql-snow{border:1px solid rgba(255,255,255,.12)!important;border-radius:0 0 .75rem .75rem;background:rgba(255,255,255,.02);}
+.ql-editor{min-height:300px;color:#fff;font-family:'Inter',sans-serif;}
+.ql-editor.ql-blank::before{color:rgba(255,255,255,.35);font-style:normal;}
