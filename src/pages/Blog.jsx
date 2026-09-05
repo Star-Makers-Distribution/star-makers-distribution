@@ -38,7 +38,7 @@ export default function Blog() {
   const rest = featured ? filtered.slice(1) : filtered;
 
   return (
-    <section className="relative min-h-screen px-5 pb-24 pt-32 md:px-10">
+    <section className="relative min-h-screen bg-black px-5 pb-24 pt-32 md:px-10">
       <div className="absolute inset-0 chart-grid opacity-30" />
       <div className="absolute -top-40 left-1/2 h-96 w-96 -translate-x-1/2 rounded-full bg-[#FFD400]/15 blur-[130px]" />
 
