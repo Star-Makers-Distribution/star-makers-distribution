@@ -1,41 +1,55 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Cookie } from 'lucide-react';
+import { Cookie, ShieldCheck } from 'lucide-react';
 
 const KEY = 'smd-cookie-consent';
 
 export default function CookieConsent() {
-  const [accepted, setAccepted] = useState(() => localStorage.getItem(KEY) === 'accepted');
+  const [choice, setChoice] = useState(() => localStorage.getItem(KEY));
 
-  const accept = () => {
-    localStorage.setItem(KEY, 'accepted');
-    setAccepted(true);
+  const decide = (value) => {
+    localStorage.setItem(KEY, value);
+    setChoice(value);
   };
 
-  if (accepted) return null;
+  if (choice) return null;
 
   return (
-    <div className="fixed inset-x-3 bottom-3 z-[100] mx-auto max-w-3xl rounded-2xl border border-[#FFD400]/40 bg-black/95 p-4 shadow-2xl backdrop-blur-xl md:inset-x-6 md:bottom-6 md:p-5">
-      <div className="flex flex-col items-start gap-4 md:flex-row md:items-center md:justify-between">
-        <div className="flex items-start gap-3">
-          <Cookie size={22} className="mt-0.5 shrink-0 text-[#FFD400]" />
-          <p className="text-sm leading-relaxed text-white/75">
-            We use cookies to improve your experience and analyze traffic. By clicking <span className="font-bold text-white">Accept</span>, you agree to our{' '}
-            <Link to="/legal" className="font-bold text-[#FFD400] underline underline-offset-2">cookie &amp; privacy terms</Link>.
-          </p>
+    <div className="fixed inset-0 z-[100] flex items-center justify-center bg-black/85 p-4 backdrop-blur-md">
+      <div className="relative w-full max-w-xl overflow-hidden rounded-3xl border-2 border-[#FFD400] bg-black p-7 shadow-[0_0_60px_rgba(255,212,0,.15)] md:p-9">
+        <div className="absolute -right-14 -top-14 h-40 w-40 rounded-full bg-[#FFD400]/20 blur-[80px]" />
+
+        <div className="relative flex items-center gap-3">
+          <div className="grid h-12 w-12 place-items-center rounded-2xl bg-[#FFD400]">
+            <Cookie size={24} className="text-black" />
+          </div>
+          <h2 className="font-heading text-xl font-black uppercase tracking-tight text-white md:text-2xl">Cookies Required</h2>
         </div>
-        <div className="flex shrink-0 items-center gap-3">
+
+        <p className="relative mt-5 text-sm leading-relaxed text-white/70 md:text-base">
+          Before you continue, please review and choose your cookie preferences. We use cookies to run the site, improve your
+          experience, and analyze traffic. See our{' '}
+          <Link to="/legal" className="font-bold text-[#FFD400] underline underline-offset-2">cookie &amp; privacy terms</Link>.
+        </p>
+
+        <div className="relative mt-7 flex flex-col gap-3">
           <button
-            onClick={accept}
-            className="rounded-full bg-[#FFD400] px-6 py-2.5 text-sm font-bold text-black transition hover:bg-white"
+            onClick={() => decide('accepted')}
+            className="flex w-full items-center justify-center gap-3 rounded-full bg-[#FFD400] px-7 py-4 font-bold text-black transition hover:bg-white"
           >
-            Accept
+            Accept all cookies
           </button>
           <button
-            onClick={accept}
-            className="rounded-full border border-white/25 px-6 py-2.5 text-sm font-bold text-white/70 transition hover:border-white/60 hover:text-white"
+            onClick={() => decide('necessary')}
+            className="flex w-full items-center justify-center gap-3 rounded-full border-2 border-[#FFD400] px-7 py-4 font-bold text-[#FFD400] transition hover:bg-[#FFD400]/10"
           >
-            Close
+            <ShieldCheck size={18} /> Accept only necessary
+          </button>
+          <button
+            onClick={() => decide('rejected')}
+            className="w-full rounded-full border border-white/25 px-7 py-4 font-bold text-white/70 transition hover:border-white/60 hover:text-white"
+          >
+            Reject
           </button>
         </div>
       </div>
