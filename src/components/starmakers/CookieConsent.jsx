@@ -15,8 +15,8 @@ export default function CookieConsent() {
   if (choice) return null;
 
   return (
-    <div className="fixed inset-0 z-[100] flex items-center justify-center bg-black/85 p-4 backdrop-blur-md">
-      <div className="relative w-full max-w-xl overflow-hidden rounded-3xl border-2 border-[#FFD400] bg-black p-7 shadow-[0_0_60px_rgba(255,212,0,.15)] md:p-9">
+    <div className="pointer-events-none fixed inset-x-3 bottom-3 z-[100] mx-auto max-w-xl md:inset-x-6 md:bottom-6">
+      <div className="pointer-events-auto relative overflow-hidden rounded-3xl border-2 border-[#FFD400] bg-black p-7 shadow-[0_0_60px_rgba(255,212,0,.25)] md:p-9">
         <div className="absolute -right-14 -top-14 h-40 w-40 rounded-full bg-[#FFD400]/20 blur-[80px]" />
 
         <div className="relative flex items-center gap-3">
