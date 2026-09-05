@@ -1,10 +1,11 @@
 import { useEffect, useState } from 'react';
-import { BarChart3, BellRing, FileText, Loader2, Lock, Pencil, Plus, Settings, Trash2, Users } from 'lucide-react';
+import { BarChart3, BellRing, FileText, Loader2, Lock, Pencil, Plus, Settings, Trash2, UserPlus, Users } from 'lucide-react';
 import { base44 } from '@/api/base44Client';
 import BlogEditor from '@/components/blog/BlogEditor';
 import SubscribersPanel from '@/components/blog/SubscribersPanel';
 import AnalyticsPanel from '@/components/blog/AnalyticsPanel';
 import CategoriesPanel from '@/components/blog/CategoriesPanel';
+import AdminsPanel from '@/components/blog/AdminsPanel';
 import { formatDate } from '@/lib/blog';
 
 export default function BlogAdmin() {
@@ -156,6 +157,7 @@ export default function BlogAdmin() {
           setEditing(null);
           setNote('Post saved.');
           load();
+          loadCategories();
         }}
       />
     );
@@ -185,6 +187,7 @@ export default function BlogAdmin() {
             { id: 'posts', label: 'Posts', icon: FileText },
             { id: 'subscribers', label: 'Subscribers', icon: Users },
             { id: 'analytics', label: 'Analytics', icon: BarChart3 },
+            { id: 'admins', label: 'Admins', icon: UserPlus },
             { id: 'settings', label: 'Settings', icon: Settings },
           ].map(({ id, label, icon: Icon }) => (
             <button
@@ -209,6 +212,7 @@ export default function BlogAdmin() {
 
         {tab === 'subscribers' && <SubscribersPanel />}
         {tab === 'analytics' && <AnalyticsPanel />}
+        {tab === 'admins' && <AdminsPanel />}
         {tab === 'settings' && <CategoriesPanel onChange={loadCategories} />}
 
         {tab === 'posts' && (loading ? (

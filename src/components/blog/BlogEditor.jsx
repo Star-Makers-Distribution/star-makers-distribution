@@ -10,6 +10,9 @@ export default function BlogEditor({ post, categories = [], existingSlugs, onCan
   const [slug, setSlug] = useState(post?.slug || '');
   const [slugEdited, setSlugEdited] = useState(!!post?.slug);
   const [category, setCategory] = useState(post?.category || 'Guides');
+  const [categoryModeNew, setCategoryModeNew] = useState(
+    !!post?.category && !categories.includes(post.category)
+  );
   const [tags, setTags] = useState((post?.tags || []).join(', '));
   const [excerpt, setExcerpt] = useState(post?.excerpt || '');
   const [cover, setCover] = useState(post?.cover_image_url || '');
@@ -103,6 +106,9 @@ export default function BlogEditor({ post, categories = [], existingSlugs, onCan
     }
     setBusy(true);
     setError('');
+    if (category && !categories.includes(category)) {
+      base44.entities.BlogCategory.create({ name: category }).catch(() => {});
+    }
     try {
       const data = {
         title: title.trim(),
@@ -181,19 +187,44 @@ export default function BlogEditor({ post, categories = [], existingSlugs, onCan
               </div>
             </div>
             <div>
-              <label className="mb-2 block font-mono text-[11px] uppercase tracking-widest text-[#FFD400]">Category (type a new one to add it)</label>
-              <input
-                value={category}
-                onChange={(e) => setCategory(e.target.value)}
-                list="blog-categories"
-                placeholder="e.g. Guides"
-                className="w-full rounded-xl border border-white/10 bg-white/[.04] px-4 py-3 text-sm text-white outline-none placeholder:text-white/30 focus:border-[#FFD400]/60"
-              />
-              <datalist id="blog-categories">
-                {categories.map((c) => (
-                  <option key={c} value={c} />
-                ))}
-              </datalist>
+              <label className="mb-2 block font-mono text-[11px] uppercase tracking-widest text-[#FFD400]">Category</label>
+              {categoryModeNew ? (
+                <div className="flex gap-2">
+                  <input
+                    value={category}
+                    onChange={(e) => setCategory(e.target.value)}
+                    autoFocus
+                    placeholder="New category name"
+                    className="w-full rounded-xl border border-white/10 bg-white/[.04] px-4 py-3 text-sm text-white outline-none placeholder:text-white/30 focus:border-[#FFD400]/60"
+                  />
+                  <button
+                    type="button"
+                    onClick={() => setCategoryModeNew(false)}
+                    className="whitespace-nowrap rounded-xl border border-white/20 px-4 text-xs font-bold text-white/60 transition hover:text-white"
+                  >
+                    Choose existing
+                  </button>
+                </div>
+              ) : (
+                <select
+                  value={categories.includes(category) ? category : ''}
+                  onChange={(e) => {
+                    if (e.target.value === '__new__') {
+                      setCategoryModeNew(true);
+                      setCategory('');
+                    } else {
+                      setCategory(e.target.value);
+                    }
+                  }}
+                  className="w-full appearance-none rounded-xl border border-white/10 bg-white/[.04] px-4 py-3 text-sm text-white outline-none focus:border-[#FFD400]/60"
+                >
+                  <option value="" disabled>Choose a category</option>
+                  {categories.map((c) => (
+                    <option key={c} value={c}>{c}</option>
+                  ))}
+                  <option value="__new__">+ Add new category…</option>
+                </select>
+              )}
             </div>
           </div>
 
