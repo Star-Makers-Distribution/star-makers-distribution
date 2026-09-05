@@ -1,12 +1,11 @@
 import { useEffect, useState } from 'react';
-import { BarChart3, BellRing, FileText, Loader2, Lock, Pencil, Plus, Trash2, Users } from 'lucide-react';
+import { BarChart3, BellRing, FileText, Loader2, Lock, Pencil, Plus, Settings, Trash2, Users } from 'lucide-react';
 import { base44 } from '@/api/base44Client';
 import BlogEditor from '@/components/blog/BlogEditor';
 import SubscribersPanel from '@/components/blog/SubscribersPanel';
 import AnalyticsPanel from '@/components/blog/AnalyticsPanel';
+import CategoriesPanel from '@/components/blog/CategoriesPanel';
 import { formatDate } from '@/lib/blog';
-
-const DEFAULT_CATEGORIES = ['Guides', 'Royalties', 'Marketing', 'Industry News', 'Artists'];
 
 export default function BlogAdmin() {
   const [user, setUser] = useState(undefined); // undefined = checking, null = not logged in
@@ -16,9 +15,23 @@ export default function BlogAdmin() {
   const [note, setNote] = useState('');
   const [busyId, setBusyId] = useState(null);
   const [tab, setTab] = useState('posts');
+  const [managedCategories, setManagedCategories] = useState([]);
+
+  const loadCategories = () => {
+    base44.entities.BlogCategory.list('name', 200)
+      .then(setManagedCategories)
+      .catch(() => setManagedCategories([]));
+  };
+
+  useEffect(() => {
+    if (user?.role === 'admin') loadCategories();
+  }, [user]);
 
   const categories = Array.from(
-    new Set([...DEFAULT_CATEGORIES, ...posts.map((p) => p.category).filter(Boolean)])
+    new Set([
+      ...managedCategories.map((c) => c.name),
+      ...posts.map((p) => p.category).filter(Boolean),
+    ])
   ).sort();
 
   useEffect(() => {
@@ -172,6 +185,7 @@ export default function BlogAdmin() {
             { id: 'posts', label: 'Posts', icon: FileText },
             { id: 'subscribers', label: 'Subscribers', icon: Users },
             { id: 'analytics', label: 'Analytics', icon: BarChart3 },
+            { id: 'settings', label: 'Settings', icon: Settings },
           ].map(({ id, label, icon: Icon }) => (
             <button
               key={id}
@@ -195,6 +209,7 @@ export default function BlogAdmin() {
 
         {tab === 'subscribers' && <SubscribersPanel />}
         {tab === 'analytics' && <AnalyticsPanel />}
+        {tab === 'settings' && <CategoriesPanel onChange={loadCategories} />}
 
         {tab === 'posts' && (loading ? (
           <div className="mt-20 grid place-items-center">
