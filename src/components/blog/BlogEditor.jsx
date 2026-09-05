@@ -5,9 +5,7 @@ import { ArrowLeft, ImagePlus, Loader2, X } from 'lucide-react';
 import { base44 } from '@/api/base44Client';
 import { slugify, plainExcerpt } from '@/lib/blog';
 
-const CATEGORIES = ['Guides', 'Royalties', 'Marketing', 'Industry News', 'Artists'];
-
-export default function BlogEditor({ post, existingSlugs, onCancel, onSaved }) {
+export default function BlogEditor({ post, categories = [], existingSlugs, onCancel, onSaved }) {
   const [title, setTitle] = useState(post?.title || '');
   const [slug, setSlug] = useState(post?.slug || '');
   const [slugEdited, setSlugEdited] = useState(!!post?.slug);
@@ -183,16 +181,19 @@ export default function BlogEditor({ post, existingSlugs, onCancel, onSaved }) {
               </div>
             </div>
             <div>
-              <label className="mb-2 block font-mono text-[11px] uppercase tracking-widest text-[#FFD400]">Category</label>
-              <select
+              <label className="mb-2 block font-mono text-[11px] uppercase tracking-widest text-[#FFD400]">Category (type a new one to add it)</label>
+              <input
                 value={category}
                 onChange={(e) => setCategory(e.target.value)}
-                className="w-full rounded-xl border border-white/10 bg-white/[.04] px-4 py-3 text-sm text-white outline-none focus:border-[#FFD400]/60"
-              >
-                {CATEGORIES.map((c) => (
-                  <option key={c} value={c} className="bg-[#0A0A0A] text-white">{c}</option>
+                list="blog-categories"
+                placeholder="e.g. Guides"
+                className="w-full rounded-xl border border-white/10 bg-white/[.04] px-4 py-3 text-sm text-white outline-none placeholder:text-white/30 focus:border-[#FFD400]/60"
+              />
+              <datalist id="blog-categories">
+                {categories.map((c) => (
+                  <option key={c} value={c} />
                 ))}
-              </select>
+              </datalist>
             </div>
           </div>
 
