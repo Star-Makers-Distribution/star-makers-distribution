@@ -16,7 +16,6 @@ const links = [
   ['Dashboard', '#dashboard'],
   ['Publishing', '#publishing'],
   ['About', '#about'],
-  ['Blog', '/blog'],
 ];
 export default function Navbar() {
   const [open, setOpen] = useState(false);
