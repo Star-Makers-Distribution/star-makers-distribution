@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Search } from 'lucide-react';
 import { base44 } from '@/api/base44Client';
+import { Image } from '@/components/ui/image';
 import BlogCard from '@/components/blog/BlogCard';
 import SubscribeForm from '@/components/blog/SubscribeForm';
 
@@ -38,13 +39,21 @@ export default function Blog() {
   const rest = featured ? filtered.slice(1) : filtered;
 
   return (
-    <section className="relative min-h-screen px-5 pb-24 pt-32 md:px-10">
+    <section className="relative min-h-screen bg-black px-5 pb-24 pt-32 md:px-10">
       <div className="absolute inset-0 chart-grid opacity-30" />
       <div className="absolute -top-40 left-1/2 h-96 w-96 -translate-x-1/2 rounded-full bg-[#FFD400]/15 blur-[130px]" />
 
       <div className="relative mx-auto max-w-3xl text-center">
+        <a href="#top" aria-label="Star Makers home" className="mx-auto mb-6 block w-fit">
+          <Image
+            src="https://media.base44.com/images/public/user_6a8b788e6597efd0af2291b7/cc353b339_a51f10eb8__.PNG"
+            alt="Star Makers Distribution"
+            className="h-14 w-28 object-contain"
+            fittingType="fit"
+          />
+        </a>
         <span className="font-mono text-xs uppercase tracking-[.3em] text-[#FFD400]">Star Makers Blog</span>
-        <h1 className="mt-6 text-3xl font-black uppercase leading-[.9] tracking-[-.05em] md:text-4xl">
+        <h1 className="mt-6 text-3xl font-black uppercase leading-[.9] tracking-[-.05em] text-white md:text-4xl">
           Stories for the <span className="text-[#FFD400]">independent.</span>
         </h1>
         <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-[#A1A1A1]">

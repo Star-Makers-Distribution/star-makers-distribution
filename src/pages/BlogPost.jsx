@@ -30,11 +30,19 @@ export default function BlogPost() {
   }, [slug]);
 
   return (
-    <section className="relative min-h-screen px-5 pb-24 pt-32 md:px-10">
+    <section className="relative min-h-screen bg-black px-5 pb-24 pt-32 md:px-10">
       <div className="absolute inset-0 chart-grid opacity-25" />
       <div className="absolute -top-40 left-1/2 h-96 w-96 -translate-x-1/2 rounded-full bg-[#FFD400]/10 blur-[130px]" />
 
       <div className="relative mx-auto max-w-3xl">
+        <a href="#top" aria-label="Star Makers home" className="mx-auto mb-8 block w-fit">
+          <Image
+            src="https://media.base44.com/images/public/user_6a8b788e6597efd0af2291b7/cc353b339_a51f10eb8__.PNG"
+            alt="Star Makers Distribution"
+            className="h-14 w-28 object-contain"
+            fittingType="fit"
+          />
+        </a>
         <Link
           to="/blog"
           className="inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-widest text-white/50 transition hover:text-[#FFD400]"
@@ -73,7 +81,16 @@ export default function BlogPost() {
                 )}
               </div>
               <h1 className="mt-5 text-3xl font-black uppercase leading-[1.05] tracking-[-.04em] text-white md:text-4xl">
-                {post.title}
+                {(() => {
+                  const words = (post.title || '').split(' ');
+                  const last = words.pop();
+                  return (
+                    <>
+                      {words.join(' ')}{' '}
+                      <span className="text-[#FFD400]">{last}</span>
+                    </>
+                  );
+                })()}
               </h1>
               {post.excerpt && (
                 <p className="mt-5 text-lg leading-relaxed text-white/60">{post.excerpt}</p>
