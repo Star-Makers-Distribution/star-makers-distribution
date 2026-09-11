@@ -33,13 +33,9 @@ Create. Distribute. Manage. Grow. All in one place.</p>
             </ul>
           </div>
           <a
-<<<<<<< HEAD
             href="https://dashboard.starmakersdistro.com/"
             target="_blank"
             rel="noreferrer"
-=======
-            href="/login"
->>>>>>> 658d0a3 (Migrate to standalone Amplify app)
             className="mt-10 flex w-fit items-center gap-4 rounded-full bg-black px-7 py-4 font-bold text-white transition hover:bg-black/80">
 
             Open the dashboard <ArrowUpRight size={18} />

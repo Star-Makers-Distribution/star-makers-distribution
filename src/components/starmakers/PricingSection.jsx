@@ -58,7 +58,7 @@ export default function PricingSection() {
           <p className="mt-2 font-mono text-xs uppercase tracking-widest text-white/50">$10 billed annually · Subscription required</p>
 
           <a
-            href="/register"
+            href="https://app.starmakersdistro.com/register" target="_blank" rel="noreferrer"
             target="_blank"
             rel="noreferrer"
             className="pulse-button mt-8 flex w-full items-center justify-center gap-3 rounded-full bg-[#FFD400] px-7 py-4 font-bold text-black transition hover:bg-white">

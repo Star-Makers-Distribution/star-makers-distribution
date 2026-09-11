@@ -55,13 +55,17 @@ export default function FinalCTA() {
             </p>
             <div className="flex flex-wrap items-center gap-4">
               <a
-                href="/register"
+                href="https://app.starmakersdistro.com/register"
+                target="_blank"
+                rel="noreferrer"
                 className="pulse-button inline-flex items-center gap-3 rounded-full bg-[#FFD400] px-8 py-4 font-bold uppercase tracking-tight text-black transition hover:bg-white"
               >
                 Sign Up Now! <ArrowUpRight size={18} />
               </a>
               <a
-                href="/login"
+                href="https://dashboard.starmakersdistro.com/"
+                target="_blank"
+                rel="noreferrer"
                 className="inline-flex items-center gap-2 rounded-full border border-white/25 px-7 py-4 font-bold uppercase tracking-tight text-white transition hover:border-[#FFD400] hover:text-[#FFD400]"
               >
                 Login

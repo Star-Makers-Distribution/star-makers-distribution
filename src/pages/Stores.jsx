@@ -142,7 +142,7 @@ export default function Stores() {
             </p>
           </div>
           <a
-            href="/register"
+            href="https://app.starmakersdistro.com/register" target="_blank" rel="noreferrer"
             target="_blank"
             rel="noreferrer"
             className="inline-flex shrink-0 items-center gap-3 rounded-full bg-[#FFD400] px-8 py-4 font-bold text-black transition hover:bg-white"

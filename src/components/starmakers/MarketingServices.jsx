@@ -116,7 +116,7 @@ export default function MarketingServices() {
             </div>
             <div className="h-px w-full bg-white/10" />
             <a
-              href="/register"
+              href="https://app.starmakersdistro.com/register" target="_blank" rel="noreferrer"
               target="_blank"
               rel="noreferrer"
               className="pulse-button inline-flex w-fit items-center gap-3 rounded-full bg-[#FFD400] px-8 py-4 font-bold text-black transition hover:bg-white">
